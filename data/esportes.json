@@ -1,32 +1,43 @@
 {
-  "updated": "2026-11-28T20:00:56.275Z",
+  "updated": "2026-11-29T01:14:22.799Z",
   "totalOk": 3,
   "items": [
     {
-      "title": "Manchester United perde para o Brentford e chega a dez jogos sem vencer no Campeonato Inglês",
-      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/manchester-united-perde-para-o-brentford-e-chega-a-dez-jogos-sem-vencer-no-campeonato-ingles/",
+      "title": "Palmeiras define programação de retorno ao Brasil e terá festa com trio elétrico",
+      "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-festa-trio-eletrico-tetra-libertadores-2026/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "29 de nov. de 2026",
+      "isoDate": "2026-11-29",
+      "category": "Libertadores",
+      "categoryColor": "#f39c12",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f49a.png"
+    },
+    {
+      "title": "Palmeiras iguala Flamengo, e Brasil supera Argentina em títulos na Libertadores",
+      "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-iguala-flamengo-brasil-supera-argentina-libertadores/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
       "date": "28 de nov. de 2026",
       "isoDate": "2026-11-28",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/svg/1f4cb.svg"
+      "category": "Libertadores",
+      "categoryColor": "#f39c12",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3c6.png"
     },
     {
-      "title": "Melhores momentos: Mainz 2 x 1 Union Berlin pela Alemão",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/melhores-momentos-mainz-2-x-1-union-berlin-pela-alemao/",
+      "title": "Roma x Monza pelo Campeonato Italiano: veja onde assistir e prováveis escalações",
+      "link": "https://www.gazetaesportiva.com/times/roma/roma-x-monza-onde-assistir-provaveis-escalacoes/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
       "date": "28 de nov. de 2026",
       "isoDate": "2026-11-28",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
+      "category": "Brasileirão",
+      "categoryColor": "#27ae60",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f5d3.png"
     },
     {
-      "title": "Melhores momentos: Hamburgo 0 x 0 Bayern pelo Alemão",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/melhores-momentos-hamburgo-0-x-0-bayern-pelo-alemao/",
+      "title": "Borussia Dortmund x Bayer Leverkusen: veja prováveis escalações e onde assistir ao duelo pelo Alemão",
+      "link": "https://www.gazetaesportiva.com/campeonatos/bundesliga/borussia-dortmund-x-bayer-leverkusen-veja-provaveis-escalacoes-e-onde-assistir-ao-duelo-pelo-alemao/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
       "date": "28 de nov. de 2026",
@@ -36,8 +47,8 @@
       "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
     },
     {
-      "title": "Melhores momentos: Al Ettifaq 1 x 3 Al Hilal pelo Saudita",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/melhores-momentos-al-ettifaq-1-x-3-al-hilal-pelo-saudita/",
+      "title": "Como x Juventus: veja prováveis escalações e onde assistir ao duelo pelo Italiano",
+      "link": "https://www.gazetaesportiva.com/campeonatos/serie-a/como-x-juventus-veja-provaveis-escalacoes-e-onde-assistir-ao-duelo-pelo-italiano/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
       "date": "28 de nov. de 2026",
@@ -47,48 +58,37 @@
       "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
     },
     {
-      "title": "Palmeiras encerra preparação para a final da Libertadores",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/palmeiras-encerra-preparacao-para-a-final-da-libertadores/",
+      "title": "Palmeiras disputará Intercontinental, Recopa e Copa do Mundo de Clubes",
+      "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-recopa-boca-juniors-mundial-de-clubes-2029/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
       "date": "28 de nov. de 2026",
       "isoDate": "2026-11-28",
-      "category": "Libertadores",
-      "categoryColor": "#f39c12",
-      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=340&fit=crop"
+      "category": "Copa do Mundo",
+      "categoryColor": "#2980b9",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3c6.png"
     },
     {
-      "title": "Palmeiras x Estudiantes: veja o placar em tempo real da final da Libertadores",
-      "link": "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/palmeiras-x-estudiantes-final-libertadores-2026-2/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "28 de nov. de 2026",
-      "isoDate": "2026-11-28",
-      "category": "Libertadores",
-      "categoryColor": "#f39c12",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4cb.png"
-    },
-    {
-      "title": "Melhores momentos: Stuttgart 2 x 2 Eintracht Frankfurt pelo Alemão",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/melhores-momentos-stuttgart-2-x-2-eintracht-frankfurt-pelo-alemao/",
+      "title": "Melhores momentos: Paris Saint-Germain 2 x 0 Lorient  pelo Francês",
+      "link": "https://www.gazetaesportiva.com/todas-as-noticias/melhores-momentos-paris-saint-germain-2-x-0-lorient-pelo-frances/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
       "date": "28 de nov. de 2026",
       "isoDate": "2026-11-28",
       "category": "Futebol",
       "categoryColor": "#c0392b",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&h=340&fit=crop"
+    },
+    {
+      "title": "O momento que o Palmeiras levanta a taça da Libertadores",
+      "link": "https://www.gazetaesportiva.com/todas-as-noticias/o-momento-que-o-palmeiras-levanta-a-taca-da-l-libertadores/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "28 de nov. de 2026",
+      "isoDate": "2026-11-28",
+      "category": "Libertadores",
+      "categoryColor": "#f39c12",
       "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
-    },
-    {
-      "title": "Melhores momentos: Charlotte FC 2 x 1 Chicago Fire FC pela MLS",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/melhores-momentos-charlotte-fc-2-x-1-chicago-fire-fc-pela-mls/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "28 de nov. de 2026",
-      "isoDate": "2026-11-28",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
     },
     {
       "title": "Brasil vence EUA em retorno ao Ibirapuera e fica perto de vaga no Mundial de Basquete",
@@ -110,7 +110,18 @@
       "isoDate": "2026-11-28",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
+    },
+    {
+      "title": "Japão x Brasil: veja as prováveis escalações e onde assistir ao amistoso internacional",
+      "link": "https://www.gazetaesportiva.com/times/brasil/japao-x-brasil-veja-as-provaveis-escalacoes-e-onde-assistir-ao-amistoso-internacional/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "28 de nov. de 2026",
+      "isoDate": "2026-11-28",
+      "category": "Futebol",
+      "categoryColor": "#c0392b",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1ef-1f1f5.png"
     },
     {
       "title": "Brasil vence Costa Rica e fecha fase de grupos do Mundial Sub-17 com 100% de aproveitamento",
@@ -154,18 +165,7 @@
       "isoDate": "2026-11-25",
       "category": "Seleção",
       "categoryColor": "#f1c40f",
-      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
-    },
-    {
-      "title": "Brasil sub-17 vence Tanzânia e garante classificação para a segunda fase da Copa do Mundo",
-      "link": "https://www.gazetaesportiva.com/times/brasil/brasil-vence-tanzania-classificacao-copa-mundo-sub-17/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "24 de nov. de 2026",
-      "isoDate": "2026-11-24",
-      "category": "Seleção",
-      "categoryColor": "#f1c40f",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e7-1f1f7.png"
+      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
     },
     {
       "title": "Copa América de 2028 será disputada nos Estados Unidos",
@@ -176,7 +176,7 @@
       "isoDate": "2026-11-24",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
     },
     {
       "title": "Avaí faz três na Chapecoense e se aproxima de título da Copa Sul-Sudeste",
