@@ -1,29 +1,7 @@
 {
-  "updated": "2026-11-30T22:33:27.204Z",
+  "updated": "2026-12-01T11:49:46.604Z",
   "totalOk": 3,
   "items": [
-    {
-      "title": "Arteta reage à polémica do VAR no empate com o Manchester City",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/arteta-reage-a-polemica-do-var-no-empate-com-o-manchester-city/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "30 de nov. de 2026",
-      "isoDate": "2026-11-30",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
-    },
-    {
-      "title": "Enzo Fernández: &#8220;Sentimentos mistos após o empate com o Arsenal&#8221;",
-      "link": "https://www.gazetaesportiva.com/todas-as-noticias/enzo-fernandez-sentimentos-mistos-apos-o-empate-com-o-arsenal/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "30 de nov. de 2026",
-      "isoDate": "2026-11-30",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
-    },
     {
       "title": "Godts e Dembélé brilham juntos em gol contra o Lorient pelo Francês",
       "link": "https://www.gazetaesportiva.com/todas-as-noticias/godts-e-dembele-brilham-juntos-em-gol-contra-o-lorient-pelo-frances/",
@@ -33,7 +11,7 @@
       "isoDate": "2026-11-30",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
     },
     {
       "title": "Frimpong recebe o apoio de Iraola apesar do gol contra no dérbi de Merseyside",
@@ -44,7 +22,7 @@
       "isoDate": "2026-11-30",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
     },
     {
       "title": "Manchester City enviará ofício à arbitragem inglesa após polêmicas em empate com o Arsenal",
@@ -55,7 +33,7 @@
       "isoDate": "2026-11-30",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
     },
     {
       "title": "O atacante inglês Toney faz gol por baixo das pernas do goleiro do Al Taawon",
@@ -66,7 +44,7 @@
       "isoDate": "2026-11-30",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
     },
     {
       "title": "Jornal espanhol exalta Neymar após atuação decisiva no Santos: “Interminável”",
@@ -88,7 +66,29 @@
       "isoDate": "2026-11-30",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&h=340&fit=crop"
+    },
+    {
+      "title": "Inter de Milão x Genoa: veja as prováveis escalações e onde assistir ao jogo da Copa da Itália",
+      "link": "https://www.gazetaesportiva.com/times/internazionale/inter-de-milao-x-genoa-veja-as-provaveis-escalacoes-e-onde-assistir-ao-jogo-da-copa-da-italia/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "30 de nov. de 2026",
+      "isoDate": "2026-11-30",
+      "category": "Futebol",
+      "categoryColor": "#c0392b",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f535.png"
+    },
+    {
+      "title": "Bayern x Hertha Berlim: veja prováveis escalações e onde assistir ao duelo pela Copa da Alemanha",
+      "link": "https://www.gazetaesportiva.com/campeonatos/bundesliga/bayern-x-hertha-berlim-veja-provaveis-escalacoes-e-onde-assistir-ao-duelo-pela-copa-da-alemanha/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "30 de nov. de 2026",
+      "isoDate": "2026-11-30",
+      "category": "Futebol",
+      "categoryColor": "#c0392b",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f534.png"
     },
     {
       "title": "Brasil deslancha no segundo tempo, goleia Moçambique e avança às oitavas da Copa do Mundo Sub-17",
@@ -110,7 +110,18 @@
       "isoDate": "2026-11-30",
       "category": "Seleção",
       "categoryColor": "#f1c40f",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
+    },
+    {
+      "title": "Venda de ingressos para a Copa do Mundo feminina no Brasil começa nesta terça-feira; veja como comprar",
+      "link": "https://www.gazetaesportiva.com/campeonatos/copa-do-mundo-feminina/venda-de-ingressos-para-a-copa-do-mundo-feminina-no-brasil-comeca-nesta-terca-feira-veja-como-comprar/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "30 de nov. de 2026",
+      "isoDate": "2026-11-30",
+      "category": "Seleção",
+      "categoryColor": "#f1c40f",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f929.png"
     },
     {
       "title": "Seleção Brasileira feminina cede empate ao Japão em 50º jogo de Arthur Elias",
@@ -154,7 +165,7 @@
       "isoDate": "2026-11-28",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
     },
     {
       "title": "Japão x Brasil: veja as prováveis escalações e onde assistir ao amistoso internacional",
@@ -166,17 +177,6 @@
       "category": "Futebol",
       "categoryColor": "#c0392b",
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1ef-1f1f5.png"
-    },
-    {
-      "title": "Brasil vence Costa Rica e fecha fase de grupos do Mundial Sub-17 com 100% de aproveitamento",
-      "link": "https://www.gazetaesportiva.com/times/brasil/brasil-vence-costa-rica-e-fecha-fase-de-grupos-do-mundial-sub-17-com-100-de-aproveitamento/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "27 de nov. de 2026",
-      "isoDate": "2026-11-27",
-      "category": "Seleção",
-      "categoryColor": "#f1c40f",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e7-1f1f7.png"
     },
     {
       "title": "Avaí faz três na Chapecoense e se aproxima de título da Copa Sul-Sudeste",
