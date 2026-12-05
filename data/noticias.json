@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:41:25.844Z",
+  "updated": "2026-12-05T06:54:35.192Z",
   "feeds": {
     "campinas": [
       {
@@ -65,7 +65,7 @@
       {
         "title": "Polícia apreende fertilizantes com indícios de adulteração avaliados em R$ 1,5 milhão em Limeira",
         "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/04/policia-apreende-fertilizantes-com-indicios-de-adulteracao-avaliados-em-r-15-milhao-em-limeira.ghtml",
-        "summary": "Polícia apreendeu fertilizantes com indícios de adulteração avaliados em R$ 1,5 milhão em Limeira Polícia Civil A Polícia Civil apreendeu uma carga de 300 toneladas de fertilizantes avaliada em R$ 1,5 milhão em dois barr",
+        "summary": "DIG de Limeira apreende 300 toneladas de fertilizantes supostamente ligados a desvios A Polícia Civil apreendeu uma carga de 300 toneladas de fertilizantes avaliada em R$ 1,5 milhão em dois barracões às margens da Rodovi",
         "image": "https://s2-g1.glbimg.com/dX9-wOOImyIDhzKikQI22XldzdE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/K/HXCaaFS06s4at7ybV5Cg/apreende-fertilizante-.jpg",
         "date": "04 de dez. de 2026",
         "source": "G1 Piracicaba",
@@ -183,59 +183,59 @@
         "cls": "servicos"
       },
       {
+        "title": "Governo amplia ações contra queimadas na Região Norte",
+        "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e",
+        "image": null,
+        "date": "05 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Vigilante é morto por PM após ser rendido por homem armado em SP",
+        "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado",
+        "summary": "p Um vigilante de uma empresa na capital paulista foi morto por um policial militar (PM) na última quarta-feira (4), após o trabalhador ter sido rendido por um homem armado. O vigilante pode ter sido confundido com o ass",
+        "image": null,
+        "date": "04 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
+        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel img src= https://cdn.jsdelivr.net/gh/sergiosdlima/a",
+        "image": null,
+        "date": "04 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
+        "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile img src= https://cdn.jsdelivr.net/gh/sergiosdli",
+        "image": null,
+        "date": "04 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
+        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin img src= https://cdn.jsdelivr.net/gh/sergiosdlima/",
+        "image": null,
+        "date": "04 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
         "title": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
         "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
         "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo img src= https://cdn.jsdelivr.net/gh/sergiosdlim",
-        "image": null,
-        "date": "04 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr",
-        "image": null,
-        "date": "04 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Rio de Janeiro registra segunda morte por mpox",
-        "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/as",
-        "image": null,
-        "date": "04 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Brasil e Bolívia querem abrir rotas para escoamento de produção",
-        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao img src= https://cdn.jsdelivr.net/gh/sergiosdlima/ass",
-        "image": null,
-        "date": "04 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "B3 e Fazenda iniciam estudos para mercado regulado de carbono",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono img src= https://cdn.jsdelivr.net/gh/sergiosdlima/asset",
-        "image": null,
-        "date": "04 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
-        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita img src= https://cdn.jsdelivr.net/gh/sergiosdlima/as",
         "image": null,
         "date": "04 de dez. de 2026",
         "source": "Agência Brasil",
@@ -245,60 +245,60 @@
     ],
     "esportes": [
       {
-        "title": "NFL investiga condução médica do caso de Jalen Hurts",
-        "link": "https://www.gazetaesportiva.com/campeonatos/nfl/nfl-investiga-conducao-medica-do-caso-de-jalen-hurts/",
-        "summary": "NFL investiga condução médica do caso de Jalen Hurts O post NFL investiga condução médica do caso de Jalen Hurts apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261006__2298919677__v1__MidRes__LosAngelesRamsVPhiladelphiaEagles.webp",
-        "date": "04 de dez. de 2026",
+        "title": "Osasco vence o Minas em casa e encosta no G4 da Superliga Feminina",
+        "link": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/osasco-vence-o-minas-em-casa-e-encosta-no-g4-da-superliga-feminina/",
+        "summary": "Na noite desta sexta-feira, o Osasco São Cristóvão Saúde derrotou o Gerdau Minas por 3 sets a 1, com parciais de 25/17, 25/11, 18/25 e 25/17, no Ginásio Municipal Professor José Liberatti, em Osasco (SP), em partida váli",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/IMG_4503.webp",
+        "date": "05 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Platini cobra da Fifa mais de US$ 54 milhões por prejuízos",
-        "link": "https://www.gazetaesportiva.com/todas-as-noticias/platini-cobra-da-fifa-mais-de-us-54-milhoes-por-prejuizos/",
-        "summary": "Platini cobra da Fifa mais de US$ 54 milhões por prejuízos O post Platini cobra da Fifa mais de US$ 54 milhões por prejuízos apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2025/07/aa79b41a71623f4576d10ea9e31f1918a3374121.jpg.webp",
-        "date": "04 de dez. de 2026",
+        "title": "São Paulo cai para a Ferroviária nas quartas e Flamengo vai às semis da Copinha F",
+        "link": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-cai-para-a-ferroviaria-nas-quartas-e-flamengo-vai-as-semis-da-copinha-f/",
+        "summary": "São Paulo cai para a Ferroviária nas quartas e Flamengo vai às semis da Copinha F O post São Paulo cai para a Ferroviária nas quartas e Flamengo vai às semis da Copinha F apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/WhatsApp-Image-2026-12-04-at-23.08.06.webp",
+        "date": "05 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Lutar pelo título será o único objetivo em 2027, diz chefe da Red Bull",
-        "link": "https://www.gazetaesportiva.com/motor/formula-1/lutar-pelo-titulo-sera-o-unico-objetivo-em-2027-diz-chefe-da-red-bull/",
-        "summary": "\"Lutar pelo título\" será o único objetivo em 2027, diz chefe da Red Bull O post Lutar pelo título será o único objetivo em 2027, diz chefe da Red Bull apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261204__D9GQ86U__v1__MidRes__AutoPrixF1UaePractice.webp",
-        "date": "04 de dez. de 2026",
+        "title": "Corinthians tem segunda maior média de público do Brasileirão; Palmeiras aparece em 12º",
+        "link": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/corinthians-tem-segunda-maior-media-de-publico-do-brasileirao-palmeiras-aparece-em-12o/",
+        "summary": "Corinthians tem segunda maior média de público do Brasileirão; Palmeiras aparece em 12º O post Corinthians tem segunda maior média de público do Brasileirão; Palmeiras aparece em 12º apareceu primeiro em Gazeta Esportiva",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/11/Renato-Pizzutto-Ag.Paulistao.webp",
+        "date": "05 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Meninos traumatizados : Ferrari e Mercedes concordam sobre pilotos da F1",
-        "link": "https://www.gazetaesportiva.com/motor/formula-1/meninos-traumatizados-ferrari-e-mercedes-concordam-sobre-pilotos-da-f1/",
-        "summary": "Meninos \"traumatizados\": Ferrari e Mercedes concordam sobre pilotos da F1 O post Meninos traumatizados : Ferrari e Mercedes concordam sobre pilotos da F1 apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261203__D9D44FJ__v1__MidRes__AutoPrixF1UaePresser.webp",
-        "date": "04 de dez. de 2026",
+        "title": "Palmeiras perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20",
+        "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-perde-para-o-atletico-mg-nos-penaltis-e-fica-com-o-vice-da-copa-do-brasil-sub-20/",
+        "summary": "Palmeiras cede empate, perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20 O post Palmeiras perde para o Atlético-MG nos pênaltis e fica com o vice da Copa do Brasil sub-20 apareceu primeiro ",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/59961eff-14b6-4b6e-b759-208b7653677c.webp",
+        "date": "05 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Chelsea x Liverpool: prováveis escalações e onde assistir ao jogo pelo Inglês",
-        "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/chelsea-x-liverpool-provaveis-escalacoes-e-onde-assistir-ao-jogo-pelo-ingles/",
-        "summary": "Chelsea x Liverpool: prováveis escalações e onde assistir ao jogo pelo Inglês O post Chelsea x Liverpool: prováveis escalações e onde assistir ao jogo pelo Inglês apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261202__D9BK2U6__v1__MidRes__FblEngPrChelseaCrystalPalace.webp",
-        "date": "04 de dez. de 2026",
+        "title": "Caxias do Sul vence Basquete Cearense e entra na zona de playoffs do NBB",
+        "link": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/caxias-do-sul-vence-basquete-cearense-e-entra-na-zona-de-playoffs-do-nbb/",
+        "summary": "Caxias do Sul vence Basquete Cearense e entra na zona de playoffs do NBB O post Caxias do Sul vence Basquete Cearense e entra na zona de playoffs do NBB apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/WhatsApp-Image-2026-12-04-at-21.44.45.webp",
+        "date": "05 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Manchester United x Coventry: veja prováveis escalações e onde assistir ao duelo pelo Inglês",
-        "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/manchester-united-x-coventry-veja-provaveis-escalacoes-e-onde-assistir-ao-duelo-pelo-ingles/",
-        "summary": "Manchester United x Coventry: veja prováveis escalações e onde assistir ao duelo pelo Inglês O post Manchester United x Coventry: veja prováveis escalações e onde assistir ao duelo pelo Inglês apareceu primeiro em Gazeta",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261202__D9BK6Y8__v1__HighRes__FblEngPrNewcastleManUtd.webp",
+        "title": "Senegal denuncia irregularidades na atribuição de prêmios ao Marrocos",
+        "link": "https://www.gazetaesportiva.com/times/senegal/senegal-denuncia-irregularidades-na-atribuicao-de-premios-ao-marrocos/",
+        "summary": "Senegal denuncia 'irregularidades' na atribuição de prêmios ao Marrocos O post Senegal denuncia irregularidades na atribuição de prêmios ao Marrocos apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261202__D9BK2W9__v3__MidRes__CorrectionNigeriaCafAwards.webp",
         "date": "04 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
@@ -367,6 +367,56 @@
         "cls": ""
       },
       {
+        "title": "Dia de Sorte: confira o resultado do concurso 1364 sorteado nesta sexta-feira (4)",
+        "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1364-sorteado-nesta-sexta-feira-4/",
+        "summary": "O prêmio estimado para este concurso era de R$ 1,7 milhão. The post Dia de Sorte: confira o resultado do concurso 1364 sorteado nesta sexta-feira (4) appeared first on InfoMoney.",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&amp;quality=70&amp;strip=all",
+        "date": "05 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "RD Saúde (RADL3) aprova R$ 165,8 mi em proventos",
+        "link": "https://www.infomoney.com.br/mercados/rd-saude-radl3-aprova-r-1658-mi-em-proventos/",
+        "summary": "Terão direito ao provento os investidores com posição acionária em 09 de dezembro de 2026 The post RD Saúde (RADL3) aprova R$ 165,8 mi em proventos appeared first on InfoMoney.",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/11/RAIADROGASILVE.png?fit=300%2C187&amp;quality=70&amp;strip=all",
+        "date": "05 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Lotomania: confira o resultado do concurso 3007 sorteado nesta sexta-feira (4)",
+        "link": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3007-sorteado-nesta-sexta-feira-4/",
+        "summary": "Veja as 20 dezenas sorteadas no concurso 3007 da Lotomania e confira o valor estimado do prêmio The post Lotomania: confira o resultado do concurso 3007 sorteado nesta sexta-feira (4) appeared first on InfoMoney.",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/images.png?fit=300%2C170&amp;quality=70&amp;strip=all",
+        "date": "05 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Lotofácil hoje, concurso 3846: confira o resultado sorteado nesta sexta-feira (4)",
+        "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3846-confira-o-resultado-sorteado-nesta-sexta-feira-4/",
+        "summary": "O prêmio estimado para este concurso era de R$ 5 milhões The post Lotofácil hoje, concurso 3846: confira o resultado sorteado nesta sexta-feira (4) appeared first on InfoMoney.",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/11/11-09-2020_loteria-5.webp?fit=300%2C225&amp;quality=70&amp;strip=all",
+        "date": "05 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Quina hoje, concurso 7178: confira o resultado sorteado nesta sexta-feira (4)",
+        "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7178-confira-o-resultado-sorteado-nesta-sexta-feira-4/",
+        "summary": "O prêmio deste concurso era estipulado em R$ 3,3 milhões The post Quina hoje, concurso 7178: confira o resultado sorteado nesta sexta-feira (4) appeared first on InfoMoney.",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/06/Quina-3-e1771069291316.jpg?fit=300%2C175&amp;quality=70&amp;strip=all",
+        "date": "05 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
         "title": "Casas Bahia (BHIA3) adia novamente divulgação de resultados do 3º trimestre",
         "link": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-adia-novamente-divulgacao-de-resultados-do-3o-trimestre/",
         "summary": "Companhia, que anteriormente previa publicar o balanço em 10 de dezembro, informou que a apresentação ocorrerá em 18 de dezembro de 2026 The post Casas Bahia (BHIA3) adia novamente divulgação de resultados do 3º trimestr",
@@ -377,54 +427,14 @@
         "cls": "brasil"
       },
       {
-        "title": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
-        "link": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/",
-        "summary": "A Nvidia divulgou os resultados de seu terceiro trimestre fiscal no dia 17 de novembro, mas ainda não apresentou o formulário 10-Q referente ao período, documento que contém detalhes adicionais The post Nvidia anuncia qu",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Logo-NVIDIA.png?fit=300%2C188&amp;quality=70&amp;strip=all",
+        "title": "Reforma tributária: Receita detalha flexibilização das regras da nota fiscal",
+        "link": "https://exame.com/economia/reforma-tributaria-receita-detalha-flexibilizacao-das-regras-da-nota-fiscal/",
+        "summary": "Governo promoveu mudanças nos regulamentos da CBS e do IBS nesta semana para facilitar a adaptação das empresas ao novo sistema tributário",
+        "image": null,
         "date": "04 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
-      },
-      {
-        "title": "Bolsas de NY funcionarão 23 horas por dia a partir de domingo; entenda",
-        "link": "https://www.infomoney.com.br/mercados/bolsas-de-ny-funcionarao-23-horas-por-dia-a-partir-de-domingo-entenda/",
-        "summary": "As novas sessões ampliam um mercado existente mais do que criam um novo The post Bolsas de NY funcionarão 23 horas por dia a partir de domingo; entenda appeared first on InfoMoney.",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/07/2025-07-31T201953Z_1_LYNXMPEL6U18R_RTROPTP_4_USA-STOCKS.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-        "date": "04 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
-      },
-      {
-        "title": "Saúde: Santander rebaixa Fleury e Dasa e coloca Rede D Or como principal recomendação",
-        "link": "https://www.infomoney.com.br/mercados/saude-santander-rebaixa-fleury-e-dasa-e-coloca-rede-dor-como-principal-recomendacao/",
-        "summary": "Rede D'Or é a principal recomendação entre companhias do setor The post Saúde: Santander rebaixa Fleury e Dasa e coloca Rede D Or como principal recomendação appeared first on InfoMoney.",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/10/barra_dor.webp?fit=300%2C169&amp;quality=70&amp;strip=all",
-        "date": "04 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
-      },
-      {
-        "title": "Brava Energia (BRAV3): ações caem mais de 4% com queda da produção e do petróleo",
-        "link": "https://www.infomoney.com.br/mercados/brava-energia-brav3-acoes-caem-forte-com-queda-da-producao-e-do-petroleo/",
-        "summary": "Retração foi provocada principalmente pela parada para manutenção no campo de Atlanta The post Brava Energia (BRAV3): ações caem mais de 4% com queda da produção e do petróleo appeared first on InfoMoney.",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/02/brava-_energia.png?fit=300%2C196&amp;quality=70&amp;strip=all",
-        "date": "04 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
-      },
-      {
-        "title": "Bolsas de NY fecham em queda com techs diante de noticiário da OpenAI e Nvidia",
-        "link": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/",
-        "summary": "A OpenAI não teria atingido as metas internas de receita para o quarto trimestre do ano antes de uma possível abertura de capital, segundo o Wall Street Journal The post Bolsas de NY fecham em queda com techs diante de n",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/01/2025-01-21T212232Z_1_LYNXNPEL0K0ZC_RTROPTP_4_WALLST-ABRE.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
-        "date": "04 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
         "title": "Muse: IA da Meta pode revelar quem não te segue de volta no Instagram; veja como fazer",
@@ -470,16 +480,6 @@
         "title": "Yuri Alberto pode sair de graça do Corinthians? Três clubes europeus procuraram o jogador",
         "link": "https://exame.com/esporte/yuri-alberto-pode-sair-de-graca-do-corinthians-tres-clubes-europeus-procuraram-o-jogador/",
         "summary": "Atacante pediu rescisão unilateral na Justiça por atrasos nos pagamentos e entrou no radar de clubes da Itália e Inglaterra; audiência de conciliação está marcada para 11 de dezembro",
-        "image": null,
-        "date": "04 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "O CEO da Cloudflare derrubou o bitcoin de propósito para valorizar as próprias ações?",
-        "link": "https://exame.com/future-of-money/o-ceo-da-cloudflare-derrubou-o-bitcoin-de-proposito-para-valorizar-as-proprias-acoes/",
-        "summary": "Matthew Prince fez as postagens que mais repercutiram e provocaram medo em relação à segurança do bitcoin, mas será que dá para chamar de manipulação?",
         "image": null,
         "date": "04 de dez. de 2026",
         "source": "Exame",
