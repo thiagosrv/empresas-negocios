@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T22:03:49.610Z",
+  "updated": "2026-12-05T22:57:49.105Z",
   "feeds": {
     "campinas": [
       {
-        "title": "EPTV 2 Campinas ao vivo",
-        "link": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
-        "summary": "EPTV 2 Campinas ao vivo Assista diariamente ao telejornal da EPTV pela internet.",
-        "image": "https://s2-g1.glbimg.com/4nJ1rXm8Nk5tISd6_Cqg47RgRtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/V/h/hFmDSxS6m7LBBPA0SAlg/still0418-00010.jpg",
+        "title": "Campinas registra menor temperatura máxima para dezembro em 26 anos",
+        "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/05/campinas-registra-menor-temperatura-maxima-para-dezembro-em-26-anos.ghtml",
+        "summary": "Quem saiu de casa neste sábado (5) em Campinas encontrou um cenário pouco comum para o mês de dezembro. Em vez do calor típico do período que antecede o verão, a cidade teve céu encoberto, chuva fina e temperaturas próxi",
+        "image": "https://s2-g1.glbimg.com/H0_zlMS1bobIrPqv2Gf8x-l9-dw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/w/HKTaqlQ9mm41Dbpckkhw/e2-maximas-dezembro-cp004oah-2026-12-05-19-01-11.mxf-snapshot-01.09.881.jpg",
         "date": "05 de dez. de 2026",
         "source": "G1 Campinas",
         "tag": "G1 Campinas",
@@ -63,16 +63,6 @@
         "cls": "brasil"
       },
       {
-        "title": "EPTV 2 Piracicaba ao vivo",
-        "link": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
-        "summary": "EPTV 2 Piracicaba ao vivo Assista diariamente ao telejornal da EPTV pela internet.",
-        "image": "https://s2-g1.glbimg.com/4nJ1rXm8Nk5tISd6_Cqg47RgRtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/V/h/hFmDSxS6m7LBBPA0SAlg/still0418-00010.jpg",
-        "date": "05 de dez. de 2026",
-        "source": "G1 Piracicaba",
-        "tag": "G1 Piracicaba",
-        "cls": "brasil"
-      },
-      {
         "title": "R$ 9,8 milhões e 12 meses de obras: o que prevê contrato para reforma da Praça José Bonifácio, em Piracicaba",
         "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/05/r-98-milhoes-e-12-meses-de-obras-o-que-preve-contrato-para-reforma-da-praca-jose-bonifacio-em-piracicaba.ghtml",
         "summary": "Projeto de reestruturação de Praça José Bonifácio, em Piracicaba Prefeitura de Piracicaba A Prefeitura de Piracicaba (SP) assinou o contrato com a empresa Shop Signs Obras e Serviços Ltda. para a execução das obras de re",
@@ -117,6 +107,16 @@
         "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/04/menina-de-7-anos-se-afoga-em-piscina-de-chacara-em-limeira-e-sofre-paradas-cardiorrespiratorias.ghtml",
         "summary": "Helicóptero durante a ocorrência Victor Taker/Divulgação Uma menina de 7 anos foi socorrida na manhã desta sexta-feira (4) após se afogar na piscina de uma chácara no Bairro do Porto, em Limeira (SP). A criança sofreu du",
         "image": "https://s2-g1.glbimg.com/zNo7YMj2pJRTHQj1xP1PKVsouO8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/k/eI1BUfSuu0doYQn7GnwQ/captura-de-tela-2026-12-04-130337.png",
+        "date": "04 de dez. de 2026",
+        "source": "G1 Piracicaba",
+        "tag": "G1 Piracicaba",
+        "cls": "brasil"
+      },
+      {
+        "title": "Piracicaba retira 31 toneladas de resíduos após chuvas; veja onde houve mais ações",
+        "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/04/piracicaba-retira-31-toneladas-de-residuos-apos-chuvas-veja-onde-houve-mais-acoes.ghtml",
+        "summary": "Limpeza após chuvas em Piracicaba Prefeitura de Piracicaba A Prefeitura de Piracicaba divulgou, nesta quinta-feira (3), um balanço das ações de limpeza urbana e drenagem realizadas em outubro e novembro de 2026. Segundo ",
+        "image": "https://s2-g1.glbimg.com/W41ZLfPJS7xmr2AUrrYNAtwxTR4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/h/An0fSFQoCWGbzlQhXTRg/prefeitura-retirou-cerca-de-31-ton-de-residuos-em-acoes-de-limpeza-em-outubro-e-novembro.jpg",
         "date": "04 de dez. de 2026",
         "source": "G1 Piracicaba",
         "tag": "G1 Piracicaba",
@@ -183,6 +183,16 @@
         "cls": "servicos"
       },
       {
+        "title": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
+        "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca img src= https://cdn.jsdelivr.net/gh/sergi",
+        "image": null,
+        "date": "05 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
         "title": "Shows na Central do Brasil iniciam comemoração do Trem do Samba",
         "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba",
         "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba img src= https://cdn.jsdelivr.net/gh/sergiosdlima/asse",
@@ -231,19 +241,29 @@
         "source": "Agência Brasil",
         "tag": "Agência Brasil",
         "cls": "brasil"
-      },
-      {
-        "title": "Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana",
-        "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
-        "summary": "p strong O Instituto Nacional de Meteorologia (Inmet) prevê chuvas e tempestades para diversas áreas do Brasil neste fim de semana e na segunda-feira (7). /strong img src= https://agenciabrasil.ebc.com.br/ebc.png?id=1711",
-        "image": null,
-        "date": "05 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
       }
     ],
     "esportes": [
+      {
+        "title": "Buta se manifesta após polêmica sobre contratação pelo São Paulo e desabafa: “Alguns comentários doeram”",
+        "link": "https://www.gazetaesportiva.com/times/sao-paulo/buta-se-manifesta-apos-polemica-sobre-contratacao-pelo-sao-paulo-e-desabafa-alguns-comentarios-doeram/",
+        "summary": "Buta se manifesta após polêmica sobre contratação pelo São Paulo e desabafa: “Alguns comentários doeram” O post Buta se manifesta após polêmica sobre contratação pelo São Paulo e desabafa: “Alguns comentários doeram” apa",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55496262486_7233deccdf_k.webp",
+        "date": "05 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
+        "title": "Monaco vence o Angers de virada e volta ao G3 do Campeonato Francês",
+        "link": "https://www.gazetaesportiva.com/times/monaco/monaco-vence-o-angers-de-virada-e-volta-ao-g3-do-campeonato-frances/",
+        "summary": "Monaco vence o Angers de virada e volta ao G3 do Campeonato Francês O post Monaco vence o Angers de virada e volta ao G3 do Campeonato Francês apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261205__D9LU764__v1__MidRes__FblFraLigue1MonacoAngers.webp",
+        "date": "05 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
       {
         "title": "Raphinha marca duas vezes, chega a 100 gols pelo Barcelona e comanda goleada sobre o Celta no Espanhol",
         "link": "https://www.gazetaesportiva.com/times/barcelona/raphinha-marca-duas-vezes-chega-a-100-gols-pelo-barcelona-e-comanda-goleada-sobre-o-celta-no-espanhol/",
@@ -279,26 +299,6 @@
         "link": "https://www.gazetaesportiva.com/times/manchester-united/pochettino-reage-a-protesto-e-quer-reconstruir-pontes-no-manchester-united/",
         "summary": "Pochettino reage a protesto e quer reconstruir pontes no Manchester United O post Pochettino reage a protesto e quer reconstruir pontes no Manchester United apareceu primeiro em Gazeta Esportiva.",
         "image": "https://static.gazetaesportiva.com/uploads/2026/12/xx9huh7a-1920Pochettino.webp",
-        "date": "05 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Veja as fotos de Brentford x Manchester City pelo Campeonato Inglês",
-        "link": "https://www.gazetaesportiva.com/times/manchester-city/veja-as-fotos-de-brentford-x-manchester-city-pelo-campeonato-ingles/",
-        "summary": "Veja as fotos de Brentford x Manchester City pelo Campeonato Inglês O post Veja as fotos de Brentford x Manchester City pelo Campeonato Inglês apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261205__D9LR9NA__v1__MidRes__FblEngPrBrentfordManCity.webp",
-        "date": "05 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Palmeiras chega a Brasília para final da Copa do Brasil e é recebido com festa da torcida",
-        "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-chega-a-brasilia-para-final-da-copa-do-brasil-e-e-recebido-com-festa-da-torcida/",
-        "summary": "Palmeiras chega a Brasília para final da Copa do Brasil e é recebido com festa O post Palmeiras chega a Brasília para final da Copa do Brasil e é recebido com festa da torcida apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/HYzWRhdXYAALTcB.webp",
         "date": "05 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
@@ -367,6 +367,26 @@
         "cls": ""
       },
       {
+        "title": "Trump concede perdão a Billie Holiday, condenada por posse de drogas em 1947",
+        "link": "https://www.infomoney.com.br/mercados/trump-perdao-postumo-billie-holiday/",
+        "summary": "Cantora de jazz havia sido condenada a um ano e um dia de prisão por um caso de posse de entorpecentes na Pensilvânia; perdão foi anunciado pelo Departamento de Justiça The post Trump concede perdão a Billie Holiday, con",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-05-195319-e1796511360358.png?fit=300%2C239&amp;quality=70&amp;strip=all",
+        "date": "05 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP",
+        "link": "https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/",
+        "summary": "rocedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar as atividades habituais na segunda-feira (7) The post Lula retira lesão de pele no braço e faz cirurgia nas",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/55636960030_366447a419_k.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "date": "05 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
         "title": "Por que sete cidades terão de eleger novos prefeitos neste domingo? Veja lista",
         "link": "https://www.infomoney.com.br/politica/eleicoes-suplementares-2026-sete-cidades/",
         "summary": "Eleitores de municípios de São Paulo, Minas Gerais, Maranhão e Rio Grande do Norte voltarão às urnas para escolher prefeitos e vice-prefeitos após decisões judiciais e administrativas The post Por que sete cidades terão ",
@@ -407,24 +427,24 @@
         "cls": "brasil"
       },
       {
-        "title": "Final da Copa do Brasil vai simular defesa antidrones para a Copa do Mundo Feminina",
-        "link": "https://www.infomoney.com.br/esportes/pf-teste-antidrones-final-copa-do-brasil/",
-        "summary": "Exercício será realizado neste domingo, em Brasília, e prevê restrição temporária ao voo de drones nas imediações do Mané Garrincha, das 13h às 19h The post Final da Copa do Brasil vai simular defesa antidrones para a Co",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/01/Estadio-Nacional-de-Brasilia-Mane-Garrincha-foto-de-Jose-Cruz-Agencia-Brasil.webp?fit=300%2C225&amp;quality=70&amp;strip=all",
+        "title": "Lula retira lesão no braço e faz cirurgia nas pálpebras em São Paulo",
+        "link": "https://exame.com/brasil/lula-retira-lesao-no-braco-e-faz-cirurgia-nas-palpebras-em-sao-paulo/",
+        "summary": "Procedimentos foram realizados neste sábado, 5, no Hospital Sírio-Libanês; presidente deve retomar atividades habituais na segunda-feira, 7",
+        "image": null,
         "date": "05 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
-        "title": "Irlanda apresenta novas propostas sobre emissão de CO₂ por automóveis na UE",
-        "link": "https://www.infomoney.com.br/business/irlanda-apresenta-novas-propostas-sobre-emissao-de-co%e2%82%82-por-automoveis-na-ue/",
-        "summary": "Na presidência rotativa da União Europeia por ‌seis meses, a Irlanda vem buscando resolver um impasse entre os países do bloco sobre o ritmo da descarbonização do setor automotivo The post Irlanda apresenta novas propost",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Veiculos-eletricos-e1796501299300.jpg?fit=300%2C166&amp;quality=70&amp;strip=all",
+        "title": "O segredo para viver até os 100 anos pode estar em uma pequena vila italiana",
+        "link": "https://exame.com/ciencia/o-segredo-para-viver-ate-os-100-anos-pode-estar-em-uma-pequena-vila-italiana/",
+        "summary": "Mulheres de Bolotana apresentam longevidade excepcional e ficam atrás apenas de Hong Kong em indicadores analisados por pesquisadores",
+        "image": null,
         "date": "05 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
         "title": "Obra de Picasso é furtada de museu em Minas Gerais",
@@ -460,26 +480,6 @@
         "title": "Nasa busca ajuda de empresas para evitar queda descontrolada do Hubble na Terra",
         "link": "https://exame.com/ciencia/nasa-busca-ajuda-de-empresas-para-evitar-queda-descontrolada-do-hubble-na-terra/",
         "summary": "Observatório espacial perde altitude gradualmente e pode reentrar na atmosfera entre 2033 e 2034; agência avalia três alternativas de intervenção",
-        "image": null,
-        "date": "05 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "CloudWalk assume patrocínio máster do Palmeiras",
-        "link": "https://exame.com/marketing/cloudwalk-assume-patrocinio-master-do-palmeiras/",
-        "summary": "Dona da InfinitePay e do agente de IA Pierre, fintech fechou um contrato de três anos com o clube paulista",
-        "image": null,
-        "date": "05 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Husky tem uma poderosa proteção contra o frio extremo — mas ela pode ser um problema",
-        "link": "https://exame.com/ciencia/husky-tem-uma-poderosa-protecao-contra-o-frio-extremo-mas-ela-pode-ser-um-problema/",
-        "summary": "A capacidade desses cães de suportar temperaturas abaixo de zero envolve mecanismos de regulação térmica que vão além da pelagem",
         "image": null,
         "date": "05 de dez. de 2026",
         "source": "Exame",
