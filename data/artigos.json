@@ -1,5 +1,115 @@
 [
   {
+    "id": "auto-2026-12-06-turbulencia-nas-acoes-de-ia-le",
+    "title": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
+    "description": "Gestores recorrem a opções com vencimentos mais longos diante das incertezas envolvendo Nvidia, relações entre Estados Unidos e China e investimentos em intelig",
+    "date": "2026-12-06",
+    "tag": "Financeiro",
+    "tagCls": "financeiro",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-turbulencia-nas-acoes-de-ia-leva-fundos-a-buscar-protec.html",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+    "id": "auto-2026-12-06-numero-de-processos-judiciais-",
+    "title": "Número de processos judiciais cresce 8% ao ano com chegada de IAs",
+    "description": "Startup Enter desenvolveu tecnologia para apoiar empresas no contencioso de massa; OAB questiona modelo de atuação",
+    "date": "2026-12-06",
+    "tag": "Política",
+    "tagCls": "governo",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-numero-de-processos-judiciais-cresce-8-ao-ano-com-chega.html",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+    "id": "auto-2026-12-06-lula-diz-que-nao-havera-cortes",
+    "title": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
+    "description": "Presidente descarta mudanças nos benefícios sociais, mas admite ampliar fiscalização; governo deve apresentar proposta de contenção de gastos nesta segunda-feir",
+    "date": "2026-12-06",
+    "tag": "Financeiro",
+    "tagCls": "financeiro",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-a.html",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+    "id": "auto-2026-12-06-ia-e-o-que-mais-vai-criar-e-de",
+    "title": "IA é o que mais vai criar e deslocar empregos até 2032, diz Fórum Econômico Mundial",
+    "description": "A IA é o que mais vai impulsionar a criação de vagas, com 19 milhões de novos postos, e o deslocamento, com 18 milhões de empregos no período, acima do que qual",
+    "date": "2026-12-06",
+    "tag": "Financeiro",
+    "tagCls": "financeiro",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032-.html",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+    "id": "auto-2026-12-06-eisenkot-anuncia-que-formara-n",
+    "title": "Eisenkot anuncia que formará novo governo de minoria em Israel",
+    "description": "Anúncio foi feito neste domingo, 6, horas antes do prazo final",
+    "date": "2026-12-06",
+    "tag": "Negócios",
+    "tagCls": "",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-eisenkot-anuncia-que-formara-novo-governo-de-minoria-em.html",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+    "id": "auto-2026-12-06-trump-pede-corte-gigante-de-ju",
+    "title": "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta",
+    "description": "Presidente diz que o mercado imobiliário está \"morto\" por causa do banco central; economistas ouvidos por Reuters e Bloomberg preveem alta para a faixa de 4% a ",
+    "date": "2026-12-06",
+    "tag": "Negócios",
+    "tagCls": "",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-trump-pede-corte-gigante-de-juros-mas-mercado-espera-al.html",
+    "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80"
+  },
+  {
+    "id": "auto-2026-12-06-presidente-do-bb-diz-que-banco",
+    "title": "Presidente do BB diz que banco melhorará resultados até 1º tri de 2027",
+    "description": "Estatal registrou queda de 66,5% no lucro do 3º trimestre; Tarciana Medeiros projeta um ano de cautela em 2027 e retomada do crescimento em 2028",
+    "date": "2026-12-06",
+    "tag": "Política",
+    "tagCls": "governo",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-presidente-do-bb-diz-que-banco-melhorara-resultados-ate.html",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+    "id": "auto-2026-12-06-eua-alertam-para-risco-de-ataq",
+    "title": "EUA alertam para risco de ataques a bares na Guatemala",
+    "description": "Embaixada cita planos da MS-13 em áreas turísticas; governo guatemalteco anuncia operações preventivas na capital",
+    "date": "2026-12-06",
+    "tag": "Política",
+    "tagCls": "governo",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-eua-alertam-para-risco-de-ataques-a-bares-na-guatemala.html",
+    "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80"
+  },
+  {
+    "id": "auto-2026-12-06-calendario-economico-decisoes-",
+    "title": "Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana",
+    "description": "Tudo o que o investidor precisa saber antes de operar na semana\nThe post Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana app",
+    "date": "2026-12-06",
+    "tag": "Financeiro",
+    "tagCls": "financeiro",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-calendario-economico-decisoes-de-juros-no-brasil-e-nos-.html",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
+    "id": "auto-2026-12-06-filhos-de-bolsonaro-criticam-a",
+    "title": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
+    "description": "Carlos, Eduardo e Flávio Bolsonaro criticaram nas redes sociais políticos de direita que, na avaliação deles, tentam se desvincular do legado do ex-presidente\nT",
+    "date": "2026-12-06",
+    "tag": "Financeiro",
+    "tagCls": "financeiro",
+    "readMin": 3,
+    "url": "noticias/2026-12-06-filhos-de-bolsonaro-criticam-aliados-apos-nikolas-deixa.html",
+    "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80"
+  },
+  {
     "id": "acad-2026-12-05-aumento-acidentes-rodovia-luiz-de-queiroz-sp-304",
     "title": "Aumento de acidentes na SP-304 desafia medidas de segurança",
     "description": "Entenda o aumento de 13,1% nos acidentes na Rodovia Luiz de Queiroz (SP-304) e seu impacto na região de Campinas.",
