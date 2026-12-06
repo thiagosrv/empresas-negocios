@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T22:57:49.105Z",
+  "updated": "2026-12-06T03:49:51.836Z",
   "feeds": {
     "campinas": [
       {
         "title": "Campinas registra menor temperatura máxima para dezembro em 26 anos",
         "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/05/campinas-registra-menor-temperatura-maxima-para-dezembro-em-26-anos.ghtml",
-        "summary": "Quem saiu de casa neste sábado (5) em Campinas encontrou um cenário pouco comum para o mês de dezembro. Em vez do calor típico do período que antecede o verão, a cidade teve céu encoberto, chuva fina e temperaturas próxi",
+        "summary": "Campinas pode registrar a terceira menor máxima de dezembro da série histórica Quem saiu de casa neste sábado (5) em Campinas encontrou um cenário pouco comum para o mês de dezembro. Em vez do calor típico do período que",
         "image": "https://s2-g1.glbimg.com/H0_zlMS1bobIrPqv2Gf8x-l9-dw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/w/HKTaqlQ9mm41Dbpckkhw/e2-maximas-dezembro-cp004oah-2026-12-05-19-01-11.mxf-snapshot-01.09.881.jpg",
         "date": "05 de dez. de 2026",
         "source": "G1 Campinas",
@@ -183,6 +183,26 @@
         "cls": "servicos"
       },
       {
+        "title": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
+        "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj img src= https://cdn.jsdelivr.net/gh/sergiosdlima/asse",
+        "image": null,
+        "date": "05 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp img src= https://cdn.jsdelivr.net/gh/sergiosdlima",
+        "image": null,
+        "date": "05 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
         "title": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
         "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
         "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca img src= https://cdn.jsdelivr.net/gh/sergi",
@@ -221,84 +241,64 @@
         "source": "Agência Brasil",
         "tag": "Agência Brasil",
         "cls": "brasil"
-      },
-      {
-        "title": "Seleção feminina sofre virada do Japão em último compromisso do ano",
-        "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-feminina-sofre-virada-do-japao-em-ultimo-compromisso-do-ano",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-feminina-sofre-virada-do-japao-em-ultimo-compromisso-do-ano img src= https://cdn.jsdelivr.net/gh/sergiosdlima",
-        "image": null,
-        "date": "05 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Moraes pede vista em julgamento sobre escolas cívico-militares em SP",
-        "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e",
-        "image": null,
-        "date": "05 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
       }
     ],
     "esportes": [
       {
-        "title": "Buta se manifesta após polêmica sobre contratação pelo São Paulo e desabafa: “Alguns comentários doeram”",
-        "link": "https://www.gazetaesportiva.com/times/sao-paulo/buta-se-manifesta-apos-polemica-sobre-contratacao-pelo-sao-paulo-e-desabafa-alguns-comentarios-doeram/",
-        "summary": "Buta se manifesta após polêmica sobre contratação pelo São Paulo e desabafa: “Alguns comentários doeram” O post Buta se manifesta após polêmica sobre contratação pelo São Paulo e desabafa: “Alguns comentários doeram” apa",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55496262486_7233deccdf_k.webp",
+        "title": "Fluminense vence Brusque e encerra jejum na Superliga feminina",
+        "link": "https://www.gazetaesportiva.com/campeonatos/superliga-feminina-de-volei/fluminense-vence-abel-moda-e-finda-jejum-na-superliga-feminina/",
+        "summary": "Fluminense vence Brusque e finda jejum na Superliga feminina O post Fluminense vence Brusque e encerra jejum na Superliga feminina apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55692506690_dc012bffba_o.webp",
+        "date": "06 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
+        "title": "Abel diz ter visto DVD de Renato e brinca com comparação a CR7 antes de Grêmio x Palmeiras",
+        "link": "https://www.gazetaesportiva.com/campeonatos/copa-do-brasil/abel-brinca-renato-gaucho-comparacao-cr7/",
+        "summary": "Abel diz ter visto DVD de Renato e brinca com comparação com CR7 O post Abel diz ter visto DVD de Renato e brinca com comparação a CR7 antes de Grêmio x Palmeiras apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55692230459_515d5fd048_o.webp",
+        "date": "06 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
+        "title": "Corinthians perde para o Fluminense nos pênaltis e é eliminado da Copinha feminina",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-perde-para-o-fluminense-nos-penaltis-e-e-eliminado-da-copinha-feminina/",
+        "summary": "Corinthians elimina Fluminense nos pênaltis e vai às semis da Copinha feminina O post Corinthians perde para o Fluminense nos pênaltis e é eliminado da Copinha feminina apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/imagem_2026-12-05_210857928-1.webp",
+        "date": "06 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
+        "title": "Inglaterra e Itália se classificam para Copa do Mundo feminina de 2027",
+        "link": "https://www.gazetaesportiva.com/campeonatos/copa-do-mundo-feminina/inglaterra-e-italia-se-classificam-para-copa-do-mundo-feminina-de-2027/",
+        "summary": "Inglaterra e Itália se classificam para Copa do Mundo feminina de 2027 O post Inglaterra e Itália se classificam para Copa do Mundo feminina de 2027 apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261205__D9LM8ZA__v1__MidRes__FblEngUkrWomenWc2027.webp",
         "date": "05 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Monaco vence o Angers de virada e volta ao G3 do Campeonato Francês",
-        "link": "https://www.gazetaesportiva.com/times/monaco/monaco-vence-o-angers-de-virada-e-volta-ao-g3-do-campeonato-frances/",
-        "summary": "Monaco vence o Angers de virada e volta ao G3 do Campeonato Francês O post Monaco vence o Angers de virada e volta ao G3 do Campeonato Francês apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261205__D9LU764__v1__MidRes__FblFraLigue1MonacoAngers.webp",
+        "title": "Renato diz que Palmeiras é mais forte, mas destaca fator psicológico no Grêmio: Livre, leve e solto",
+        "link": "https://www.gazetaesportiva.com/times/gremio/renato-diz-que-palmeiras-e-mais-forte-mas-destaca-fator-psicologico-no-gremio-livre-leve-e-solto/",
+        "summary": "Renato diz que Palmeiras é mais forte, mas destaca fator psicológico no Grêmio O post Renato diz que Palmeiras é mais forte, mas destaca fator psicológico no Grêmio: Livre, leve e solto apareceu primeiro em Gazeta Esport",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55692050986_2515a1fd97_c.webp",
         "date": "05 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Raphinha marca duas vezes, chega a 100 gols pelo Barcelona e comanda goleada sobre o Celta no Espanhol",
-        "link": "https://www.gazetaesportiva.com/times/barcelona/raphinha-marca-duas-vezes-chega-a-100-gols-pelo-barcelona-e-comanda-goleada-sobre-o-celta-no-espanhol/",
-        "summary": "Raphinha marca duas vezes, chega a 100 gols pelo Barcelona e comanda goleada sobre o Celta pelo Espanhol O post Raphinha marca duas vezes, chega a 100 gols pelo Barcelona e comanda goleada sobre o Celta no Espanhol apare",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261205__D9LX2AA__v3__HighRes__FblEspLigaBarcelonaCeltaVigo.webp",
-        "date": "05 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Haaland marca, mas City cede empate ao Brentford no fim pelo Inglês",
-        "link": "https://www.gazetaesportiva.com/times/manchester-city/haaland-marca-mas-city-cede-empate-ao-brentford-no-fim-pelo-ingles/",
-        "summary": "Haaland marca, mas City cede empate ao Brentford no fim pelo Inglês O post Haaland marca, mas City cede empate ao Brentford no fim pelo Inglês apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261205__D9LV3DR__v1__MidRes__FblEngPrBrentfordManCity.webp",
-        "date": "05 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Veja as fotos de Monaco x Angers pelo Campeonato Francês",
-        "link": "https://www.gazetaesportiva.com/times/monaco/veja-as-fotos-de-monaco-x-angers-pelo-campeonato-frances/",
-        "summary": "O post Veja as fotos de Monaco x Angers pelo Campeonato Francês apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261205__D9LU4ZW__v1__MidRes__FblFraLigue1MonacoAngers.webp",
-        "date": "05 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Pochettino reage a protesto e quer reconstruir pontes no Manchester United",
-        "link": "https://www.gazetaesportiva.com/times/manchester-united/pochettino-reage-a-protesto-e-quer-reconstruir-pontes-no-manchester-united/",
-        "summary": "Pochettino reage a protesto e quer reconstruir pontes no Manchester United O post Pochettino reage a protesto e quer reconstruir pontes no Manchester United apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/xx9huh7a-1920Pochettino.webp",
+        "title": "Abel descarta surpreender em final e vê Grêmio leve contra o Palmeiras: Tirou um peso das costas",
+        "link": "https://www.gazetaesportiva.com/times/palmeiras/abel-descarta-surpreender-em-final-e-ve-gremio-leve-contra-o-palmeiras-tirou-um-peso-das-costas/",
+        "summary": "Abel descarta surpreender em final e vê Grêmio \"leve\" contra o Palmeiras O post Abel descarta surpreender em final e vê Grêmio leve contra o Palmeiras: Tirou um peso das costas apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/05122026_cg_palmeiras_8970_6.webp",
         "date": "05 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
@@ -427,6 +427,36 @@
         "cls": "brasil"
       },
       {
+        "title": "De Jake Gyllenhaal a Jensen Ackles: como foi o sábado no Palco Omelete da CCXP26",
+        "link": "https://exame.com/pop/de-jake-gyllenhaal-a-jensen-ackles-como-foi-o-sabado-no-palco-omelete-da-ccxp26/",
+        "summary": "EXAME acompanhou a programação do palco, onde fãs que madrugaram na fila esperaram horas para ver de perto seus ídolos",
+        "image": null,
+        "date": "05 de dez. de 2026",
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
+      },
+      {
+        "title": "Bolsonaro recebe alta após 15 dias na UTI e volta à prisão domiciliar",
+        "link": "https://exame.com/brasil/bolsonaro-recebe-alta-apos-15-dias-na-uti-e-volta-a-prisao-domiciliar/",
+        "summary": "O ex-presidente estava internado desde 20 de novembro com suboclusão intestinal e broncopneumonia. Segundo o hospital, ele seguirá em acompanhamento médico em casa",
+        "image": null,
+        "date": "05 de dez. de 2026",
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
+      },
+      {
+        "title": "Pinturas rupestres de quase 68 mil anos podem desaparecer com as mudanças climáticas",
+        "link": "https://exame.com/ciencia/pinturas-rupestres-de-quase-68-mil-anos-podem-desaparecer-com-as-mudancas-climaticas/",
+        "summary": "Cristais de sal estão rachando as paredes das cavernas na Indonésia, onde arqueólogos registraram perdas de fragmentos de arte rupestre em menos de cinco meses",
+        "image": null,
+        "date": "05 de dez. de 2026",
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
+      },
+      {
         "title": "Lula retira lesão no braço e faz cirurgia nas pálpebras em São Paulo",
         "link": "https://exame.com/brasil/lula-retira-lesao-no-braco-e-faz-cirurgia-nas-palpebras-em-sao-paulo/",
         "summary": "Procedimentos foram realizados neste sábado, 5, no Hospital Sírio-Libanês; presidente deve retomar atividades habituais na segunda-feira, 7",
@@ -450,36 +480,6 @@
         "title": "Obra de Picasso é furtada de museu em Minas Gerais",
         "link": "https://exame.com/casual/obra-de-picasso-e-furtada-de-museu-em-minas-gerais/",
         "summary": "Peça estava exposta havia cerca de 25 anos no Museu de Arte Murilo Mendes, em Juiz de Fora; cerâmica semelhante foi vendida por US$ 10,8 mil",
-        "image": null,
-        "date": "05 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Popular alimento coreano contém bactéria que pode ajudar a eliminar nanoplásticos",
-        "link": "https://exame.com/ciencia/popular-alimento-coreano-contem-bacteria-que-pode-ajudar-a-eliminar-nanoplasticos/",
-        "summary": "Microrganismo isolado do kimchi capturou 87% das partículas de plástico em laboratório e mais que dobrou sua eliminação em testes com camundongos",
-        "image": null,
-        "date": "05 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Fim de semana tem chuva forte no Sudeste e no Centro-Oeste; veja previsão",
-        "link": "https://exame.com/brasil/fim-de-semana-tem-chuva-forte-no-sudeste-e-no-centro-oeste-veja-previsao/",
-        "summary": "Maiores volumes são esperados em São Paulo, Minas Gerais e Mato Grosso do Sul",
-        "image": null,
-        "date": "05 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Nasa busca ajuda de empresas para evitar queda descontrolada do Hubble na Terra",
-        "link": "https://exame.com/ciencia/nasa-busca-ajuda-de-empresas-para-evitar-queda-descontrolada-do-hubble-na-terra/",
-        "summary": "Observatório espacial perde altitude gradualmente e pode reentrar na atmosfera entre 2033 e 2034; agência avalia três alternativas de intervenção",
         "image": null,
         "date": "05 de dez. de 2026",
         "source": "Exame",
