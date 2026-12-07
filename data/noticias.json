@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-06T22:08:58.958Z",
+  "updated": "2026-12-07T03:08:04.550Z",
   "feeds": {
     "campinas": [
+      {
+        "title": "Chuva alaga mercado em Americana",
+        "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/chuva-alaga-mercado-em-americana.ghtml",
+        "summary": "Chuva alaga mercado em Americana A chuva deste domingo (6) provocou alagamento na entrada e no interior de uma unidade do supermercado São Vicente, na Avenida de Cillo, no Jardim São José, em Americana (SP). Imagens most",
+        "image": "https://s2-g1.glbimg.com/FsDfuEUNkNxX0cPao80j_zqS7Zc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/e/DEJDBoQpaS3cKN99cnLQ/design-sem-nome-4-.png",
+        "date": "06 de dez. de 2026",
+        "source": "G1 Campinas",
+        "tag": "G1 Campinas",
+        "cls": "brasil"
+      },
+      {
+        "title": "Avião da Azul que saiu de Viracopos para Araçatuba retorna a Campinas após questão técnica",
+        "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/aviao-da-azul-que-saiu-de-viracopos-para-aracatuba-retorna-a-campinas-apos-questao-tecnica.ghtml",
+        "summary": "Avião da Azul que saiu de Viracopos para Araçatuba retorna a Campinas após questão técnica Reprodução/Flightradar Um avião da Azul que decolou do Aeroporto Internacional de Viracopos, em Campinas (SP), com destino a Araç",
+        "image": "https://s2-g1.glbimg.com/cF1RH3Rn4u1qUjGp9oLSp8_q4TE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/j/8NAVpwTXaRQSDR8LSGjA/design-sem-nome-3-.png",
+        "date": "06 de dez. de 2026",
+        "source": "G1 Campinas",
+        "tag": "G1 Campinas",
+        "cls": "brasil"
+      },
       {
         "title": "Com 32,6 mil emplacamentos, Campinas ganha, em média, 97 veículos novos por dia",
         "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/com-326-mil-emplacamentos-campinas-ganha-em-media-97-veiculos-novos-por-dia.ghtml",
@@ -38,26 +58,6 @@
         "summary": "Entenda o racismo em comentários sobre cabelo crespo de repórter em SP \"Juba\", \"petróleo jorrando\" e \"cabelo para voar\". Há quem justifique esses comentários pejorativos como \"brincadeiras\" ou apontamentos comuns, mas pa",
         "image": "https://s2-g1.glbimg.com/tLsId64DpNFthcd2ju-Jfrl3Nl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/C/aZNQhQSkyMMgAkviTJTQ/greg.png",
         "date": "06 de dez. de 2026",
-        "source": "G1 Campinas",
-        "tag": "G1 Campinas",
-        "cls": "brasil"
-      },
-      {
-        "title": "Menina haitiana que conseguiu cirurgia de fissura pelo SUS aos 4 anos foi entregue à tutora ainda bebê",
-        "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/menina-haitiana-que-conseguiu-cirurgia-de-fissura-pelo-sus-aos-4-anos-foi-entregue-a-tutora-ainda-bebe.ghtml",
-        "summary": "Menina do Haiti encontra tratamento em Campinas para corrigir fissura labial Aos quase 5 anos, Miscarline chegou ao Brasil para tratar uma fissura bilateral nos lábios e no céu da boca. A menina haitiana passou por uma c",
-        "image": "https://s2-g1.glbimg.com/IaAvulY3HDMTHLp7jS5K3t5kMfw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/9/qBRALBQmen3UYS4bRLBg/annie.png",
-        "date": "06 de dez. de 2026",
-        "source": "G1 Campinas",
-        "tag": "G1 Campinas",
-        "cls": "brasil"
-      },
-      {
-        "title": "Campinas registra menor temperatura máxima para dezembro em 26 anos",
-        "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/05/campinas-registra-menor-temperatura-maxima-para-dezembro-em-26-anos.ghtml",
-        "summary": "Campinas pode registrar a terceira menor máxima de dezembro da série histórica Quem saiu de casa neste sábado (5) em Campinas encontrou um cenário pouco comum para o mês de dezembro. Em vez do calor típico do período que",
-        "image": "https://s2-g1.glbimg.com/H0_zlMS1bobIrPqv2Gf8x-l9-dw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/w/HKTaqlQ9mm41Dbpckkhw/e2-maximas-dezembro-cp004oah-2026-12-05-19-01-11.mxf-snapshot-01.09.881.jpg",
-        "date": "05 de dez. de 2026",
         "source": "G1 Campinas",
         "tag": "G1 Campinas",
         "cls": "brasil"
@@ -123,6 +123,16 @@
         "cls": "brasil"
       },
       {
+        "title": "Americana recebe veículo do Governo de SP para fortalecer ações do Fundo Social",
+        "link": "https://jornalamericanense.com.br/cidades/americana-recebe-veiculo-do-governo-de-sp-para-fortalecer-acoes-do-fundo-social/",
+        "summary": "A Prefeitura de Americana recebeu, nesta sexta-feira (4), um veículo utilitário zero-quilômetro do Governo do Estado de São Paulo para reforçar a estrutura de trabalho do Fundo Social de Solidariedade do município. A ent",
+        "image": null,
+        "date": "07 de dez. de 2026",
+        "source": "Americanense",
+        "tag": "Americanense",
+        "cls": "servicos"
+      },
+      {
         "title": "FGTS Digital: Empresas devem redobrar atenção nas rescisões de dezembro",
         "link": "https://jornalamericanense.com.br/economia/fgts-digital-empresas-devem-redobrar-atencao-nas-rescisoes-de-dezembro/",
         "summary": "O encerramento do ano costuma trazer uma série de obrigações adicionais para as empresas, especialmente nos setores de Recursos Humanos e departamento pessoal. Além do pagamento do 13º salário, o período concentra férias",
@@ -173,14 +183,14 @@
         "cls": "servicos"
       },
       {
-        "title": "Comércio de rua de Santa Bárbara d’Oeste inicia horário especial de fim de ano nesta sexta-feira",
-        "link": "https://jornalamericanense.com.br/cidades/comercio-de-rua-de-santa-barbara-doeste-inicia-horario-especial-de-fim-de-ano-nesta-sexta-feira/",
-        "summary": "No feriado de aniversário da cidade, as lojas poderão abrir das 9h às 15h. A partir de segunda-feira (7), o calendário prevê atendimento até as 22h em dias úteis, até 23 de dezembro. O comércio de rua de Santa Bárbara d’",
+        "title": "Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil",
+        "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil img src= https://cdn.jsdelivr.net/gh/sergiosdlima",
         "image": null,
-        "date": "02 de dez. de 2026",
-        "source": "Americanense",
-        "tag": "Americanense",
-        "cls": "servicos"
+        "date": "06 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
       },
       {
         "title": "Governo discute neste domingo ações contra queimadas",
@@ -231,74 +241,64 @@
         "source": "Agência Brasil",
         "tag": "Agência Brasil",
         "cls": "brasil"
-      },
-      {
-        "title": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
-        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino img src= https://cdn.jsdelivr.net/gh/sergiosdli",
-        "image": null,
-        "date": "06 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
       }
     ],
     "esportes": [
       {
-        "title": "Com gol no fim, Marselha bate Nice e assume vice-liderança do Francês",
-        "link": "https://www.gazetaesportiva.com/times/olympique-de-marselha/com-gol-no-fim-marselha-bate-nice-e-assume-vice-lideranca-do-frances/",
-        "summary": "Com gol no fim, Marselha bate Nice e assume vice-liderança do Francês O post Com gol no fim, Marselha bate Nice e assume vice-liderança do Francês apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261129__D8YG7RE__v1__MidRes__FblFraLigue1AuxerreMarseille.webp",
-        "date": "06 de dez. de 2026",
+        "title": "Confira todos os premiados da 23ª edição do troféu Mesa Redonda",
+        "link": "https://www.gazetaesportiva.com/trofeu-mesa-redonda/confira-todos-os-premiados-da-23a-edicao-do-trofeu-mesa-redonda/",
+        "summary": "Confira todos os premiados da 23ª edição do troféu Mesa Redonda O post Confira todos os premiados da 23ª edição do troféu Mesa Redonda apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/DSC_1497.webp",
+        "date": "07 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Palmeiras iguala número de títulos nacionais do Flamengo, e Supercopa vira tira-teima",
-        "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-iguala-numero-de-titulos-nacionais-do-flamengo-e-supercopa-vira-tira-teima/",
-        "summary": "Palmeiras iguala número de títulos nacionais do Flamengo, e Supercopa vira tira-teima O post Palmeiras iguala número de títulos nacionais do Flamengo, e Supercopa vira tira-teima apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/supercopa_rei_a_masculino_supercopa_rei_26012026_28_aa39106d8e.webp",
-        "date": "06 de dez. de 2026",
+        "title": "Zagueiro do Grêmio, Wallace discorda de pênalti marcado para o Palmeiras e diz ter sido empurrado",
+        "link": "https://www.gazetaesportiva.com/times/gremio/wallace-contesta-penalti-gremio-palmeiras-final-copa-do-brasil/",
+        "summary": "Zagueiro do Grêmio, Wallace discorda de pênalti marcado para o Palmeiras e diz ter sido empurrado O post Zagueiro do Grêmio, Wallace discorda de pênalti marcado para o Palmeiras e diz ter sido empurrado apareceu primeiro",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__AGIF878635__v1__MidRes__BrazilianCup2026GremioVsPalmeiras-1.webp",
+        "date": "07 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Com gol de bicicleta, Milan vence Parma e embola G4 do Italiano",
-        "link": "https://www.gazetaesportiva.com/times/milan/com-gol-de-bicicleta-milan-vence-parma-e-embola-g4-do-italiano/",
-        "summary": "Neste domingo, o Milan bateu o Parma por 1 a 0, pela 14ª rodada do Campeonato Italiano, no San Siro, em Milão (ITA). O gol da vitória saiu na reta final do jogo, dos pés de Ardon Jashari, que marcou de bicicleta. Veja ta",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NV232__v1__MidRes__FblItaSerieaAcMilanParma.webp",
-        "date": "06 de dez. de 2026",
+        "title": "Renato Gaúcho avalia fim de ano do Grêmio como positivo e despista sobre renovação",
+        "link": "https://www.gazetaesportiva.com/times/gremio/renato-gaucho-avalia-temporada-gremio-renovacao-2027/",
+        "summary": "Renato Gaúcho avalia fim de ano do Grêmio como positivo e despista sobre renovação O post Renato Gaúcho avalia fim de ano do Grêmio como positivo e despista sobre renovação apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NJ8DU__v1__MidRes__FblBraCopaDoBrasilGremioPalmeiras.webp",
+        "date": "07 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Penta, Palmeiras sobe em ranking de títulos da Copa do Brasil; veja todos os campeões",
-        "link": "https://www.gazetaesportiva.com/campeonatos/copa-do-brasil/penta-palmeiras-sobe-em-ranking-de-titulos-da-copa-do-brasil-veja-todos-os-campeoes/",
-        "summary": "Penta, Palmeiras empata com Grêmio em títulos da Copa do Brasil; veja todos os campeões O post Penta, Palmeiras sobe em ranking de títulos da Copa do Brasil; veja todos os campeões apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NN86X__v1__MidRes__FblBraCopaDoBrasilGremioPalmeiras.webp",
-        "date": "06 de dez. de 2026",
+        "title": "Aniversariante, Flaco comemora gol em final e exalta ambição do Palmeiras: Muita fome de vencer",
+        "link": "https://www.gazetaesportiva.com/times/palmeiras/aniversariante-flaco-comemora-gol-em-final-e-exalta-ambicao-do-palmeiras-muita-fome-de-vencer/",
+        "summary": "Aniversariante, Flaco comemora gol e título e exalta ambição do Palmeiras O post Aniversariante, Flaco comemora gol em final e exalta ambição do Palmeiras: Muita fome de vencer apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9NJ8F7__v1__MidRes__FblBraCopaDoBrasilGremioPalmeiras.webp",
+        "date": "07 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Melhores momentos: Charlotte FC 3 x 1 FC Cincinnati pela MLS",
-        "link": "https://www.gazetaesportiva.com/mls/melhores-momentos-charlotte-fc-3-x-1-fc-cincinnati-pela-mls/",
-        "summary": "Melhores momentos: Charlotte FC 3 x 1 FC Cincinnati pela MLS O post Melhores momentos: Charlotte FC 3 x 1 FC Cincinnati pela MLS apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/Charlo.webp",
-        "date": "06 de dez. de 2026",
+        "title": "Abel diz viver sua melhor versão após terceiro título do Palmeiras em 2026: Estou mais leve",
+        "link": "https://www.gazetaesportiva.com/times/palmeiras/abel-diz-viver-sua-melhor-versao-apos-terceiro-titulo-do-palmeiras-em-2026-estou-mais-leve/",
+        "summary": "Abel Ferreira afirmou que vive sua melhor versão como treinador após a conquista da Copa do Brasil, o terceiro título do Palmeiras na temporada de 2026. Após a vitória por 2 a 1 sobre o Grêmio, o português explicou que p",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261128__D8X7828__v1__MidRes__FblLibertadoresPalmeirasEstudiantes.webp",
+        "date": "07 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Weverton destaca necessidade de crescimento do Grêmio após vice na Copa do Brasil",
-        "link": "https://www.gazetaesportiva.com/times/gremio/weverton-destaca-necessidade-de-crescimento-do-gremio-apos-vice-na-copa-do-brasil/",
-        "summary": "Weverton destaca necessidade de crescimento do Grêmio após vice na Copa do Brasil O post Weverton destaca necessidade de crescimento do Grêmio após vice na Copa do Brasil apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55687131341_9365dfa5f6_o-2.webp",
+        "title": "Presidente eleito do Corinthians, Janikian garante Seedorf e Julio Cesar para 2027",
+        "link": "https://www.gazetaesportiva.com/times/corinthians/sergio-janikian-mantem-seedorf-julio-cesar-corinthians-2027/",
+        "summary": "Presidente eleito do Corinthians, Janikian garante Seedorf e Julio Cesar para 2027 O post Presidente eleito do Corinthians, Janikian garante Seedorf e Julio Cesar para 2027 apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/11/17959108599ef2ed4b7fd2c810847ffa5fa85bce38.webp",
         "date": "06 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
@@ -367,6 +367,26 @@
         "cls": ""
       },
       {
+        "title": "Milei volta a criticar Lula em suas redes sociais",
+        "link": "https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/",
+        "summary": "O líder argentino aproveitou a oportunidade para dizer que Lula \"pretende impor sua política protecionista que prejudica todo o Mercosul em favor de seus amigos\" The post Milei volta a criticar Lula em suas redes sociais",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/2026-09-23T153541Z_807038525_RC23PNANFL5E_RTRMADP_3_UN-ASSEMBLY.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "date": "06 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Netanyahu ameaça derrubar eventual governo liderado por Eisenkot",
+        "link": "https://www.infomoney.com.br/mundo/netanyahu-ameaca-derrubar-eventual-governo-liderado-por-eisenkot/",
+        "summary": "Netanyahu acusa Eisenkot de planejar formar \"um governo controlado pelos partidos árabes que apoiam o terrorismo\" e convoca parlamentares a votar contra a iniciativa The post Netanyahu ameaça derrubar eventual governo li",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Benjamin-Netanyahu.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "date": "06 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
         "title": "Palmeiras decide no 1º tempo, vence Grêmio e é pentacampeão da Copa do Brasil",
         "link": "https://www.infomoney.com.br/esportes/palmeiras-decide-no-1o-tempo-vence-gremio-e-e-pentacampeao-da-copa-do-brasil/",
         "summary": "O pentacampeonato do torneio foi assegurado pelo time de Abel Ferreira neste domingo, com vitória por 2 a 1 sobre o Grêmio no Mané Garrincha, em Brasília The post Palmeiras decide no 1º tempo, vence Grêmio e é pentacampe",
@@ -407,24 +427,24 @@
         "cls": "brasil"
       },
       {
-        "title": "Ansiedade de domingo: por que tantos jovens têm dificuldade para dormir?",
-        "link": "https://www.infomoney.com.br/saude/ansiedade-domingo-sunday-scaries-dificuldade-dormir/",
-        "summary": "Preocupações com o trabalho e as tarefas da semana estão entre os fatores que podem prejudicar o descanso; veja como lidar com o problema The post Ansiedade de domingo: por que tantos jovens têm dificuldade para dormir? ",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/10/uday-mittal-bwKtz4YVtmA-unsplash.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "title": "Governo leva Força Nacional do SUS a 86 aldeias e amplia combate ao fogo no Pará",
+        "link": "https://exame.com/esg/governo-leva-forca-nacional-do-sus-a-86-aldeias-e-amplia-combate-ao-fogo-no-para/",
+        "summary": "Sete ministérios se reuniram em Santarém para definir as próximas etapas de uma operação com brigadistas, aviões-tanque, cestas de alimentos e reforço policial",
+        "image": null,
         "date": "06 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
-        "title": "Wall Street terá pregão de 23 horas por dia a partir deste domingo; veja o que muda",
-        "link": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
-        "summary": "Nasdaq e NYSE Arca ampliam horários de negociação para atender à demanda global por ações americanas; especialistas alertam para riscos de operar em períodos de menor liquidez The post Wall Street terá pregão de 23 horas",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/wall-street-alta.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
+        "title": "CCXP26: festival recupera público, mira R$ 1 bilhão e 'está atento ao mercado'",
+        "link": "https://exame.com/pop/ccxp26-festival-recupera-publico-mira-r-1-bilhao-e-esta-atento-ao-mercado/",
+        "summary": "Diretor de Produto do festival, diz que vender a CCXP não está nos planos, mas que a empresa conversa com gente do mundo inteiro; dona do evento mantém a meta de R$ 1 bilhão em receita até 2030",
+        "image": null,
         "date": "06 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
         "title": "Aposta de R$ 6 no interior do Ceará leva sozinha R$ 128 milhões da Mega-Sena",
@@ -460,26 +480,6 @@
         "title": "Eisenkot anuncia que formará novo governo de minoria em Israel",
         "link": "https://exame.com/mundo/eisenkot-anuncia-que-tem-votos-para-formar-novo-governo-em-israel/",
         "summary": "Anúncio foi feito neste domingo, 6, horas antes do prazo final",
-        "image": null,
-        "date": "06 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Apresentada por Marta, arara Zanara é a mascote da Copa do Mundo Feminina de 2027",
-        "link": "https://exame.com/esporte/apresentada-por-marta-arara-zanara-e-a-mascote-da-copa-do-mundo-feminina-de-2027/",
-        "summary": "Personagem nativa da Mata Atlântica será jogável em games e chega a 200 dias de um Mundial que já vendeu mais de 518 mil ingressos em 24 horas",
-        "image": null,
-        "date": "06 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta",
-        "link": "https://exame.com/invest/mercados/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed-na-quarta/",
-        "summary": "Presidente diz que o mercado imobiliário está \"morto\" por causa do banco central; economistas ouvidos por Reuters e Bloomberg preveem alta para a faixa de 4% a 4,25% na quarta",
         "image": null,
         "date": "06 de dez. de 2026",
         "source": "Exame",
