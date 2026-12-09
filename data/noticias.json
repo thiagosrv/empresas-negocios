@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:03:19.785Z",
+  "updated": "2026-12-09T02:21:56.481Z",
   "feeds": {
     "campinas": [
       {
@@ -123,6 +123,16 @@
         "cls": "brasil"
       },
       {
+        "title": "Americana homologa licitação da UPA 24h do Zanaga por R$ 13,17 milhões",
+        "link": "https://jornalamericanense.com.br/cidades/americana-homologa-licitacao-da-upa-24h-do-zanaga-por-r-1317-milhoes/",
+        "summary": "Nova unidade será a terceira UPA do município e terá capacidade para atender ao menos 10.125 pacientes por mês. Assinatura do contrato e emissão da ordem de serviço são as próximas etapas. A Prefeitura de Americana homol",
+        "image": null,
+        "date": "09 de dez. de 2026",
+        "source": "Americanense",
+        "tag": "Americanense",
+        "cls": "servicos"
+      },
+      {
         "title": "Gama resgata capivara no Aeroporto Municipal de Americana",
         "link": "https://jornalamericanense.com.br/policia/gama-resgata-capivara-no-aeroporto-municipal-de-americana/",
         "summary": "Animal foi encontrado na área interna do aeroporto e solto em uma área de preservação às margens do Rio Piracicaba, na região do Salto Grande. O Grupo de Proteção Ambiental (GPA) da Guarda Municipal de Americana (Gama) r",
@@ -173,14 +183,24 @@
         "cls": "servicos"
       },
       {
-        "title": "Voluntários do Legendários Squad reforçam equipes de resgate durante alagamentos em Nova Odessa",
-        "link": "https://jornalamericanense.com.br/cidades/voluntarios-do-legendarios-squad-reforcam-equipes-de-resgate-durante-alagamentos-em-nova-odessa/",
-        "summary": "A Prefeitura de Nova Odessa contou, nesta segunda-feira (7), com o reforço de integrantes do Legendários Squad (LGND Squad), braço operacional e brigada de resgate voluntária do movimento cristão Legendários, no atendime",
+        "title": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs img src= https://cdn.jsdelivr.net/gh/sergiosdlima/ass",
         "image": null,
-        "date": "08 de dez. de 2026",
-        "source": "Americanense",
-        "tag": "Americanense",
-        "cls": "servicos"
+        "date": "09 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
+        "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets",
+        "image": null,
+        "date": "09 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
       },
       {
         "title": "Entenda o que muda com a PEC que reduz a maioridade penal",
@@ -221,29 +241,39 @@
         "source": "Agência Brasil",
         "tag": "Agência Brasil",
         "cls": "brasil"
-      },
-      {
-        "title": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
-        "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo",
-        "summary": "p strong A reportagem a href= https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/arquitetura-de-brasilia-e-racista-e-excludente-defendem-pesquisadores em Arquitetura de Brasília é racista e excludente, def",
-        "image": null,
-        "date": "08 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/asse",
-        "image": null,
-        "date": "08 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
       }
     ],
     "esportes": [
+      {
+        "title": "Final do Campeonato Mexicano terá transmissão exclusiva por streaming pela primeira vez",
+        "link": "https://www.gazetaesportiva.com/futebol/futebol-internacional/final-campeonato-mexicano-streaming/",
+        "summary": "Final do Campeonato Mexicano terá transmissão exclusiva por streaming pela primeira vez O post Final do Campeonato Mexicano terá transmissão exclusiva por streaming pela primeira vez apareceu primeiro em Gazeta Esportiva",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9M86ME__v1__HighRes__FblMexCruzAzulToluca.webp",
+        "date": "09 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
+        "title": "Osasco vence Alianza Lima na estreia do Mundial de Clubes de vôlei feminino",
+        "link": "https://www.gazetaesportiva.com/mais-esportes/volei/osasco-vence-alianza-lima-na-estreia-do-mundial-de-clubes-de-volei-feminino/",
+        "summary": "Osasco vence Alianza Lima na estreia do Mundial de Clubes de vôlei feminino O post Osasco vence Alianza Lima na estreia do Mundial de Clubes de vôlei feminino apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/945585335_18662137699000878_1461570173606769037_n-1-1.webp",
+        "date": "09 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
+        "title": "Luis Enrique critica PSG após empate: “Nosso pior jogo na Champions”",
+        "link": "https://www.gazetaesportiva.com/times/palmeiras/luis-enrique-critica-psg-apos-empate-nosso-pior-jogo-na-champions/",
+        "summary": "Luis Enrique critica PSG após empate: “Nosso pior jogo na Champions” O post Luis Enrique critica PSG após empate: “Nosso pior jogo na Champions” apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261208__D9WK768__v1__HighRes__FblEurC1AstonVillaPsg.webp",
+        "date": "09 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
       {
         "title": "Por situação econômica, Liga francesa anuncia rebaixamento do Le Havre",
         "link": "https://www.gazetaesportiva.com/le-havre/por-situacao-economica-liga-francesa-anuncia-rebaixamento-do-le-havre/",
@@ -270,36 +300,6 @@
         "summary": "O Batavo Mackenzie venceu o Pinheiros por 3 sets a 1 nesta terça-feira, em Belo Horizonte, pela nona rodada da Superliga Feminina 2026/27. As parciais foram de 37/35, 25/23, 22/25 e 25/17. Situação da tabela Com a vitóri",
         "image": "https://static.gazetaesportiva.com/uploads/2026/12/SaveClip.App_938548805_17969870751211943_5146092271349497572_n.webp",
         "date": "09 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Alcaraz deseja boa recuperação a João Fonseca e projeta volta em grande forma",
-        "link": "https://www.gazetaesportiva.com/mais-esportes/tenis/alcaraz-deseja-boa-recuperacao-a-joao-fonseca-e-projeta-volta-em-grande-forma/",
-        "summary": "Alcaraz deseja boa recuperação a João Fonseca e projeta retorno em grande forma em 2027 O post Alcaraz deseja boa recuperação a João Fonseca e projeta volta em grande forma apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/joao-fonseca-e-carlos-alcaraz-em-exibicao-em-miami-1765292724962_v2_450x450.jpg.webp",
-        "date": "09 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Com risco de queda, Corinthians amarga déficit de R$ 392,2 milhões até outubro",
-        "link": "https://www.gazetaesportiva.com/times/corinthians/corinthians-deficit-392-milhoes-balancete-2026/",
-        "summary": "Com risco de queda, Corinthians amarga déficit de R$ 392,2 milhões até outubro O post Com risco de queda, Corinthians amarga déficit de R$ 392,2 milhões até outubro apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/Foto-Mauro-HoritaAg.-Paulistao.webp",
-        "date": "08 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Técnico do Toluca vê Palmeiras como favorito e critica calendário do Mundial",
-        "link": "https://www.gazetaesportiva.com/times/palmeiras/mohamed-aponta-palmeiras-como-favorito-e-critica-calendario-do-intercontinental/",
-        "summary": "Técnico do Toluca vê Palmeiras como favorito e critica calendário do Mundial O post Técnico do Toluca vê Palmeiras como favorito e critica calendário do Mundial apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261206__D9M79VA__v1__HighRes__FblMexCruzAzulToluca-1.webp",
-        "date": "08 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
@@ -427,6 +427,16 @@
         "cls": "brasil"
       },
       {
+        "title": "Comunidade cripto espalha boato de invasão da Cloudflare para se vingar de CEO",
+        "link": "https://exame.com/future-of-money/comunidade-cripto-espalha-boato-de-invasao-da-cloudflare-para-se-vingar-de-ceo/",
+        "summary": "Rede social foi tomada por depoimentos de um hack da empresa, mas os posts são uma sátira do tom alarmista de Matthew Prince ao falar dos riscos do Bitcoin",
+        "image": null,
+        "date": "08 de dez. de 2026",
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
+      },
+      {
         "title": "Devido à insegurança jurídica, Fiesp pede adiamento do início da reforma tributária",
         "link": "https://exame.com/esferabrasil/devido-a-inseguranca-juridica-fiesp-pede-adiamento-do-inicio-da-reforma-tributaria/",
         "summary": "Em nota, Fiesp defendeu o adiamento do início da reforma tributária para janeiro de 2028",
@@ -470,16 +480,6 @@
         "title": "Ajuste fiscal: Congresso quer votar fim do Fundo Eleitoral para reduzir corte de emendas",
         "link": "https://exame.com/brasil/ajuste-fiscal-congresso-quer-votar-fim-do-fundo-eleitoral-para-reduzir-corte-de-emendas/",
         "summary": "Financiamento de campanha voltaria a ser privado; PEC do pacote fiscal do governo Lula deve ser votada no Senado nesta quarta-feira, 9",
-        "image": null,
-        "date": "08 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Google lança Nano Banana 3, IA que edita partes da imagem; veja como usar",
-        "link": "https://exame.com/inteligencia-artificial/google-lanca-nano-banana-3-ia-que-edita-partes-da-imagem-veja-como-usar/",
-        "summary": "Novo modelo do Gemini troca objetos, gera imagens com fundo transparente e mantém personagens entre versões. Há acesso sem assinatura, com limites.",
         "image": null,
         "date": "08 de dez. de 2026",
         "source": "Exame",
