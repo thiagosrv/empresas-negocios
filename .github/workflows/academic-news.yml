@@ -2,8 +2,9 @@ name: 🎓 Artigo Acadêmico e Profissional
 
 on:
   schedule:
-    # Dias alternados às 13h BRT (16h UTC) → ~15 execuções/mês
-    - cron: '0 16 */2 * *'
+    # 10 dias por mês às 13h BRT (16h UTC): dias 3, 6, 9, ..., 30.
+    # Os outros 20 dias ficam com o quality-news.
+    - cron: '0 16 3-30/3 * *'
   workflow_dispatch:
 
 permissions:
@@ -31,6 +32,10 @@ jobs:
       - name: Gerar artigo acadêmico/profissional
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
+          OPENAI_IMAGE_QUALITY: ${{ vars.OPENAI_IMAGE_QUALITY }}
+          GENERATE_IMAGES: ${{ vars.GENERATE_IMAGES }}
         run: node scripts/academic-news.js
 
       - name: Commit e push

@@ -9,6 +9,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import https from 'https';
+import { chatParams, generateImage } from './lib/openai-helpers.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT       = join(__dirname, '..');
@@ -99,9 +100,7 @@ const TAG_INFO = {
 // ─── CHAMADA GPT-4o ───────────────────────────────────────────────────────────
 function callGPT(messages) {
   const body = JSON.stringify({
-    model: 'gpt-4o',
-    max_tokens: 3200,
-    temperature: 0.75,
+    ...chatParams('gpt-4o', 3200, 0.75),
     response_format: { type: 'json_object' },
     messages,
   });
@@ -225,7 +224,7 @@ function buildHtml(article, today, fileName) {
   const canonUrl = `${SITE_URL}noticias/${fileName}`;
   const tagKey   = article.tagCls || 'default';
   const catInfo  = TAG_INFO[tagKey] || TAG_INFO.default;
-  const imgUrl   = IMAGES[tagKey] || IMAGES.default;
+  const imgUrl   = article._image || IMAGES[tagKey] || IMAGES.default;
   const body     = buildBody(article.sections);
   const readMin  = article.readMin || Math.round((article.sections.map(s=>s.text||'').join(' ').split(/\s+/).length) / 200);
 
@@ -391,7 +390,7 @@ async function main() {
   console.log(`    Fonte: ${chosen.source} | Grupo: ${chosen._group}\n`);
 
   // 5. Gera artigo com GPT-4o
-  console.log('🤖  Gerando artigo com GPT-4o...');
+  console.log(`🤖  Gerando artigo com ${chatParams('gpt-4o').model}...`);
   let article;
   try {
     article = await generateArticle(chosen);
@@ -415,6 +414,12 @@ async function main() {
     process.exit(0);
   }
 
+  // 6a. Gera a imagem de capa (se falhar, usa a foto fixa da categoria)
+  article._image = await generateImage({
+    root: ROOT, siteUrl: SITE_URL, slug: `${isoStr}-${slug}`,
+    title: article.title, description: article.description, context: 'Campinas e interior de São Paulo',
+  });
+
   mkdirSync(join(ROOT, 'noticias'), { recursive: true });
   writeFileSync(filePath, buildHtml(article, today, fileName), 'utf8');
   console.log(`\n💾  HTML salvo: noticias/${fileName}`);
@@ -428,7 +433,7 @@ async function main() {
     tag:         article.tag,
     tagCls:      article.tagCls,
     readMin:     article.readMin,
-    image:       (IMAGES[article.tagCls] || IMAGES.default),
+    image:       article._image || (IMAGES[article.tagCls] || IMAGES.default),
     url:         `noticias/${fileName}`,
   };
 
