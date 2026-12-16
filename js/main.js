@@ -70,8 +70,8 @@ if (hamburger && mainNav) {
 
 // ===== NEWSLETTER — Brevo (Sendinblue) =====
 // Preencha com suas credenciais do Brevo (brevo.com → Settings → API Keys)
-var BREVO_API_KEY = 'SUA_API_KEY_AQUI';
-var BREVO_LIST_ID = 0; // Contacts → Lists → ID da lista
+var BREVO_API_KEY = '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';
+var BREVO_LIST_ID = 10; // Lista "Newsletter Empresas e Negocios" (ID 10)
 
 async function handleNewsletter(e) {
   e.preventDefault();
