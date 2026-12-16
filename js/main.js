@@ -192,4 +192,9 @@ document.querySelectorAll('img').forEach(img => {
   });
 
   document.body.appendChild(btn);
+
+  // Ajusta posição no mobile para não ficar sob o bottom nav (~56px)
+  var waStyle = document.createElement('style');
+  waStyle.textContent = '@media (max-width:768px){#waFloat{bottom:76px!important}}';
+  document.head.appendChild(waStyle);
 })();

@@ -32,7 +32,7 @@
     const href = articleUrl(a);
     const img  = a.image || FALLBACK;
     return '<article class="card">'
-      + '<a href="' + href + '" class="card-img-wrap"><img src="' + img + '" alt="" loading="lazy" onerror="this.src=\'' + FALLBACK + '\'" />'
+      + '<a href="' + href + '" class="card-img-wrap"><img src="' + img + '" alt="" loading="lazy" decoding="async" width="400" height="224" onerror="this.src=\'' + FALLBACK + '\'" />'
       + '<span class="card-tag-over tag ' + (a.tagCls || '') + '">' + (a.tag || 'Artigo') + '</span></a>'
       + '<div class="card-body">'
       + '<a href="' + href + '" class="card-title">' + a.title + '</a>'
@@ -46,7 +46,7 @@
     const href = articleUrl(a);
     const img  = a.image || FALLBACK;
     return '<article class="card-h">'
-      + '<a href="' + href + '"><img src="' + img + '" alt="" loading="lazy" onerror="this.src=\'' + FALLBACK + '\'" /></a>'
+      + '<a href="' + href + '"><img src="' + img + '" alt="" loading="lazy" decoding="async" width="160" height="100" onerror="this.src=\'' + FALLBACK + '\'" /></a>'
       + '<div class="card-body">'
       + '<span class="tag ' + (a.tagCls || '') + '">' + (a.tag || 'Artigo') + '</span>'
       + '<a href="' + href + '" class="card-title">' + a.title + '</a>'
@@ -59,7 +59,7 @@
     const href = articleUrl(a);
     const img  = a.image || FALLBACK;
     return '<article class="card-featured">'
-      + '<a href="' + href + '" class="card-featured-img"><img src="' + img + '" alt="" loading="eager" fetchpriority="high" onerror="this.src=\'' + FALLBACK + '\'" /></a>'
+      + '<a href="' + href + '" class="card-featured-img"><img src="' + img + '" alt="" loading="eager" fetchpriority="high" decoding="async" width="800" height="450" onerror="this.src=\'' + FALLBACK + '\'" /></a>'
       + '<div class="card-featured-body">'
       + '<span class="tag ' + (a.tagCls || '') + '">' + (a.tag || 'Artigo') + '</span>'
       + '<a href="' + href + '"><h2 class="card-featured-title">' + a.title + '</h2></a>'
@@ -79,7 +79,7 @@
     const img0  = main.image || FALLBACK;
 
     let html = '<article class="hero-main">'
-      + '<a href="' + href0 + '"><img src="' + img0 + '" alt="" loading="eager" fetchpriority="high" width="800" height="450" onerror="this.src=\'' + FALLBACK + '\'" /></a>'
+      + '<a href="' + href0 + '"><img src="' + img0 + '" alt="" loading="eager" fetchpriority="high" decoding="async" width="800" height="450" onerror="this.src=\'' + FALLBACK + '\'" /></a>'
       + '<div class="hero-content">'
       + '<span class="tag ' + (main.tagCls || '') + '">' + (main.tag || 'Destaque') + '</span>'
       + '<h2 class="hero-title"><a href="' + href0 + '" style="color:inherit;">' + main.title + '</a></h2>'
@@ -94,7 +94,7 @@
       const href = articleUrl(a);
       const img  = a.image || FALLBACK;
       html += '<article class="hero-secondary">'
-        + '<a href="' + href + '"><img src="' + img + '" alt="" loading="lazy" onerror="this.src=\'' + FALLBACK + '\'" /></a>'
+        + '<a href="' + href + '"><img src="' + img + '" alt="" loading="lazy" decoding="async" width="400" height="224" onerror="this.src=\'' + FALLBACK + '\'" /></a>'
         + '<div class="card-body">'
         + '<span class="tag ' + (a.tagCls || '') + '">' + (a.tag || 'Artigo') + '</span>'
         + '<a href="' + href + '" class="card-title">' + a.title + '</a>'
