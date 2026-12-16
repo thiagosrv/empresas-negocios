@@ -68,14 +68,84 @@ if (hamburger && mainNav) {
   }
 })();
 
-// ===== NEWSLETTER =====
-function handleNewsletter(e) {
+// ===== NEWSLETTER — Brevo (Sendinblue) =====
+// Preencha com suas credenciais do Brevo (brevo.com → Settings → API Keys)
+var BREVO_API_KEY = 'SUA_API_KEY_AQUI';
+var BREVO_LIST_ID = 0; // Contacts → Lists → ID da lista
+
+async function handleNewsletter(e) {
   e.preventDefault();
-  const input = e.target.querySelector('input[type="email"]');
-  if (!input.value) return;
-  showToast('✅', 'Inscrição realizada! Verifique seu e-mail.');
-  input.value = '';
+  const form  = e.target;
+  const input = form.querySelector('input[type="email"]');
+  const btn   = form.querySelector('button[type="submit"]');
+  const email = (input.value || '').trim();
+
+  if (!email) return;
+
+  // Validação básica antes de disparar a requisição
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    showToast('⚠️', 'Por favor, insira um e-mail válido.');
+    input.focus();
+    return;
+  }
+
+  // Estado de carregamento
+  const originalText = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = 'Enviando…';
+
+  try {
+    const res = await fetch('https://api.brevo.com/v3/contacts', {
+      method: 'POST',
+      headers: {
+        'api-key': BREVO_API_KEY,
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify({
+        email: email,
+        listIds: [BREVO_LIST_ID],
+        updateEnabled: true,
+        attributes: { SOURCE: 'site-empresasenegocios' }
+      })
+    });
+
+    if (res.status === 201 || res.status === 204) {
+      showToast('✅', 'Inscrição confirmada! Verifique seu e-mail.');
+      input.value = '';
+    } else if (res.status === 400) {
+      const data = await res.json().catch(() => ({}));
+      if (data.code === 'duplicate_parameter') {
+        showToast('ℹ️', 'Este e-mail já está inscrito na newsletter.');
+      } else {
+        showToast('⚠️', 'E-mail inválido. Confira e tente novamente.');
+      }
+    } else {
+      showToast('❌', 'Não foi possível inscrever agora. Tente em instantes.');
+    }
+  } catch (_) {
+    showToast('❌', 'Sem conexão. Verifique sua internet e tente novamente.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = originalText;
+  }
 }
+
+// Validação de e-mail em tempo real (ao sair do campo)
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('form[onsubmit*="handleNewsletter"] input[type="email"]').forEach(function (input) {
+    input.addEventListener('blur', function () {
+      if (!input.value) return;
+      var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value);
+      input.style.borderColor = valid ? '' : '#dc2626';
+      input.style.outline     = valid ? '' : '1px solid #dc2626';
+    });
+    input.addEventListener('input', function () {
+      input.style.borderColor = '';
+      input.style.outline     = '';
+    });
+  });
+});
 
 // ===== TOAST =====
 function showToast(icon, msg) {
