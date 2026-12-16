@@ -98,6 +98,59 @@ if (backToTop) {
   backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 }
 
+// ===== SCROLL-SPY NO SUMÁRIO =====
+(function () {
+  var toc = document.querySelector('[aria-label="Sumário do artigo"]');
+  if (!toc) return;
+
+  var links = Array.prototype.slice.call(toc.querySelectorAll('a[href^="#"]'));
+  if (!links.length) return;
+
+  // CSS do estado ativo — usa !important para sobrescrever o color inline dos links
+  var sStyle = document.createElement('style');
+  sStyle.textContent = [
+    '[aria-label="Sumário do artigo"] a {',
+    '  color: #888 !important;',
+    '  transition: color .22s, font-weight .1s;',
+    '}',
+    '[aria-label="Sumário do artigo"] a.sumario-ativo {',
+    '  color: var(--accent, #C0392B) !important;',
+    '  font-weight: 700;',
+    '}'
+  ].join('\n');
+  document.head.appendChild(sStyle);
+
+  function setAtivo(id) {
+    links.forEach(function (a) {
+      a.classList.toggle('sumario-ativo', a.getAttribute('href') === '#' + id);
+    });
+  }
+
+  // Mapeia ids a partir dos links do sumário
+  var headings = links.reduce(function (acc, a) {
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if (el) acc.push(el);
+    return acc;
+  }, []);
+
+  if (!headings.length) return;
+
+  // Ativa o primeiro por padrão (antes de qualquer scroll)
+  setAtivo(headings[0].id);
+
+  // rootMargin: janela de detecção = entre 15% e 60% do topo do viewport
+  var obs = new IntersectionObserver(function (entries) {
+    // Pega o último heading visível na zona (evita flickering com múltiplos simultâneos)
+    var visible = entries.filter(function (e) { return e.isIntersecting; });
+    if (visible.length) {
+      setAtivo(visible[visible.length - 1].target.id);
+    }
+  }, { rootMargin: '-15% 0% -60% 0%', threshold: 0 });
+
+  headings.forEach(function (h) { obs.observe(h); });
+})();
+
 // ===== READING PROGRESS =====
 const progressBar = document.getElementById('readingProgress');
 if (progressBar) {
