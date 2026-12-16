@@ -26,19 +26,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" href="data/artigos.json" as="fetch" crossorigin="anonymous" />
-  <link rel="preload" href="assets/logo-fn.png" as="image" />
+  <link rel="preload" href="assets/logo-en.webp" as="image" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Work+Sans:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" /></noscript>
   <script>
     (function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Work+Sans:wght@400;500&family=JetBrains+Mono:wght@500&display=swap';l.media='print';l.onload=function(){this.media='all';};document.head.appendChild(l);})();
   </script>
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <meta name="theme-color" content="#000000" />
+  <meta name="theme-color" content="#111111" />
 
   <style>
     /* ── Reset ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { font-family: "Work Sans", sans-serif; background: #f9f9ff; color: #111c2d; -webkit-font-smoothing: antialiased; }
+    body { font-family: "Work Sans", sans-serif; background: #111111; color: #e0e0e0; -webkit-font-smoothing: antialiased; }
     a { color: inherit; text-decoration: none; }
     img { display: block; max-width: 100%; }
 
@@ -49,14 +49,14 @@
 
     /* ── Ticker ── */
     .ticker-bar {
-      background: #111; color: rgba(255,255,255,.75);
+      background: #d71920; color: rgba(255,255,255,.95);
       font-family: "JetBrains Mono", monospace;
       font-size: 11px; letter-spacing: .06em; text-transform: uppercase;
       height: 30px; overflow: hidden; display: flex; align-items: center;
     }
     .ticker-inner { display: flex; align-items: center; overflow: hidden; width: 100%; }
     .ticker-label {
-      background: #fff; color: #000; font-size: 10px; font-weight: 700;
+      background: #000; color: #fff; font-size: 10px; font-weight: 700;
       padding: 2px 10px; letter-spacing: .1em; white-space: nowrap;
       margin-right: 20px; flex-shrink: 0;
     }
@@ -68,34 +68,58 @@
 
     /* ── Navbar ── */
     .site-nav {
-      background: #000;
-      border-bottom: 1px solid rgba(255,255,255,.08);
+      background: #0a0a0a;
+      border-bottom: 1px solid rgba(255,255,255,.06);
       position: sticky; top: 0; z-index: 100;
     }
-    .nav-inner {
-      display: flex; align-items: center; justify-content: space-between;
-      height: 68px; gap: 24px;
+
+    /* Masthead row: hamburger | logo center | actions */
+    .nav-masthead {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      height: 80px;
+      gap: 16px;
     }
-    .nav-logo { display: flex; align-items: center; flex-shrink: 0; }
-    .nav-logo-img { height: 44px; width: auto; display: block; }
-    @media (max-width: 768px) { .nav-logo-img { height: 36px; } }
-    .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; }
+    .nav-logo {
+      display: flex; align-items: center; justify-content: center;
+      grid-column: 2;
+    }
+    .nav-logo-img { height: 54px; width: auto; display: block; }
+    @media (max-width: 768px) { .nav-logo-img { height: 38px; } }
+
+    .nav-actions {
+      display: flex; align-items: center; justify-content: flex-end; gap: 10px;
+    }
+
+    /* Sub-nav: horizontal links bar */
+    .nav-subnav {
+      border-top: 1px solid rgba(255,255,255,.06);
+      background: #0a0a0a;
+    }
+    .nav-links {
+      display: flex; align-items: center; justify-content: center;
+      gap: 36px; list-style: none; height: 42px;
+    }
     .nav-links a {
       font-family: "JetBrains Mono", monospace; font-size: 11px;
       font-weight: 500; letter-spacing: .08em; text-transform: uppercase;
-      color: rgba(255,255,255,.6); transition: color .2s;
+      color: rgba(255,255,255,.5); transition: color .2s;
     }
-    .nav-links a:hover, .nav-links a.active { color: #fff; }
-    .nav-links a.active { border-bottom: 1px solid #fff; padding-bottom: 2px; }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a.active { color: #fff; border-bottom: 2px solid #d71920; padding-bottom: 2px; }
+
+    /* CTA */
     .nav-cta {
-      background: #fff; color: #000;
+      background: #d71920; color: #fff;
       font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 700;
       letter-spacing: .08em; text-transform: uppercase;
-      padding: 9px 20px; border: none; cursor: pointer; flex-shrink: 0;
+      padding: 9px 18px; border: none; cursor: pointer; flex-shrink: 0;
       text-decoration: none; white-space: nowrap;
     }
-    .nav-cta:hover { background: #e2e2e2; }
-    /* Botão "publique seu artigo" */
+    .nav-cta:hover { background: #b81219; }
+
+    /* Publish btn */
     .publish-btn {
       display: inline-flex; align-items: center; gap: 7px;
       background: #25D366; color: #000;
@@ -105,18 +129,20 @@
     }
     .publish-btn:hover { background: #1ebe5a; }
     @media (max-width: 1100px) { .publish-btn.in-nav { display: none; } }
+
     .hamburger {
       display: none; flex-direction: column; gap: 5px;
       background: none; border: none; cursor: pointer; padding: 4px;
     }
     .hamburger span { display: block; width: 22px; height: 2px; background: #fff; }
     @media (max-width: 900px) {
-      .nav-links { display: none; }
+      .nav-subnav { display: none; }
       .hamburger { display: flex; }
     }
+
     /* Mobile menu */
     .mobile-menu {
-      display: none; position: fixed; inset: 0; background: #000; z-index: 200;
+      display: none; position: fixed; inset: 0; background: #0a0a0a; z-index: 200;
       flex-direction: column; padding: 24px 24px 40px;
     }
     .mobile-menu.open { display: flex; }
@@ -127,142 +153,138 @@
       display: block; font-family: "Manrope", sans-serif; font-size: 24px; font-weight: 700;
       color: #fff; padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,.1);
     }
-    /* Esconde flutuantes quando o menu mobile está aberto */
     body.menu-open #waFloat,
     body.menu-open .back-to-top { display: none !important; }
 
-    /* ── Ad banner ── */
-    .ad-banner { display: flex; justify-content: center; padding: 10px 0; background: #f0f3ff; border-bottom: 1px solid #cfc4c5; }
-    .ad-banner img { max-width: 728px; width: 100%; height: auto; }
-
     /* ── Main grid ── */
-    .main-wrap { padding-top: 48px; padding-bottom: 80px; display: flex; flex-direction: column; gap: 56px; }
-    .content-sidebar { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: start; }
+    .main-wrap { padding-top: 52px; padding-bottom: 80px; display: flex; flex-direction: column; gap: 68px; }
+    .content-sidebar { display: grid; grid-template-columns: 1fr 320px; gap: 56px; align-items: start; }
     @media (max-width: 1100px) { .content-sidebar { grid-template-columns: 1fr; } }
     @media (max-width: 1100px) { .sidebar { display: none; } }
 
-    .content-col { display: flex; flex-direction: column; gap: 52px; min-width: 0; }
+    .content-col { display: flex; flex-direction: column; gap: 64px; min-width: 0; }
 
     /* ── Section header ── */
     .section-head {
       display: flex; justify-content: space-between; align-items: flex-end;
-      border-bottom: 1px solid #000; padding-bottom: 10px; margin-bottom: 22px;
+      border-bottom: 2px solid #d71920; padding-bottom: 10px; margin-bottom: 28px;
     }
     .section-head h2 {
-      font-family: "Manrope", sans-serif; font-size: 20px; font-weight: 700;
-      letter-spacing: -.01em; color: #000;
+      font-family: "Manrope", sans-serif; font-size: 18px; font-weight: 800;
+      letter-spacing: .04em; color: #fff; text-transform: uppercase;
     }
     .section-head a {
       font-family: "JetBrains Mono", monospace; font-size: 10px;
-      letter-spacing: .08em; text-transform: uppercase; color: #4c4546;
+      letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.35);
     }
-    .section-head a:hover { color: #000; text-decoration: underline; }
+    .section-head a:hover { color: #d71920; }
 
     /* ── Hero layout ── */
-    .hero-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 28px; align-items: start; }
+    .hero-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 32px; align-items: start; }
     @media (max-width: 768px) { .hero-grid { grid-template-columns: 1fr; } }
 
     /* ── News grid (3 cols) ── */
-    .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
     @media (max-width: 900px) { .news-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 560px) { .news-grid { grid-template-columns: 1fr; } }
 
     /* ── Two-col layout ── */
-    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
     @media (max-width: 700px) { .two-col { grid-template-columns: 1fr; } }
 
-    /* ── Dynamic card styles (artigos.js) ── */
-    .card { display: flex; flex-direction: column; gap: 12px; cursor: pointer; }
-    .card-img-wrap { display: block; overflow: hidden; aspect-ratio: 16/10; position: relative; }
+    /* ── Card ── */
+    .card { display: flex; flex-direction: column; gap: 14px; cursor: pointer; }
+    .card-img-wrap { display: block; overflow: hidden; aspect-ratio: 16/9; position: relative; }
     .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
     .card:hover .card-img-wrap img { transform: scale(1.04); }
     .card-tag-over { position: absolute; bottom: 8px; left: 8px; }
-    .card-body { display: flex; flex-direction: column; gap: 6px; }
+    .card-body { display: flex; flex-direction: column; gap: 8px; }
     .card-title {
-      font-family: "Manrope", sans-serif; font-size: 17px; line-height: 1.35;
-      font-weight: 700; color: #000; display: block;
+      font-family: "Manrope", sans-serif; font-size: 18px; line-height: 1.35;
+      font-weight: 700; color: #f0f0f0; display: block;
     }
-    .card-title:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .card-summary { font-size: 13px; line-height: 1.65; color: #4c4546; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .card-title:hover { color: #d71920; }
+    .card-summary { font-size: 14px; line-height: 1.65; color: rgba(255,255,255,.5); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
     /* featured card */
     .card-featured { display: flex; flex-direction: column; gap: 0; cursor: pointer; }
     .card-featured-img { display: block; overflow: hidden; aspect-ratio: 16/9; }
     .card-featured-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
     .card-featured:hover .card-featured-img img { transform: scale(1.03); }
-    .card-featured-body { padding: 18px 0 0; display: flex; flex-direction: column; gap: 10px; }
+    .card-featured-body { padding: 20px 0 0; display: flex; flex-direction: column; gap: 12px; }
     .card-featured-title {
-      font-family: "Manrope", sans-serif; font-size: 26px; line-height: 1.2;
-      font-weight: 800; letter-spacing: -.02em; color: #000;
+      font-family: "Manrope", sans-serif; font-size: 30px; line-height: 1.18;
+      font-weight: 800; letter-spacing: -.02em; color: #fff;
     }
-    .card-featured-title:hover { text-decoration: underline; text-underline-offset: 4px; }
-    .card-featured-desc { font-size: 15px; line-height: 1.65; color: #4c4546; }
+    .card-featured-title:hover { color: #d71920; }
+    .card-featured-desc { font-size: 15px; line-height: 1.65; color: rgba(255,255,255,.6); }
 
     /* horizontal card */
-    .card-h { display: flex; gap: 14px; cursor: pointer; border-bottom: 1px solid #cfc4c5; padding-bottom: 16px; margin-bottom: 16px; }
+    .card-h { display: flex; gap: 14px; cursor: pointer; border-bottom: 1px solid rgba(255,255,255,.08); padding-bottom: 18px; margin-bottom: 18px; }
     .card-h:last-child { border-bottom: none; margin-bottom: 0; }
-    .card-h img { width: 88px; height: 66px; object-fit: cover; flex-shrink: 0; }
+    .card-h img { width: 96px; height: 72px; object-fit: cover; flex-shrink: 0; }
     .card-h .card-body { flex: 1; display: flex; flex-direction: column; gap: 4px; }
     .card-h .card-title { font-size: 14px; line-height: 1.4; font-weight: 600; }
-    .card-h .card-title:hover { text-decoration: underline; }
+    .card-h .card-title:hover { color: #d71920; }
 
-    /* category-row (used by artigos.js) */
+    /* category-row */
     .category-row { display: flex; flex-direction: column; }
 
     /* tags & meta */
-    .tag { font-family: "JetBrains Mono", monospace; font-size: 10px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: #4c4546; }
-    .meta { font-family: "JetBrains Mono", monospace; font-size: 11px; color: #7e7576; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .tag { font-family: "JetBrains Mono", monospace; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: #d71920; padding: 2px 7px; }
+    .meta { font-family: "JetBrains Mono", monospace; font-size: 11px; color: rgba(255,255,255,.4); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .dot::before { content: "•"; }
-    .author { font-weight: 600; color: #000; }
+    .author { font-weight: 600; color: rgba(255,255,255,.65); }
 
     /* ── Skeleton ── */
-    .skeleton { background: linear-gradient(90deg, #e7eeff 25%, #d0daf5 50%, #e7eeff 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; border-radius: 0; }
+    .skeleton { background: linear-gradient(90deg, #1f1f1f 25%, #2a2a2a 50%, #1f1f1f 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; border-radius: 0; }
     @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 
     /* ── Sidebar ── */
-    .sidebar { position: sticky; top: 80px; display: flex; flex-direction: column; gap: 28px; }
+    .sidebar { position: sticky; top: 136px; display: flex; flex-direction: column; gap: 32px; }
     .sidebar-widget {}
     .widget-head {
       font-family: "JetBrains Mono", monospace; font-size: 10px; font-weight: 700;
-      letter-spacing: .1em; text-transform: uppercase; color: #000;
-      border-bottom: 1px solid #000; padding-bottom: 8px; margin-bottom: 14px;
+      letter-spacing: .1em; text-transform: uppercase; color: #d71920;
+      border-bottom: 1px solid rgba(255,255,255,.1); padding-bottom: 10px; margin-bottom: 16px;
     }
-    .trending-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .trending-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
     .trending-item { display: flex; gap: 12px; align-items: flex-start; }
-    .trending-num { font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 700; color: #7e7576; min-width: 14px; padding-top: 1px; }
-    .trending-title { font-size: 13px; line-height: 1.45; color: #111c2d; font-weight: 500; }
-    .trending-title:hover { color: #000; text-decoration: underline; }
+    .trending-num { font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 700; color: #d71920; min-width: 14px; padding-top: 1px; }
+    .trending-title { font-size: 13px; line-height: 1.45; color: rgba(255,255,255,.75); font-weight: 500; }
+    .trending-title:hover { color: #fff; }
     .cat-list { list-style: none; }
-    .cat-list li a { display: flex; justify-content: space-between; font-size: 13px; color: #4c4546; padding: 8px 0; border-bottom: 1px solid #cfc4c5; }
-    .cat-list li a:hover { color: #000; }
+    .cat-list li a { display: flex; justify-content: space-between; font-size: 13px; color: rgba(255,255,255,.55); padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.07); }
+    .cat-list li a:hover { color: #fff; }
     .cat-list li:last-child a { border-bottom: none; }
     .partner-link {
       display: flex; align-items: center; gap: 10px;
-      padding: 10px 12px; border: 1px solid #cfc4c5;
-      font-size: 13px; font-weight: 600; color: #000; margin-bottom: 8px;
+      padding: 10px 12px; border: 1px solid rgba(255,255,255,.1);
+      font-size: 13px; font-weight: 600; color: rgba(255,255,255,.65); margin-bottom: 8px;
     }
-    .partner-link:hover { background: #f0f3ff; }
+    .partner-link:hover { border-color: #d71920; color: #fff; }
 
     /* ── Newsletter section ── */
-    .nl-section { background: #000; padding: 72px 64px; text-align: center; }
+    .nl-section { background: #0a0a0a; border-top: 1px solid rgba(255,255,255,.06); padding: 72px 64px; text-align: center; }
     @media (max-width: 768px) { .nl-section { padding: 48px 20px; } }
-    .nl-section .label { font-family: "JetBrains Mono", monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.35); margin-bottom: 16px; }
+    .nl-section .label { font-family: "JetBrains Mono", monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #d71920; margin-bottom: 16px; }
     .nl-section h2 { font-family: "Manrope", sans-serif; font-size: 32px; font-weight: 800; letter-spacing: -.02em; color: #fff; margin-bottom: 10px; }
-    .nl-section p { font-size: 15px; color: rgba(255,255,255,.55); margin-bottom: 32px; }
+    .nl-section p { font-size: 15px; color: rgba(255,255,255,.5); margin-bottom: 32px; }
     .nl-form { display: flex; max-width: 480px; margin: 0 auto; }
-    .nl-form input { flex: 1; padding: 13px 16px; font-size: 14px; border: none; outline: none; font-family: "Work Sans", sans-serif; }
-    .nl-form button { background: #fff; color: #000; padding: 13px 24px; font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border: none; cursor: pointer; white-space: nowrap; }
-    .nl-form button:hover { background: #e2e2e2; }
+    .nl-form input { flex: 1; padding: 13px 16px; font-size: 14px; border: 1px solid rgba(255,255,255,.12); outline: none; font-family: "Work Sans", sans-serif; background: #1a1a1a; color: #fff; }
+    .nl-form input::placeholder { color: rgba(255,255,255,.3); }
+    .nl-form button { background: #d71920; color: #fff; padding: 13px 24px; font-family: "JetBrains Mono", monospace; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border: none; cursor: pointer; white-space: nowrap; }
+    .nl-form button:hover { background: #b81219; }
 
     /* ── Footer ── */
-    .site-footer { background: #0a0a0a; padding: 64px; }
+    .site-footer { background: #0a0a0a; border-top: 1px solid rgba(255,255,255,.06); padding: 64px; }
     @media (max-width: 768px) { .site-footer { padding: 40px 20px; } }
     .footer-cta {
       display: flex; justify-content: space-between; align-items: center; gap: 24px;
-      border: 1px solid rgba(255,255,255,.14); padding: 28px 32px; margin-bottom: 48px; flex-wrap: wrap;
+      border: 1px solid rgba(255,255,255,.1); padding: 28px 32px; margin-bottom: 48px; flex-wrap: wrap;
     }
     .footer-cta h3 { font-family: "Manrope", sans-serif; font-size: 20px; font-weight: 800; color: #fff; letter-spacing: -.01em; margin-bottom: 6px; }
-    .footer-cta p  { font-size: 13px; color: rgba(255,255,255,.5); }
+    .footer-cta p  { font-size: 13px; color: rgba(255,255,255,.45); }
     .footer-publish { font-size: 12px; padding: 12px 22px; }
     .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
     @media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
@@ -270,50 +292,53 @@
     .footer-brand-name { font-family: "Manrope", sans-serif; font-size: 20px; font-weight: 800; color: #fff; letter-spacing: -.01em; margin-bottom: 12px; }
     .footer-brand p { font-size: 13px; line-height: 1.65; color: rgba(255,255,255,.4); }
     .footer-social { display: flex; gap: 8px; margin-top: 20px; }
-    .footer-social a { width: 32px; height: 32px; border: 1px solid rgba(255,255,255,.2); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.5); font-size: 12px; }
-    .footer-social a:hover { border-color: #fff; color: #fff; }
-    .footer-col h4 { font-family: "JetBrains Mono", monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.35); margin-bottom: 14px; }
+    .footer-social a { width: 32px; height: 32px; border: 1px solid rgba(255,255,255,.15); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.45); font-size: 12px; }
+    .footer-social a:hover { border-color: #d71920; color: #d71920; }
+    .footer-col h4 { font-family: "JetBrains Mono", monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.3); margin-bottom: 14px; }
     .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-    .footer-col ul a { font-size: 13px; color: rgba(255,255,255,.5); }
+    .footer-col ul a { font-size: 13px; color: rgba(255,255,255,.45); }
     .footer-col ul a:hover { color: #fff; }
-    .footer-bottom { border-top: 1px solid rgba(255,255,255,.08); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-    .footer-bottom span { font-size: 12px; color: rgba(255,255,255,.3); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.07); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .footer-bottom span { font-size: 12px; color: rgba(255,255,255,.25); }
     .footer-bottom-links { display: flex; gap: 20px; }
-    .footer-bottom-links a { font-size: 12px; color: rgba(255,255,255,.3); }
-    .footer-bottom-links a:hover { color: rgba(255,255,255,.7); }
+    .footer-bottom-links a { font-size: 12px; color: rgba(255,255,255,.25); }
+    .footer-bottom-links a:hover { color: rgba(255,255,255,.65); }
 
     /* ── Skip link ── */
-    .skip-link { position: absolute; top: -100%; left: 16px; background: #000; color: #fff; padding: 8px 16px; font-size: 14px; font-weight: 700; z-index: 9999; text-decoration: none; }
+    .skip-link { position: absolute; top: -100%; left: 16px; background: #d71920; color: #fff; padding: 8px 16px; font-size: 14px; font-weight: 700; z-index: 9999; text-decoration: none; }
     .skip-link:focus { top: 8px; }
-    /* ── Visually hidden (H1 semântico) ── */
     .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 
-    /* ── Back to top (acima do botão flutuante do WhatsApp) ── */
-    .back-to-top { position: fixed; bottom: 90px; right: 24px; width: 44px; height: 44px; background: #000; color: #fff; border: none; font-size: 18px; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s; z-index: 90; }
+    /* ── Back to top ── */
+    .back-to-top { position: fixed; bottom: 90px; right: 24px; width: 44px; height: 44px; background: #d71920; color: #fff; border: none; font-size: 18px; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s; z-index: 90; }
     .back-to-top.visible { opacity: 1; pointer-events: auto; }
 
-    /* ── Mobile bottom nav (injetada por main.js — só no mobile) ── */
+    /* ── Mobile bottom nav ── */
     .mobile-bottom-nav { display: none; }
     @media (max-width: 768px) {
       .mobile-bottom-nav {
         display: flex; position: fixed; bottom: 0; left: 0; right: 0; z-index: 95;
-        background: #000; border-top: 1px solid rgba(255,255,255,.12);
+        background: #0a0a0a; border-top: 1px solid rgba(255,255,255,.1);
         justify-content: space-around; padding: 8px 0;
       }
       .mobile-bottom-nav a {
         display: flex; flex-direction: column; align-items: center; gap: 3px;
         font-family: "JetBrains Mono", monospace; font-size: 9px; letter-spacing: .04em;
-        text-transform: uppercase; color: rgba(255,255,255,.55); text-decoration: none;
+        text-transform: uppercase; color: rgba(255,255,255,.45); text-decoration: none;
       }
-      .mobile-bottom-nav a.active { color: #fff; }
+      .mobile-bottom-nav a.active { color: #d71920; }
       .mobile-bottom-nav .nav-icon { font-size: 18px; }
       body { padding-bottom: 62px; }
       .back-to-top { bottom: 150px; }
     }
 
     /* ── Toast ── */
-    .toast { position: fixed; bottom: 80px; right: 24px; background: #000; color: #fff; padding: 12px 20px; font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .04em; opacity: 0; transition: opacity .3s; z-index: 300; pointer-events: none; }
+    .toast { position: fixed; bottom: 80px; right: 24px; background: #d71920; color: #fff; padding: 12px 20px; font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .04em; opacity: 0; transition: opacity .3s; z-index: 300; pointer-events: none; }
     .toast.show { opacity: 1; }
+
+    /* ── Copa do Mundo section ── */
+    .copa-section { background: #1a1a1a; border-top: 2px solid #d71920; padding: 48px 0; margin: 0; }
+    .copa-section .section-head h2 { color: #fff; }
   </style>
 </head>
 <body>
@@ -321,11 +346,13 @@
 <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
 <h1 class="visually-hidden">Empresas &amp; Negócios — Portal de notícias sobre economia, startups e tecnologia no Brasil</h1>
 
-<!-- ═══ HEADER (ticker + nav — substituído pelo layout.js) ══════════════════ -->
+<!-- ═══ HEADER ══════════════════════════════════════════════ -->
 <div id="site-header">
-<!-- ═══ TICKER ══════════════════════════════════════════ -->
+
+<!-- TICKER -->
 <div class="ticker-bar">
   <div class="container ticker-inner">
+    <span class="ticker-label">AO VIVO</span>
     <div class="ticker-track" id="tickerTrack">
       <span>Ibovespa sobe 1,2% e supera 135 mil pontos com alívio externo</span>
       <span>Governo anuncia pacote de R$ 8 bi para PMEs do setor industrial</span>
@@ -345,39 +372,45 @@
   </div>
 </div>
 
-<!-- ═══ NAVBAR ══════════════════════════════════════════ -->
+<!-- NAVBAR: masthead (centered logo) + subnav -->
 <nav class="site-nav">
-  <div class="container nav-inner">
+  <div class="container nav-masthead">
+
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
 
     <a href="index.html" class="nav-logo" aria-label="Empresas &amp; Negócios — página inicial">
-      <img src="assets/logo-fn.png" alt="Empresas &amp; Negócios" class="nav-logo-img" width="160" height="80" />
+      <img src="assets/logo-en.webp" alt="Empresas &amp; Negócios" class="nav-logo-img" width="260" height="54" />
     </a>
 
-    <ul class="nav-links">
-      <li><a href="index.html" class="active" aria-current="page">Início</a></li>
-      <li><a href="pages/startups.html">Startups</a></li>
-      <li><a href="pages/tecnologia.html">Tecnologia</a></li>
-      <li><a href="pages/brasil.html">Brasil</a></li>
-      <li><a href="pages/vagas.html">Vagas</a></li>
-      <li><a href="pages/futebol.html">Futebol</a></li>
-      <li><a href="pages/novidades.html">Mais</a></li>
-      <li><a href="quem-somos.html">Quem Somos</a></li>
-    </ul>
-
-    <div style="display:flex;align-items:center;gap:12px;">
+    <div class="nav-actions">
       <a href="https://wa.me/5519999115496?text=Ol%C3%A1!%20Quero%20publicar%20meu%20artigo%20no%20Empresas%20%26%20Neg%C3%B3cios."
          target="_blank" rel="noopener" class="publish-btn in-nav"
-         aria-label="Quer publicar seu artigo no FN? Fale no WhatsApp">
-        ✍️ Publique seu artigo
+         aria-label="Publique seu artigo">
+        ✍️ Publique
       </a>
       <a href="#newsletter" class="nav-cta">Newsletter</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
     </div>
 
   </div>
+
+  <div class="nav-subnav">
+    <div class="container">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Início</a></li>
+        <li><a href="pages/startups.html">Startups</a></li>
+        <li><a href="pages/tecnologia.html">Tecnologia</a></li>
+        <li><a href="pages/brasil.html">Brasil</a></li>
+        <li><a href="pages/vagas.html">Vagas</a></li>
+        <li><a href="pages/futebol.html">Futebol</a></li>
+        <li><a href="pages/novidades.html">Mais</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+      </ul>
+    </div>
+  </div>
 </nav>
+
 </div><!-- /#site-header -->
 
 <!-- Mobile menu -->
@@ -396,17 +429,11 @@
     <a href="pages/futebol.html">Futebol</a>
     <a href="pages/servicos.html">Serviços</a>
     <a href="pages/mundo.html">Mundo</a>
+    <a href="quem-somos.html">Quem Somos</a>
     <a href="#newsletter" id="nlLinkMobile">Newsletter</a>
     <a href="https://wa.me/5519999115496?text=Ol%C3%A1!%20Quero%20publicar%20meu%20artigo%20no%20Empresas%20%26%20Neg%C3%B3cios."
        target="_blank" rel="noopener" style="color:#25D366;">✍️ Publique seu artigo</a>
   </nav>
-</div>
-
-<!-- ═══ AD BANNER TOPO ══════════════════════════════════ -->
-<div class="ad-banner">
-  <a href="https://psprotecao.com.br" target="_blank" rel="sponsored noopener noreferrer">
-    <img src="banner.png" alt="Proteção e Vigilância" width="728" height="90" loading="eager" />
-  </a>
 </div>
 
 <!-- ═══ MAIN ═════════════════════════════════════════════ -->
@@ -429,8 +456,8 @@
             <div id="home-hero" data-artigos="1" data-artigos-layout="featured" style="min-height:460px">
             </div>
             <div id="home-hero-aside" data-artigos="3" data-artigos-layout="card-h">
-              <div class="skeleton" style="height:90px;margin-bottom:16px;"></div>
-              <div class="skeleton" style="height:90px;margin-bottom:16px;"></div>
+              <div class="skeleton" style="height:90px;margin-bottom:18px;"></div>
+              <div class="skeleton" style="height:90px;margin-bottom:18px;"></div>
               <div class="skeleton" style="height:90px;"></div>
             </div>
           </div>
@@ -443,18 +470,11 @@
             <a href="pages/novidades.html" aria-label="Ver todos os Mais Recentes">Ver todos →</a>
           </div>
           <div id="home-recentes" class="news-grid" data-artigos="3">
-            <div class="skeleton" style="height:300px;"></div>
-            <div class="skeleton" style="height:300px;"></div>
-            <div class="skeleton" style="height:300px;"></div>
+            <div class="skeleton" style="height:320px;"></div>
+            <div class="skeleton" style="height:320px;"></div>
+            <div class="skeleton" style="height:320px;"></div>
           </div>
         </section>
-
-        <!-- AD MID -->
-        <div class="ad-banner" style="padding:0;background:transparent;border:none;">
-          <a href="https://psprotecao.com.br" target="_blank" rel="sponsored noopener noreferrer">
-            <img src="banner.png" alt="Proteção e Vigilância" width="728" height="90" loading="lazy" />
-          </a>
-        </div>
 
         <!-- STARTUPS + TECNOLOGIA -->
         <div class="two-col">
@@ -499,9 +519,9 @@
             <a href="pages/servicos.html" aria-label="Ver todos de Serviços">Ver todos →</a>
           </div>
           <div id="home-servicos" class="news-grid" data-artigos="3" data-artigos-tag="Serviços">
-            <div class="skeleton" style="height:200px;"></div>
-            <div class="skeleton" style="height:200px;"></div>
-            <div class="skeleton" style="height:200px;"></div>
+            <div class="skeleton" style="height:220px;"></div>
+            <div class="skeleton" style="height:220px;"></div>
+            <div class="skeleton" style="height:220px;"></div>
           </div>
         </section>
 
@@ -512,9 +532,9 @@
             <a href="pages/sociedade.html" aria-label="Ver todos de Sociedade e Cultura">Ver todos →</a>
           </div>
           <div id="home-sociedade" class="news-grid" data-artigos="3" data-artigos-tag="Sociedade">
-            <div class="skeleton" style="height:200px;"></div>
-            <div class="skeleton" style="height:200px;"></div>
-            <div class="skeleton" style="height:200px;"></div>
+            <div class="skeleton" style="height:220px;"></div>
+            <div class="skeleton" style="height:220px;"></div>
+            <div class="skeleton" style="height:220px;"></div>
           </div>
         </section>
 
@@ -525,13 +545,13 @@
 
         <div class="sidebar-widget">
           <div class="widget-head">📧 Newsletter</div>
-          <p style="font-size:13px;line-height:1.6;color:#4c4546;margin-bottom:14px;">As melhores notícias de negócios e economia no seu e-mail toda manhã.</p>
+          <p style="font-size:13px;line-height:1.6;color:rgba(255,255,255,.5);margin-bottom:14px;">As melhores notícias de negócios e economia no seu e-mail toda manhã.</p>
           <form onsubmit="handleNewsletter(event)" style="display:flex;flex-direction:column;gap:8px;">
             <label for="nl-email-sidebar" class="visually-hidden">Seu e-mail para a newsletter</label>
-            <input id="nl-email-sidebar" type="email" placeholder="seu@email.com" required autocomplete="email" style="border:1px solid #cfc4c5;padding:10px 12px;font-size:13px;font-family:'Work Sans',sans-serif;outline:none;width:100%;" />
-            <button type="submit" style="background:#000;color:#fff;padding:10px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:none;cursor:pointer;">Assinar grátis</button>
+            <input id="nl-email-sidebar" type="email" placeholder="seu@email.com" required autocomplete="email" style="border:1px solid rgba(255,255,255,.12);padding:10px 12px;font-size:13px;font-family:'Work Sans',sans-serif;outline:none;width:100%;background:#1a1a1a;color:#fff;" />
+            <button type="submit" style="background:#d71920;color:#fff;padding:10px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:none;cursor:pointer;">Assinar grátis</button>
           </form>
-          <p style="font-size:11px;color:#7e7576;margin-top:8px;text-align:center;">Sem spam. Cancele quando quiser.</p>
+          <p style="font-size:11px;color:rgba(255,255,255,.3);margin-top:8px;text-align:center;">Sem spam. Cancele quando quiser.</p>
         </div>
 
         <div class="sidebar-widget">
@@ -581,7 +601,7 @@
 </main>
 
 <!-- ═══ COPA DO MUNDO 2026 ════════════════════════════════ -->
-<section style="background:#fff;border-top:2px solid #000;border-bottom:2px solid #000;padding:40px 0;margin:40px 0">
+<section class="copa-section">
   <div class="container">
     <div class="section-head" style="margin-bottom:20px">
       <h2>🏆 Copa do Mundo 2026</h2>
@@ -606,7 +626,6 @@
 <footer class="site-footer">
   <div class="container">
 
-    <!-- CTA: publique seu artigo -->
     <div class="footer-cta">
       <div>
         <h3>Quer publicar seu artigo no FN?</h3>
@@ -677,7 +696,6 @@
 <div class="toast" id="toast"><span id="toastMsg">✅ Inscrição realizada!</span></div>
 
 <script>
-  // Hamburger / mobile menu
   const ham  = document.getElementById('hamburger');
   const menu = document.getElementById('mobileMenu');
   const cls  = document.getElementById('menuClose');
@@ -690,12 +708,10 @@
   if (cls) cls.addEventListener('click', closeMenu);
   if (nlM) nlM.addEventListener('click', closeMenu);
 
-  // Back to top
   const btt = document.getElementById('backToTop');
   window.addEventListener('scroll', () => btt.classList.toggle('visible', window.scrollY > 400));
   btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-  // Newsletter toast
   function handleNewsletter(e) {
     e.preventDefault();
     const t = document.getElementById('toast');
