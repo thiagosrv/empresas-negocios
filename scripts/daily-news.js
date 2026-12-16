@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // scripts/daily-news.js
-// Busca RSS de 5 portais → ranking por relevância → reescreve com GPT-4o-mini → publica no site
+// DROP diário: busca RSS de 5 portais → escolhe a notícia mais relevante → reescreve
+// como nota curta (só texto) com GPT-4o-mini → publica no site
 
 import https    from 'https';
 import http     from 'http';
@@ -8,7 +9,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 
 const OPENAI_KEY  = process.env.OPENAI_API_KEY;
 const SITE_URL    = 'https://www.empresasenegocios.com.br';
-const MAX_ARTS    = 10;  // artigos por execução
+const MAX_ARTS    = 1;   // DROP: 1 nota curta por dia
 const MAX_TOKENS  = 550; // ~200 palavras de saída
 
 if (!OPENAI_KEY) { console.error('❌  OPENAI_API_KEY não definida'); process.exit(1); }
@@ -234,9 +235,7 @@ function buildHTML({ title, desc, bodyText, url, isoDate, tag, tagCls }) {
       <h1 style="font-family:var(--ed-font-head,Montserrat,sans-serif);font-size:clamp(24px,4vw,38px);font-weight:800;line-height:1.2;margin:0 0 14px;letter-spacing:-.02em;color:#000">${esc(title)}</h1>
       <p class="meta" style="margin:0"><time datetime="${isoDate}">${dateF}</time><span class="dot"></span><span>Redação Empresas &amp; Negócios</span><span class="dot"></span><span>3 min de leitura</span></p>
     </div>
-    <img src="${esc(img)}" alt="${esc(title)}" width="800" height="450"
-         style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:28px"
-         loading="eager" fetchpriority="high">
+    <!-- DROP: nota curta só em texto, sem imagem no corpo -->
     ${paras}
     <!-- Compartilhar -->
     <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:40px;padding-top:24px;border-top:1px solid #eee">

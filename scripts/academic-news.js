@@ -11,6 +11,7 @@ import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import https from 'https';
 import http  from 'http';
+import { chatParams, generateImage } from './lib/openai-helpers.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT       = join(__dirname, '..');
@@ -153,9 +154,7 @@ const TAG_INFO = {
 // ─── GPT-4o ───────────────────────────────────────────────────────────────────
 function callGPT(messages) {
   const body = JSON.stringify({
-    model: 'gpt-4o',
-    max_tokens: 3200,
-    temperature: 0.7,
+    ...chatParams('gpt-4o', 3200, 0.7),
     response_format: { type: 'json_object' },
     messages,
   });
@@ -270,7 +269,7 @@ function buildHtml(article, today, fileName) {
   const dateStr  = formatDatePt(today);
   const canonUrl = `${SITE_URL}noticias/${fileName}`;
   const catInfo  = TAG_INFO[article.tagCls] || TAG_INFO.default;
-  const imgUrl   = IMAGES[article._group] || IMAGES[article.tagCls] || IMAGES.default;
+  const imgUrl   = article._image || IMAGES[article._group] || IMAGES[article.tagCls] || IMAGES.default;
   const body     = buildBody(article.sections);
   const readMin  = article.readMin || Math.round(article.sections.map(s=>s.text||'').join(' ').split(/\s+/).length / 200);
 
@@ -435,7 +434,7 @@ async function main() {
   console.log(`    Fonte: ${chosen.source} | Grupo: ${chosen.group}\n`);
 
   // 5. Gera artigo com GPT-4o
-  console.log('🤖  Gerando artigo com GPT-4o...');
+  console.log(`🤖  Gerando artigo com ${chatParams('gpt-4o').model}...`);
   let article;
   try { article = await generateArticle(chosen); }
   catch (e) { console.error('❌  Erro GPT:', e.message); process.exit(1); }
@@ -456,13 +455,19 @@ async function main() {
     process.exit(0);
   }
 
+  // 6a. Gera a imagem de capa (se falhar, usa a foto fixa da categoria)
+  article._image = await generateImage({
+    root: ROOT, siteUrl: SITE_URL, slug: `${isoStr}-acad-${slug}`,
+    title: article.title, description: article.description, context: 'universidades, ciência e carreira no Brasil',
+  });
+
   mkdirSync(join(ROOT, 'noticias'), { recursive: true });
   writeFileSync(filePath, buildHtml(article, today, fileName), 'utf8');
   console.log(`\n💾  HTML salvo: noticias/${fileName}`);
 
   // 7. Atualiza artigos.json
   const catInfo  = TAG_INFO[article.tagCls] || TAG_INFO.default;
-  const imgUrl   = IMAGES[chosen.group] || IMAGES[article.tagCls] || IMAGES.default;
+  const imgUrl   = article._image || IMAGES[chosen.group] || IMAGES[article.tagCls] || IMAGES.default;
   const newEntry = {
     id:          `acad-${isoStr}-${slug}`,
     title:       article.title,
