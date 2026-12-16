@@ -135,10 +135,8 @@ document.addEventListener('DOMContentLoaded', function () {
 function showToast(icon, msg) {
   const toast = document.getElementById('toast');
   const toastMsg = document.getElementById('toastMsg');
-  const toastIcon = toast.querySelector('.toast-icon');
-  if (!toast) return;
-  toastMsg.textContent = msg;
-  toastIcon.textContent = icon;
+  if (!toast || !toastMsg) return;
+  toastMsg.textContent = icon + ' ' + msg;
   toast.classList.add('show');
   setTimeout(() => toast.classList.remove('show'), 4000);
 }
@@ -268,7 +266,7 @@ document.querySelectorAll('img').forEach(img => {
   var path = window.location.pathname + window.location.href;
   var isFacilities = facilitiesPages.some(function (kw) { return path.indexOf(kw) !== -1; });
 
-  var number  = isFacilities ? '5519999115496' : '5519999115496';
+  var number  = isFacilities ? '5519978210246' : '5519978210246';
   var message = isFacilities
     ? 'Olá! Vi o site Empresas & Negócios e gostaria de saber mais sobre portaria e facilities para minha empresa.'
     : 'Olá! Vim pelo site Empresas & Negócios e gostaria de mais informações.';
