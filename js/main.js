@@ -68,10 +68,9 @@ if (hamburger && mainNav) {
   }
 })();
 
-// ===== NEWSLETTER — Brevo (Sendinblue) =====
-// Preencha com suas credenciais do Brevo (brevo.com → Settings → API Keys)
-var BREVO_API_KEY = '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';
-var BREVO_LIST_ID = 10; // Lista "Newsletter Empresas e Negocios" (ID 10)
+// ===== NEWSLETTER — via Cloudflare Worker (chave segura no servidor) =====
+// Worker: https://github.com/thiagosrv/empresas-negocios (ver worker-newsletter.js)
+var NEWSLETTER_WORKER_URL = 'https://newsletter-en.thstephano.workers.dev';
 
 async function handleNewsletter(e) {
   e.preventDefault();
@@ -82,44 +81,29 @@ async function handleNewsletter(e) {
 
   if (!email) return;
 
-  // Validação básica antes de disparar a requisição
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     showToast('⚠️', 'Por favor, insira um e-mail válido.');
     input.focus();
     return;
   }
 
-  // Estado de carregamento
   const originalText = btn.textContent;
   btn.disabled = true;
   btn.textContent = 'Enviando…';
 
   try {
-    const res = await fetch('https://api.brevo.com/v3/contacts', {
+    const res  = await fetch(NEWSLETTER_WORKER_URL, {
       method: 'POST',
-      headers: {
-        'api-key': BREVO_API_KEY,
-        'Content-Type': 'application/json',
-        'Accept': 'application/json'
-      },
-      body: JSON.stringify({
-        email: email,
-        listIds: [BREVO_LIST_ID],
-        updateEnabled: true,
-        attributes: { SOURCE: 'site-empresasenegocios' }
-      })
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email }),
     });
+    const data = await res.json().catch(() => ({}));
 
-    if (res.status === 201 || res.status === 204) {
+    if (data.ok) {
       showToast('✅', 'Inscrição confirmada! Verifique seu e-mail.');
       input.value = '';
-    } else if (res.status === 400) {
-      const data = await res.json().catch(() => ({}));
-      if (data.code === 'duplicate_parameter') {
-        showToast('ℹ️', 'Este e-mail já está inscrito na newsletter.');
-      } else {
-        showToast('⚠️', 'E-mail inválido. Confira e tente novamente.');
-      }
+    } else if (data.duplicate) {
+      showToast('ℹ️', 'Este e-mail já está inscrito na newsletter.');
     } else {
       showToast('❌', 'Não foi possível inscrever agora. Tente em instantes.');
     }
