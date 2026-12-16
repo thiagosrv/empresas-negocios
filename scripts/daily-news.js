@@ -207,7 +207,7 @@ function buildHTML({ title, desc, bodyText, url, isoDate, tag, tagCls }) {
 {"@context":"https://schema.org","@type":"NewsArticle",
 "headline":"${escJ(title)}","description":"${escJ(desc)}",
 "image":"${img}","datePublished":"${isoDate}","dateModified":"${isoDate}",
-"author":{"@type":"Organization","name":"Redação Empresas & Negócios","url":"${SITE_URL}"},
+"author":{"@type":"Person","@id":"https://www.empresasenegocios.com.br/quem-somos.html#thiago","name":"Thiago Stephano","url":"https://www.empresasenegocios.com.br/quem-somos.html","jobTitle":"CMO | Growth Marketing | Facilities & Serviços"},
 "publisher":{"@type":"Organization","name":"Empresas & Negócios","url":"${SITE_URL}"},
 "mainEntityOfPage":"${canon}","inLanguage":"pt-BR"}
 </script>

@@ -223,7 +223,7 @@ function buildHtml(article, date, imageUrl, fileName) {
 <meta property="og:url" content="${canonUrl}"/>
 <meta property="og:image" content="${imageUrl}"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"${article.title.replace(/"/g,'\\"')}","description":"${article.description.replace(/"/g,'\\"')}","image":"${imageUrl}","datePublished":"${isoStr}","author":{"@type":"Organization","name":"Empresas & Negócios","url":"https://www.empresasenegocios.com.br"},"publisher":{"@type":"Organization","name":"Empresas & Negócios"},"mainEntityOfPage":"${canonUrl}","inLanguage":"pt-BR","articleSection":"Futebol"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"${article.title.replace(/"/g,'\\"')}","description":"${article.description.replace(/"/g,'\\"')}","image":"${imageUrl}","datePublished":"${isoStr}","author":{"@type":"Person","@id":"https://www.empresasenegocios.com.br/quem-somos.html#thiago","name":"Thiago Stephano","url":"https://www.empresasenegocios.com.br/quem-somos.html","jobTitle":"CMO | Growth Marketing | Facilities & Serviços"},"publisher":{"@type":"Organization","name":"Empresas & Negócios","url":"https://www.empresasenegocios.com.br"},"mainEntityOfPage":"${canonUrl}","inLanguage":"pt-BR","articleSection":"Futebol"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="../css/style.css"/>
