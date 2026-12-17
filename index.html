@@ -344,6 +344,103 @@
     /* ── Copa do Mundo section ── */
     .copa-section { background: #1a1a1a; border-top: 2px solid #d71920; padding: 48px 0; margin: 0; }
     .copa-section .section-head h2 { color: #fff; }
+
+    /* ════════════════════════════════════════════════════════════
+       EDITORIAL SURREALISTA — redesign visual da home
+       ════════════════════════════════════════════════════════════ */
+
+    /* Número editorial fantasma */
+    .ed-num {
+      position: absolute; font-size: 220px; font-weight: 900;
+      color: rgba(255,255,255,.023); line-height: 1; letter-spacing: -.06em;
+      pointer-events: none; user-select: none; z-index: 0;
+      top: -10px; left: -10px;
+    }
+
+    /* Palavra ghosted de categoria */
+    .ed-bg-word {
+      position: absolute; font-size: clamp(70px,10vw,130px); font-weight: 900;
+      color: rgba(255,255,255,.02); white-space: nowrap; letter-spacing: -.04em;
+      pointer-events: none; user-select: none; text-transform: uppercase; z-index: 0;
+      top: 50%; right: -10px; transform: translateY(-50%);
+    }
+
+    /* Wrapper position:relative */
+    .ed-wrap { position: relative; overflow: hidden; }
+
+    /* Cabeçalho editorial de seção */
+    .ed-head {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 28px; position: relative; z-index: 1; padding-bottom: 10px;
+    }
+    .ed-head::after {
+      content: ''; position: absolute; bottom: 0; left: 0;
+      width: 44px; height: 2px; background: #d71920;
+    }
+    .ed-head-label { display: flex; flex-direction: column; gap: 4px; }
+    .ed-head-sup {
+      font-size: 8px; font-weight: 800; letter-spacing: .18em;
+      text-transform: uppercase; color: #d71920;
+    }
+    .ed-head-title {
+      font-size: 18px; font-weight: 900; letter-spacing: -.025em; color: #fff;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .ed-head-title::before {
+      content: ''; display: block; width: 3px; height: 18px;
+      background: #d71920; flex-shrink: 0;
+    }
+    .ed-head-link {
+      font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+      color: rgba(255,255,255,.25); transition: color .2s;
+    }
+    .ed-head-link::after { content: ' →'; font-size: 11px; }
+    .ed-head-link:hover { color: #d71920; }
+
+    /* Featured headline maior */
+    .card-featured-title {
+      font-size: clamp(26px, 2.8vw, 48px) !important;
+      line-height: 1.06 !important;
+      letter-spacing: -.038em !important;
+    }
+
+    /* Hero padding */
+    .hero-ed { padding: 52px 0 44px; }
+
+    /* Hero separador inferior */
+    .hero-outer {
+      border-bottom: 1px solid rgba(255,255,255,.06);
+      padding-bottom: 48px; margin-bottom: 56px;
+    }
+
+    /* Grid assimétrico 2:1:1 */
+    .news-grid-asym {
+      display: grid; grid-template-columns: 2fr 1fr 1fr;
+      gap: 1px; background: rgba(255,255,255,.06);
+    }
+    .news-grid-asym > * { background: #111 !important; padding: 20px; min-width: 0; }
+    .news-grid-asym > *:first-child .card-title {
+      font-size: 20px !important; font-weight: 800 !important;
+      letter-spacing: -.02em; line-height: 1.25;
+    }
+    .news-grid-asym > *:nth-child(n+2) .card-title { font-size: 14px !important; }
+    .news-grid-asym > *:first-child {
+      transform: rotate(.2deg); transform-origin: bottom left; transition: transform .4s;
+    }
+    .news-grid-asym > *:first-child:hover { transform: rotate(0); }
+    @media (max-width: 900px) { .news-grid-asym { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .news-grid-asym { grid-template-columns: 1fr; } }
+
+    /* Two-col estilo editorial com linha separadora */
+    .two-col-ed {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 1px; background: rgba(255,255,255,.06);
+    }
+    .two-col-ed > section { background: #111; padding: 24px 20px; min-width: 0; }
+    @media (max-width: 700px) { .two-col-ed { grid-template-columns: 1fr; } }
+
+    /* Main body (sections após hero) */
+    .main-body { padding-bottom: 80px; }
   </style>
 </head>
 <body>
@@ -449,85 +546,114 @@
 
 <!-- ═══ MAIN ═════════════════════════════════════════════ -->
 <main id="main-content">
-  <div class="container main-wrap">
 
-    <!-- CONTENT + SIDEBAR -->
+  <!-- ── HERO EDITORIAL: fora do grid content-sidebar ── -->
+  <div class="container">
+    <div class="hero-outer">
+      <section class="ed-wrap hero-ed">
+        <span class="ed-num">01</span>
+        <div class="ed-head">
+          <div class="ed-head-label">
+            <span class="ed-head-sup">Destaques do dia</span>
+            <span class="ed-head-title">Em Foco</span>
+          </div>
+          <a href="pages/novidades.html" class="ed-head-link" aria-label="Ver todos os Destaques">Ver todos</a>
+        </div>
+        <div class="hero-grid" style="position:relative;z-index:1">
+          <div id="home-hero" data-artigos="1" data-artigos-layout="featured" style="min-height:460px"></div>
+          <div id="home-hero-aside" data-artigos="3" data-artigos-layout="card-h">
+            <div class="skeleton" style="height:90px;margin-bottom:18px;"></div>
+            <div class="skeleton" style="height:90px;margin-bottom:18px;"></div>
+            <div class="skeleton" style="height:90px;"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ── RESTO: Content + Sidebar ── -->
+  <div class="container main-body">
     <div class="content-sidebar">
 
       <!-- ── COLUNA DE CONTEÚDO ── -->
       <div class="content-col">
 
-        <!-- DESTAQUES: hero featured + aside -->
-        <section>
-          <div class="section-head">
-            <h2>Destaques</h2>
-            <a href="pages/novidades.html" aria-label="Ver todos os Destaques">Ver todos →</a>
-          </div>
-          <div class="hero-grid">
-            <div id="home-hero" data-artigos="1" data-artigos-layout="featured" style="min-height:460px">
+        <!-- MAIS RECENTES: grid assimétrico 2:1:1 -->
+        <section class="ed-wrap">
+          <span class="ed-num" style="font-size:160px;top:-5px">02</span>
+          <div class="ed-head">
+            <div class="ed-head-label">
+              <span class="ed-head-sup">Mais recentes</span>
+              <span class="ed-head-title">Últimas</span>
             </div>
-            <div id="home-hero-aside" data-artigos="3" data-artigos-layout="card-h">
-              <div class="skeleton" style="height:90px;margin-bottom:18px;"></div>
-              <div class="skeleton" style="height:90px;margin-bottom:18px;"></div>
-              <div class="skeleton" style="height:90px;"></div>
-            </div>
+            <a href="pages/novidades.html" class="ed-head-link" aria-label="Ver todos os Mais Recentes">Ver todos</a>
           </div>
-        </section>
-
-        <!-- MAIS RECENTES -->
-        <section>
-          <div class="section-head">
-            <h2>Mais Recentes</h2>
-            <a href="pages/novidades.html" aria-label="Ver todos os Mais Recentes">Ver todos →</a>
-          </div>
-          <div id="home-recentes" class="news-grid" data-artigos="3">
-            <div class="skeleton" style="height:320px;"></div>
-            <div class="skeleton" style="height:320px;"></div>
-            <div class="skeleton" style="height:320px;"></div>
+          <div id="home-recentes" class="news-grid-asym" data-artigos="3">
+            <div class="skeleton" style="height:280px;"></div>
+            <div class="skeleton" style="height:280px;"></div>
+            <div class="skeleton" style="height:280px;"></div>
           </div>
         </section>
 
         <!-- STARTUPS + TECNOLOGIA -->
-        <div class="two-col">
-          <section>
-            <div class="section-head">
-              <h2>Startups</h2>
-              <a href="pages/startups.html" aria-label="Ver artigos de Startups">Ver →</a>
+        <div class="two-col-ed ed-wrap">
+          <span class="ed-bg-word">startups</span>
+          <section style="position:relative;z-index:1">
+            <div class="ed-head">
+              <div class="ed-head-label">
+                <span class="ed-head-sup">Ecossistema</span>
+                <span class="ed-head-title">Startups</span>
+              </div>
+              <a href="pages/startups.html" class="ed-head-link" aria-label="Ver artigos de Startups">Ver</a>
             </div>
             <div id="home-startups" class="category-row" data-artigos="4" data-artigos-tag="Startups" data-artigos-layout="card-h"></div>
           </section>
-          <section>
-            <div class="section-head">
-              <h2>Tecnologia</h2>
-              <a href="pages/tecnologia.html" aria-label="Ver artigos de Tecnologia">Ver →</a>
+          <section style="position:relative;z-index:1">
+            <div class="ed-head">
+              <div class="ed-head-label">
+                <span class="ed-head-sup">Inovação</span>
+                <span class="ed-head-title">Tecnologia</span>
+              </div>
+              <a href="pages/tecnologia.html" class="ed-head-link" aria-label="Ver artigos de Tecnologia">Ver</a>
             </div>
             <div id="home-tecnologia" class="category-row" data-artigos="4" data-artigos-tag="Tecnologia" data-artigos-layout="card-h"></div>
           </section>
         </div>
 
         <!-- BRASIL + MUNDO -->
-        <div class="two-col">
-          <section>
-            <div class="section-head">
-              <h2>Brasil</h2>
-              <a href="pages/brasil.html" aria-label="Ver artigos de Brasil">Ver →</a>
+        <div class="two-col-ed ed-wrap">
+          <span class="ed-bg-word">brasil</span>
+          <section style="position:relative;z-index:1">
+            <div class="ed-head">
+              <div class="ed-head-label">
+                <span class="ed-head-sup">Nacional</span>
+                <span class="ed-head-title">Brasil</span>
+              </div>
+              <a href="pages/brasil.html" class="ed-head-link" aria-label="Ver artigos de Brasil">Ver</a>
             </div>
             <div id="home-brasil" class="category-row" data-artigos="3" data-artigos-tag="Brasil" data-artigos-layout="card-h"></div>
           </section>
-          <section>
-            <div class="section-head">
-              <h2>Mundo</h2>
-              <a href="pages/mundo.html" aria-label="Ver artigos de Mundo">Ver →</a>
+          <section style="position:relative;z-index:1">
+            <div class="ed-head">
+              <div class="ed-head-label">
+                <span class="ed-head-sup">Internacional</span>
+                <span class="ed-head-title">Mundo</span>
+              </div>
+              <a href="pages/mundo.html" class="ed-head-link" aria-label="Ver artigos de Mundo">Ver</a>
             </div>
             <div id="home-mundo" class="category-row" data-artigos="3" data-artigos-tag="Mundo" data-artigos-layout="card-h"></div>
           </section>
         </div>
 
         <!-- SERVIÇOS -->
-        <section>
-          <div class="section-head">
-            <h2>Serviços</h2>
-            <a href="pages/servicos.html" aria-label="Ver todos de Serviços">Ver todos →</a>
+        <section class="ed-wrap">
+          <span class="ed-bg-word">serviços</span>
+          <div class="ed-head">
+            <div class="ed-head-label">
+              <span class="ed-head-sup">B2B</span>
+              <span class="ed-head-title">Serviços</span>
+            </div>
+            <a href="pages/servicos.html" class="ed-head-link" aria-label="Ver todos de Serviços">Ver todos</a>
           </div>
           <div id="home-servicos" class="news-grid" data-artigos="3" data-artigos-tag="Serviços">
             <div class="skeleton" style="height:220px;"></div>
@@ -537,10 +663,14 @@
         </section>
 
         <!-- SOCIEDADE & CULTURA -->
-        <section>
-          <div class="section-head">
-            <h2>Sociedade &amp; Cultura</h2>
-            <a href="pages/sociedade.html" aria-label="Ver todos de Sociedade e Cultura">Ver todos →</a>
+        <section class="ed-wrap">
+          <span class="ed-bg-word">cultura</span>
+          <div class="ed-head">
+            <div class="ed-head-label">
+              <span class="ed-head-sup">Comportamento</span>
+              <span class="ed-head-title">Sociedade &amp; Cultura</span>
+            </div>
+            <a href="pages/sociedade.html" class="ed-head-link" aria-label="Ver todos de Sociedade e Cultura">Ver todos</a>
           </div>
           <div id="home-sociedade" class="news-grid" data-artigos="3" data-artigos-tag="Sociedade">
             <div class="skeleton" style="height:220px;"></div>
