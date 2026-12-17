@@ -450,11 +450,40 @@ body {
    #111111 / #d71920 / #FFFFFF · Montserrat
    ════════════════════════════════════════════════════════════════════════════ */
 
+/* Redefine variáveis CSS — cascateia em elementos com color:var(--dark) inline */
+:root {
+  --dark:        #e0e0e0;
+  --text:        #e0e0e0;
+  --text-second: #aaa;
+  --gray:        #aaa;
+  --gray-dark:   #aaa;
+  --gray-light:  #888;
+  --bg-page:     #111111;
+  --bg-surface:  #1a1a1a;
+  --border:      rgba(255,255,255,.1);
+  --border-dark: rgba(255,255,255,.2);
+}
+
 body {
   font-family: 'Montserrat', system-ui, sans-serif !important;
   background: #111111 !important;
   color: #e0e0e0 !important;
 }
+
+/* Divs de citação com background claro (artigos gerados) */
+.content-col div[style*="background:#f8f9fa"],
+.content-col div[style*="background: #f8f9fa"] {
+  background: #1a1a1a !important;
+  color: #ccc !important;
+  border-left-color: #d71920 !important;
+}
+
+/* Seção "Leia também" — borda preta → vermelho */
+.content-col section[style*="border-top"] {
+  border-top-color: #d71920 !important;
+}
+
+/* Links de partilha não precisam de override — têm bg fixo (green, blue, black) */
 
 /* Ticker */
 .ticker-bar { background: #d71920 !important; color: #fff !important; border-bottom: none !important; }
