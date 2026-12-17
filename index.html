@@ -25,8 +25,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" href="data/artigos.json" as="fetch" crossorigin="anonymous" />
-  <link rel="preload" href="assets/logo-en.webp" as="image" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preload" href="data/artigos.json" as="fetch" crossorigin="anonymous" fetchpriority="high" />
+  <link rel="preload" href="assets/logo-en.webp" as="image" fetchpriority="high" />
+  <script defer src="js/artigos.js"></script>
   <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
   <script>
     (function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap';l.media='print';l.onload=function(){this.media='all';};document.head.appendChild(l);})();
@@ -862,13 +864,12 @@
   }
 </script>
 
-<script src="js/main.js"></script>
-<script src="js/news-feed.js"></script>
-<script src="js/artigos.js"></script>
+<script defer src="js/main.js"></script>
+<script defer src="js/news-feed.js"></script>
 <script>window.COPA_API_KEY = 'cbe159b4355d4bc08ca4810f4d1df292';</script>
-<script src="js/copa2026.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="js/animations.js"></script>
+<script defer src="js/copa2026.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script defer src="js/animations.js"></script>
 </body>
 </html>
