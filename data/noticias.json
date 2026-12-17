@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-17T19:31:06.321Z",
+  "updated": "2026-12-17T19:36:40.639Z",
   "feeds": {
     "campinas": [
+      {
+        "title": "Justiça mantém preso prefeito de MS por suspeita de importunação sexual em SP",
+        "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/justica-mantem-preso-prefeito-ms-suspeita-importunacao-sexual-sp.ghtml",
+        "summary": "Vítima de importunação sexual de prefeito do MS está grávida l A Justiça de Campinas (SP) manteve na tarde desta quinta-feira (17) a prisão do prefeito de Ivinhema (MS), Juliano Ferro (PSDB), por suspeita de importunação",
+        "image": "https://s2-g1.glbimg.com/B_EH31jNB5PewralNuhIQ6bNR4U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/E/jsKrlRQbqbDLCmeYXUMw/img-1573.mov-snapshot-00.03.357.jpg",
+        "date": "17 de dez. de 2026",
+        "source": "G1 Campinas",
+        "tag": "G1 Campinas",
+        "cls": "brasil"
+      },
       {
         "title": "Homem é preso suspeito de agredir companheira com secador de cabelo e estilete em Americana",
         "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/17/homem-e-preso-suspeito-de-agredir-companheira-com-secador-de-cabelo-e-estilete-em-americana.ghtml",
@@ -47,16 +57,6 @@
         "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/17/liquido-acucarado-produzido-por-inseto-atrai-aves-de-diferentes-habitos-alimentares.ghtml",
         "summary": "Líquido açucarado produzido por inseto atrai aves de diferentes hábitos alimentares Um estudo da Universidade Federal de Santa Catarina (UFSC) registrou 39 espécies de aves visitando bracatingas (Mimosa scabrella) no Par",
         "image": "https://s2-g1.glbimg.com/33HFiQDw9RNrQGJXB0m8hDe3vaA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/b/bpMn64TV2gCER9M81HZw/sem-nome-1200-x-800-px-5-.png",
-        "date": "17 de dez. de 2026",
-        "source": "G1 Campinas",
-        "tag": "G1 Campinas",
-        "cls": "brasil"
-      },
-      {
-        "title": "Chitãozinho Xororó, Bk e Tiee: veja o que fazer em Campinas e região",
-        "link": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/17/chitaozinho-and-xororo-bk-e-tiee-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
-        "summary": "Chitãozinho Xororó, Bk e Tiee: veja o que fazer em Campinas e região Montagem/g1 Falta uma semana para o Natal, mas a agenda de eventos na região de Campinas (SP) segue movimentada até o fim do ano. Neste fim de semana, ",
-        "image": "https://s2-g1.glbimg.com/V0rYykCwl5JIpA0pWi_u-ndAgb0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/y/A4Ft2bQ5uS2wUS0TPorg/rua-antonio-correia-barbosa-1116-fabiano-almeida-17-.png",
         "date": "17 de dez. de 2026",
         "source": "G1 Campinas",
         "tag": "G1 Campinas",
@@ -123,6 +123,66 @@
         "cls": "brasil"
       },
       {
+        "title": "Lucas Leoncine é eleito presidente da Câmara Municipal de Americana",
+        "link": "https://jornalamericanense.com.br/politica/lucas-leoncine-e-eleito-presidente-da-camara-municipal-de-americana/",
+        "summary": "Vereador comandará o Legislativo americanense no biênio 2027–2028; votação ocorreu nesta quarta-feira (16) e definiu também a nova Mesa Diretora. O vereador Lucas Leoncine foi eleito, nesta quarta-feira (16), presidente ",
+        "image": null,
+        "date": "16 de dez. de 2026",
+        "source": "Americanense",
+        "tag": "Americanense",
+        "cls": "servicos"
+      },
+      {
+        "title": "Carro roubado em Americana é encontrado com iPhone, bolsa e sapatos da vítima",
+        "link": "https://jornalamericanense.com.br/policia/carro-roubado-em-americana-e-encontrado-com-iphone-bolsa-e-sapatos-da-vitima/",
+        "summary": "Veículo foi localizado pela Romu na Estrada Ernesto de Cillo, um dia após o crime. Automóvel e pertences foram devolvidos à vítima. Um Chevrolet Onix RS branco, roubado na segunda-feira (14), em Americana, foi recuperado",
+        "image": null,
+        "date": "16 de dez. de 2026",
+        "source": "Americanense",
+        "tag": "Americanense",
+        "cls": "servicos"
+      },
+      {
+        "title": "Suzano contribui para retirar 140 mil pessoas da linha da pobreza com geração de renda e inclusão produtiva",
+        "link": "https://jornalamericanense.com.br/cidades/suzano-contribui-para-retirar-140-mil-pessoas-da-linha-da-pobreza-com-geracao-de-renda-e-inclusao-produtiva/",
+        "summary": "Entre 2020 e 2025, as iniciativas apoiadas pela Suzano, maior produtora mundial de celulose e referência global na fabricação de bioprodutos desenvolvidos a partir do eucalipto, contribuíram para que mais de 140 mil pess",
+        "image": null,
+        "date": "15 de dez. de 2026",
+        "source": "Americanense",
+        "tag": "Americanense",
+        "cls": "servicos"
+      },
+      {
+        "title": "ACIA realiza diversas atrações na Praça da Matriz",
+        "link": "https://jornalamericanense.com.br/cidades/acia-realiza-diversas-atracoes-na-praca-da-matriz/",
+        "summary": "Com o objetivo de atrair consumidores para a região central da cidade e movimentar as lojas nesta época do ano, a ACIA Associação Comercial e Industrial de Americana programou diversas atividades. Desde segunda-feira, di",
+        "image": null,
+        "date": "15 de dez. de 2026",
+        "source": "Americanense",
+        "tag": "Americanense",
+        "cls": "servicos"
+      },
+      {
+        "title": "CLT: MEI pode trabalhar de carteira assinada sem perder o CNPJ?",
+        "link": "https://jornalamericanense.com.br/economia/clt-mei-pode-trabalhar-de-carteira-assinada-sem-perder-o-cnpj/",
+        "summary": "Quem possui registro como Microempreendedor Individual (MEI) pode conquistar um emprego com carteira assinada sem precisar encerrar automaticamente as atividades da própria empresa. A legislação brasileira permite que o ",
+        "image": null,
+        "date": "15 de dez. de 2026",
+        "source": "Americanense",
+        "tag": "Americanense",
+        "cls": "servicos"
+      },
+      {
+        "title": "Lucas Leoncine desponta como favorito à presidência da Câmara de Americana",
+        "link": "https://jornalamericanense.com.br/politica/lucas-leoncine-desponta-como-favorito-a-presidencia-da-camara-de-americana/",
+        "summary": "Eleição acontece nesta quarta-feira (16) e pode provocar mudanças na liderança do governo Chico Sardelli no Legislativo. Líder do governo Chico Sardelli desde 2023, o vereador Lucas Leoncine (PSD) é o favorito para assum",
+        "image": null,
+        "date": "15 de dez. de 2026",
+        "source": "Americanense",
+        "tag": "Americanense",
+        "cls": "servicos"
+      },
+      {
         "title": "Dois terços dos resíduos plásticos coletados deixam de ser reciclados",
         "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/dois-tercos-dos-residuos-plasticos-coletados-deixam-de-ser-reciclados",
         "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/dois-tercos-dos-residuos-plasticos-coletados-deixam-de-ser-reciclados img src= https://cdn.jsdelivr.net/gh/sergi",
@@ -185,6 +245,16 @@
     ],
     "esportes": [
       {
+        "title": "Santos atrasa pagamentos ao elenco em meio a negociações por renovações",
+        "link": "https://www.gazetaesportiva.com/times/santos/santos-salarios-atrasados-renovacoes-2027/",
+        "summary": "Santos atrasa salários em meio a negociações por renovações O post Santos atrasa pagamentos ao elenco em meio a negociações por renovações apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55687213731_1d6eb22776_3k.webp",
+        "date": "17 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
         "title": "Ian Todd, uma paixão pelo Sunderland que supera idade e distâncias",
         "link": "https://www.gazetaesportiva.com/todas-as-noticias/ian-todd-uma-paixao-pelo-sunderland-que-supera-idade-e-distancias/",
         "summary": "Ian Todd, uma paixão pelo Sunderland que supera idade e distâncias O post Ian Todd, uma paixão pelo Sunderland que supera idade e distâncias apareceu primeiro em Gazeta Esportiva.",
@@ -232,76 +302,6 @@
         "date": "17 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "São Paulo define data para reapresentação do elenco em 2027",
-        "link": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-data-reapresentacao-elenco-2027/",
-        "summary": "São Paulo define data para reapresentação do elenco em 2027 O post São Paulo define data para reapresentação do elenco em 2027 apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55686034627_d13c5e4bfd_k-1.webp",
-        "date": "17 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Sorteio define caminhos de Santos e Athletico-PR na Libertadores; veja os confrontos",
-        "link": "https://www.espn.com.br/futebol/libertadores/artigo/_/id/17649849/sorteio-define-caminho-santos-athletico-pr-libertadores-possiveis-confrontos",
-        "summary": "null",
-        "image": null,
-        "date": "17 de dez. de 2026",
-        "source": "ESPN Brasil",
-        "tag": "ESPN",
-        "cls": "startups"
-      },
-      {
-        "title": "Quantos milhões Corinthians vai embolsar em venda de André - que terá pagamento parcelado até 2029",
-        "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17650491/quantos-milhoes-corinthians-embolsar-venda-e-andre-pagamento-parcelado-2029",
-        "summary": "null",
-        "image": null,
-        "date": "17 de dez. de 2026",
-        "source": "ESPN Brasil",
-        "tag": "ESPN",
-        "cls": "startups"
-      },
-      {
-        "title": "Alan Patrick no Corinthians? O que sabemos sobre negócio que pode envolver até troca por joia",
-        "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17650821/alan-patrick-no-corinthians-o-que-sabemos-sobre-negocio-que-pode-envolver-ate-troca-por-joia",
-        "summary": "null",
-        "image": null,
-        "date": "17 de dez. de 2026",
-        "source": "ESPN Brasil",
-        "tag": "ESPN",
-        "cls": "startups"
-      },
-      {
-        "title": "Jornal inglês ironiza Jorginho, do Flamengo, após punição por doping: 'Que idiota'",
-        "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17650251/jornal-ingles-ironiza-jorginho-flamengo-apos-punicao-doping-idiota",
-        "summary": "null",
-        "image": null,
-        "date": "17 de dez. de 2026",
-        "source": "ESPN Brasil",
-        "tag": "ESPN",
-        "cls": "startups"
-      },
-      {
-        "title": "Flamengo pode perder Jorginho por até 25 jogos em 2027 após gancho por doping; entenda o cenário",
-        "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17649715/flamengo-pode-perder-jorginho-por-ate-25-jogos-em-2027-apos-gancho-por-doping-entenda-o-cenario",
-        "summary": "null",
-        "image": null,
-        "date": "17 de dez. de 2026",
-        "source": "ESPN Brasil",
-        "tag": "ESPN",
-        "cls": "startups"
-      },
-      {
-        "title": "O clube semiamador que turbinou ingressos e plano de sócios em duelo dos sonhos com Real Madrid e o que assistir no Disney+",
-        "link": "https://www.espn.com.br/disneyplus/artigo/_/id/17640583/o-clube-semiamador-que-turbinou-ingressos-e-plano-de-socios-em-duelo-dos-sonhos-com-real-madrid-e-o-que-assistir-no-disneyplus",
-        "summary": "null",
-        "image": null,
-        "date": "17 de dez. de 2026",
-        "source": "ESPN Brasil",
-        "tag": "ESPN",
         "cls": "startups"
       }
     ],
@@ -367,6 +367,16 @@
         "cls": ""
       },
       {
+        "title": "Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques",
+        "link": "https://www.infomoney.com.br/mercados/empresas-recompram-39-mais-acoes-quando-ibovespa-cai-veja-destaques/",
+        "summary": "Itaú BBA aponta desaceleração das recompras em 2026, mas mostra que companhias intensificam operações quando o Ibovespa está em baixa The post Empresas recompram 39% mais ações quando Ibovespa cai; veja destaques appeare",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/470027783.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "date": "17 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
         "title": "Chuva que causou caos em SP pode se repetir e ser ainda pior, alerta especialista",
         "link": "https://www.infomoney.com.br/brasil/chuva-que-causou-caos-em-sp-pode-se-repetir-e-ser-ainda-pior-alerta-especialista/",
         "summary": "Meteorologista prevê novos temporais intensos até março, com risco de alagamentos e inundações na capital paulista The post Chuva que causou caos em SP pode se repetir e ser ainda pior, alerta especialista appeared first",
@@ -417,14 +427,14 @@
         "cls": "brasil"
       },
       {
-        "title": "Presidente da Ancord integra grupo de trabalho do CNJ sobre risco fiscal",
-        "link": "https://www.infomoney.com.br/advisor/presidente-da-ancord-integra-grupo-de-trabalho-do-cnj-sobre-risco-fiscal/",
-        "summary": "Rafael Furlanetti participará de estudos sobre os impactos de ações judiciais nas contas públicas e medidas para prevenir litígios. The post Presidente da Ancord integra grupo de trabalho do CNJ sobre risco fiscal appear",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Rafael-Furlanetti.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "title": "Reforma tributária: benefícios aprovados pelo Senado podem elevar a CBS, diz Durigan",
+        "link": "https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/",
+        "summary": "Ministro da Fazenda estima impacto de 0,5 ponto percentual na alíquota do novo tributo; mudanças envolvem o agronegócio, entidades filantrópicas e o setor imobiliário",
+        "image": null,
         "date": "17 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
         "title": "O fim do “digite 1”? Como a PolyAI usa inteligência artificial para atender clientes por voz",
@@ -470,16 +480,6 @@
         "title": "França identifica gravidez indesejada em usuárias do Mounjaro e reforça alerta",
         "link": "https://exame.com/mundo/franca-identifica-gravidez-indesejada-em-usuarias-do-mounjaro-e-reforca-alerta/",
         "summary": "Agência de medicamentos orienta uso de método adicional, como preservativo, durante o início do tratamento e a cada aumento de dose da tirzepatida",
-        "image": null,
-        "date": "17 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Jus IA: como funciona a IA jurídica do Jusbrasil e o que o advogado ainda precisa checar",
-        "link": "https://exame.com/inteligencia-artificial/jus-ia-como-funciona-a-ia-juridica-do-jusbrasil-e-o-que-o-advogado-ainda-precisa-checar/",
-        "summary": "Assistente do Jusbrasil pesquisa decisões, analisa documentos e ajuda a redigir peças, mas não dispensa a conferência das fontes",
         "image": null,
         "date": "17 de dez. de 2026",
         "source": "Exame",
