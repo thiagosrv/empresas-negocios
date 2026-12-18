@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-18-dolar-opera-em-leve-alta-com-dados-do-setor-externo-e-q.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-17-piracicaba-mutirao-doacoes-familias-inundacoes.html</loc>
     <news:news>
       <news:publication>
@@ -32,50 +43,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Como escrever um bom prompt: objetivo, contexto e limites antes do pedido</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-16-piracicaba-ano-mais-chuvoso-desde-1917.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Piracicaba tem em 2026 o ano mais chuvoso desde 1917</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-16-ibovespa-consegue-a-2-alta-de-dezembro-com-bancos-dolar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Ibovespa consegue a 2ª alta de dezembro, com bancos; dólar volta a andar de lado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-16-acad-unicamp-formacao-pesquisa-hub-quantico.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Unicamp articula formação e pesquisa para hub quântico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-16-senado-aprova-projeto-que-endurece-regras-para-empresas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil</news:title>
     </news:news>
   </url>
 </urlset>
