@@ -38,6 +38,10 @@ jobs:
           GENERATE_IMAGES: ${{ vars.GENERATE_IMAGES }}
         run: node scripts/academic-news.js
 
+      - name: Atualizar sitemaps (Google e Google Notícias)
+        run: node scripts/generate-sitemap.js
+        continue-on-error: true
+
       - name: Commit e push
         run: |
           git config user.name  "academic-news-bot"
