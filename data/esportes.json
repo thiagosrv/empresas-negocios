@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T06:34:35.409Z",
+  "updated": "2026-12-18T13:52:21.375Z",
   "totalOk": 3,
   "items": [
     {
@@ -11,7 +11,7 @@
       "isoDate": "2026-12-18",
       "category": "Copa do Mundo",
       "categoryColor": "#2980b9",
-      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
     },
     {
       "title": "Vancouver Whitecaps, de Thomas Müller, e New England Revolution disputam título inédito da MLS",
@@ -22,40 +22,51 @@
       "isoDate": "2026-12-18",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=340&fit=crop"
     },
     {
-      "title": "Frosinone x Lazio: onde assistir, prováveis escalações e horário da partida pelo Italiano",
-      "link": "https://www.gazetaesportiva.com/campeonatos/serie-a/frosinone-x-lazio-onde-assistir-campeonato-italiano-16-rodada/",
+      "title": "Santos tem apenas dois remanescentes da última participação na Libertadores",
+      "link": "https://www.gazetaesportiva.com/times/santos/santos-remanescentes-libertadores-2021-elenco-2027/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
-      "date": "17 de dez. de 2026",
-      "isoDate": "2026-12-17",
-      "category": "Brasileirão",
-      "categoryColor": "#27ae60",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f7e1.png"
+      "date": "18 de dez. de 2026",
+      "isoDate": "2026-12-18",
+      "category": "Libertadores",
+      "categoryColor": "#f39c12",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4aa-1f3fd.png"
     },
     {
-      "title": "Bayern de Munique x Werder Bremen: veja onde assistir e prováveis escalações",
-      "link": "https://www.gazetaesportiva.com/times/bayern/bayern-de-munique-x-werder-bremen-onde-assistir-escalacoes/",
+      "title": "Assista ao gol salvador de Milinković-Savić, para o Al-Hilal em meio à confusão na área do Abha",
+      "link": "https://www.gazetaesportiva.com/liga-saudita/assista-ao-gol-salvador-de-milinkovic-savic-para-o-al-hilal-em-meio-a-confusao-na-area-do-abha/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
-      "date": "17 de dez. de 2026",
-      "isoDate": "2026-12-17",
+      "date": "18 de dez. de 2026",
+      "isoDate": "2026-12-18",
+      "category": "Futebol",
+      "categoryColor": "#c0392b",
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
+    },
+    {
+      "title": "Real Madrid vence Real Ávila e avança às oitavas da Copa do Rei; veja os lances",
+      "link": "https://www.gazetaesportiva.com/times/real-madrid/real-madrid-vence-real-avila-e-avanca-as-oitavas-da-copa-do-rei-veja-os-lances/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "18 de dez. de 2026",
+      "isoDate": "2026-12-18",
       "category": "Futebol",
       "categoryColor": "#c0392b",
       "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
     },
     {
-      "title": "Lecce x Inter de Milão: veja onde assistir, horário e prováveis escalações pelo Campeonato Italiano",
-      "link": "https://www.gazetaesportiva.com/times/internazionale/lecce-x-inter-de-milao-onde-assistir-escalacoes/",
+      "title": "Convocação da Seleção Brasileira sub-20 desfalca Palmeiras no Paulista e na Copinha; entenda",
+      "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-selecao-sub-20-desfalques-paulista-copinha/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
-      "date": "17 de dez. de 2026",
-      "isoDate": "2026-12-17",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
+      "date": "18 de dez. de 2026",
+      "isoDate": "2026-12-18",
+      "category": "Seleção",
+      "categoryColor": "#f1c40f",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f7e2.png"
     },
     {
       "title": "Endrick afirma que quer sair do Real Madrid: “Quero ter mais minutos”",
@@ -66,7 +77,7 @@
       "isoDate": "2026-12-17",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
     },
     {
       "title": "Monaco, de Filipe Luís, goleia e fecha fase de liga da Conference League como líder",
@@ -77,7 +88,7 @@
       "isoDate": "2026-12-17",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
     },
     {
       "title": "Everton goleia Fleetwood Town e enfrentará Manchester City na semifinal da Copa da Liga Inglesa",
@@ -88,7 +99,7 @@
       "isoDate": "2026-12-17",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
     },
     {
       "title": "Brasil anuncia convocados para o Sul-Americano Sub-20; veja a lista",
@@ -99,7 +110,7 @@
       "isoDate": "2026-12-17",
       "category": "Seleção",
       "categoryColor": "#f1c40f",
-      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&h=340&fit=crop"
     },
     {
       "title": "Seleção Brasileira Sub-20 é convocada para a disputa do Sul-Americano",
@@ -110,7 +121,7 @@
       "isoDate": "2026-12-17",
       "category": "Seleção",
       "categoryColor": "#f1c40f",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
     },
     {
       "title": "CBF declara apoio à reeleição de Gianni Infantino à presidência da Fifa",
@@ -132,7 +143,7 @@
       "isoDate": "2026-12-14",
       "category": "Copa do Mundo",
       "categoryColor": "#2980b9",
-      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
     },
     {
       "title": "Futebol feminino sul-americano tem grande oportunidade de se impor na Copa de 2027",
@@ -143,7 +154,7 @@
       "isoDate": "2026-12-12",
       "category": "Seleção",
       "categoryColor": "#f1c40f",
-      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
     },
     {
       "title": "Brasil conhece adversários na Copa do Mundo Feminina de 2027; veja os grupos",
@@ -154,7 +165,7 @@
       "isoDate": "2026-12-11",
       "category": "Seleção",
       "categoryColor": "#f1c40f",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
     },
     {
       "title": "No radar de clubes paulistas, Rodrigo Caetano e Cícero Souza deixam a CBF",
@@ -165,18 +176,7 @@
       "isoDate": "2026-12-11",
       "category": "Seleção",
       "categoryColor": "#f1c40f",
-      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
-    },
-    {
-      "title": "Sorteio da Copa do Mundo Feminina de 2027: onde assistir e todos os detalhes do evento",
-      "link": "https://www.gazetaesportiva.com/campeonatos/copa-do-mundo-feminina/sorteio-da-copa-do-mundo-feminina-de-2027-onde-assistir-e-todos-os-detalhes-do-evento/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "10 de dez. de 2026",
-      "isoDate": "2026-12-10",
-      "category": "Copa do Mundo",
-      "categoryColor": "#2980b9",
-      "image": "https://static.gazetaesportiva.com/uploads/2026/12/selecoes.avif"
+      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
     },
     {
       "title": "Avaí faz três na Chapecoense e se aproxima de título da Copa Sul-Sudeste",
