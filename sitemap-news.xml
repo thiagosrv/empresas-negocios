@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-19-gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-18-acad-grupo-adn-empreendimentos-campinas-regiao.html</loc>
     <news:news>
       <news:publication>
@@ -21,39 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-18</news:publication_date>
       <news:title>Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-17-piracicaba-mutirao-doacoes-familias-inundacoes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Piracicaba faz mutirão de doações a famílias atingidas por cheias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-17-bc-reduz-de-1-4-para-0-7-previsao-de-crescimento-do-pib.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-17-como-escrever-um-bom-prompt.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Como escrever um bom prompt: objetivo, contexto e limites antes do pedido</news:title>
     </news:news>
   </url>
 </urlset>
