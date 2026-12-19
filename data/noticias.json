@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-19T18:11:18.787Z",
+  "updated": "2026-12-19T18:59:54.172Z",
   "feeds": {
     "campinas": [
+      {
+        "title": "Com funk e sertanejo no domínio, saiba quais os artistas e as músicas mais ouvidas em Campinas em 2026",
+        "link": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/19/com-funk-e-sertanejo-no-dominio-saiba-quais-os-artistas-e-as-musicas-mais-ouvidas-em-campinas-em-2026.ghtml",
+        "summary": "MC Ryan SP, MC Meno K e Panda são os artistas mais ouvidos pelos moradores de Campinas (SP) em 2026, de acordo com plataforma de streaming Reprodução Um levantamento obtido pelo g1 com o Spotify revelou quais foram os ar",
+        "image": "https://s2-g1.glbimg.com/vEvFODHSCcdZl89oyMH9-lJLufc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/i/J13OFvTtO8aA31yL52aQ/design-sem-nome-2026-12-18t173507.043.jpg",
+        "date": "19 de dez. de 2026",
+        "source": "G1 Campinas",
+        "tag": "G1 Campinas",
+        "cls": "brasil"
+      },
       {
         "title": "VÍDEO mostra homem invadindo vestiário e sendo contido na rua após agredir ex em Americana",
         "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/19/video-mostra-homem-invadindo-vestiario-sendo-contido-na-rua-apos-agredir-ex-em-americana.ghtml",
@@ -47,16 +57,6 @@
         "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/19/onibus-com-passageiros-bate-em-casa-em-campinas.ghtml",
         "summary": "Ônibus com passageiros bate em casa em Campinas; ninguém se feriu Wesley Justino Um ônibus da linha 201, do transporte público municipal de Campinas (SP), bateu em uma casa na Rua Antonio Rodrigues Monteiro, no Jardim Sa",
         "image": "https://s2-g1.glbimg.com/6sr60AW-1BgN2BI5lCocGrX5AU8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/B/AtLBVtShqFATURdbAFxQ/rua-antonio-correia-barbosa-1116-fabiano-almeida-14-.png",
-        "date": "19 de dez. de 2026",
-        "source": "G1 Campinas",
-        "tag": "G1 Campinas",
-        "cls": "brasil"
-      },
-      {
-        "title": "Árvores de grande porte caem, bloqueiam vias e linha de ônibus tem trajeto alterado em Campinas; veja pontos e desvios de rotas",
-        "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/19/arvores-de-grande-porte-caem-bloqueiam-vias-e-linha-de-onibus-tem-trajeto-alterado-em-campinas-veja-pontos-e-desvios-de-rotas.ghtml",
-        "summary": "Árvore de grande porte caída na Rua Rui Idelfonso Martins Lisboa, próximo à Rua Gustavo Stuart, no bairro Chácaras Campos dos Amarais, em Campinas Wesley Justino Duas árvores de grande porte caíram em pontos diferentes d",
-        "image": "https://s2-g1.glbimg.com/JpHAiEMO4ACrpQF_GY28QLK4f_A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/4/6UkDNGQZC011LgjiEMJg/rua-antonio-correia-barbosa-1116-fabiano-almeida-13-.png",
         "date": "19 de dez. de 2026",
         "source": "G1 Campinas",
         "tag": "G1 Campinas",
@@ -183,6 +183,26 @@
         "cls": "servicos"
       },
       {
+        "title": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+        "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0",
+        "image": null,
+        "date": "19 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Brasil adere à Carta Internacional de Dados Abertos",
+        "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr",
+        "image": null,
+        "date": "19 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
         "title": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
         "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio",
         "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@",
@@ -221,29 +241,49 @@
         "source": "Agência Brasil",
         "tag": "Agência Brasil",
         "cls": "brasil"
-      },
-      {
-        "title": "Moraes concede prisão domiciliar humanitária a Rodrigo Bacellar",
-        "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-concede-prisao-domiciliar-humanitaria-rodrigo-bacellar img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets",
-        "image": null,
-        "date": "19 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026 img src= https://cdn.jsdelivr.net/gh/sergiosdlima/",
-        "image": null,
-        "date": "19 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
       }
     ],
     "esportes": [
+      {
+        "title": "Com aval de Cuca, Santos alinha prioridades no mercado e avança por reforços",
+        "link": "https://www.gazetaesportiva.com/times/santos/santos-mercado-da-bola-reforcos-cuca-2027/",
+        "summary": "Mesmo de férias no Paraná, Cuca mantém contato com a diretoria do Santos e participa do planejamento para 2027. O Peixe busca reforços para quatro posições, mas enfrenta obstáculos financeiros. O post Com aval de Cuca, S",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55409616277_a00188f76c_o.webp",
+        "date": "19 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
+        "title": "Santos renova contratos com os Ídolos Eternos do clube",
+        "link": "https://www.gazetaesportiva.com/times/santos/santos-renova-contratos-com-idolos-eternos/",
+        "summary": "O Santos FC renovou os contratos com os Ídolos Eternos do Clube nesta sexta-feira (18). Além dos dez ex-atletas que já possuíam vínculo anteriormente, o encontro de hoje marcou a chegada de três nomes: Dema, João Paulo e",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/gt2vhgmn-1920-eternos.webp",
+        "date": "19 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
+        "title": "Joaquín Papa encara pressão como motivação e promete Flamengo protagonista",
+        "link": "https://www.gazetaesportiva.com/times/flamengo/joaquin-papa-encara-pressao-como-motivacao-e-promete-flamengo-protagonista/",
+        "summary": "O treinador uruguaio Joaquín Papa concedeu sua primeira entrevista como comandante do Mengão O post Joaquín Papa encara pressão como motivação e promete Flamengo protagonista apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/Joaquin-Papa.webp",
+        "date": "19 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
+      {
+        "title": "Inter realiza primeiro treino sob o comando do técnico Jair Ventura",
+        "link": "https://www.gazetaesportiva.com/times/internacional/inter-realiza-primeiro-treino-sob-o-comando-do-tecnico-jair-ventura/",
+        "summary": "Inter realiza primeiro treino sob o comando do técnico Jair Ventura O post Inter realiza primeiro treino sob o comando do técnico Jair Ventura apareceu primeiro em Gazeta Esportiva.",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/MAX_7270_jpg_aff4288d1f.webp",
+        "date": "19 de dez. de 2026",
+        "source": "Gazeta Esportiva",
+        "tag": "Esportes",
+        "cls": "startups"
+      },
       {
         "title": "Palmeiras negocia contratação de Lucas Barbosa, meia-atacante do Bragantino",
         "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-negociacao-lucas-barbosa-bragantino/",
@@ -259,46 +299,6 @@
         "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/manchester-city-vence-hull-city-gols-haaland/",
         "summary": "Com dobradinha de Haaland, City supera Hull City e diminui distância para o Arsenal O post Com dois de Haaland, City supera Hull City e diminui distância para o Arsenal no Inglês apareceu primeiro em Gazeta Esportiva.",
         "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261219__E2ZV8FU__v2__MidRes__TopshotFblEngPrManCityHull.webp",
-        "date": "19 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Cão Silvestre estreia no Ibirapuera com cerca de 900 tutores e mil pets",
-        "link": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/cao-silvestre-estreia-no-ibirapuera-com-cerca-de-900-tutores-e-mil-pets/",
-        "summary": "Cão Silvestre estreia no Ibirapuera com cerca de 900 tutores e mil pets O post Cão Silvestre estreia no Ibirapuera com cerca de 900 tutores e mil pets apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/WhatsApp-Image-2026-12-19-at-13.51.51.webp",
-        "date": "19 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Melhores momentos: Leverkusen 4 x 1 Frankfurt pelo Alemão",
-        "link": "https://www.gazetaesportiva.com/campeonatos/bundesliga/melhores-momentos-leverkusen-4-x-1-frankfurt-pelo-alemao/",
-        "summary": "Melhores momentos: Leverkusen 4 x 1 Frankfurt pelo Alemão O post Melhores momentos: Leverkusen 4 x 1 Frankfurt pelo Alemão apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/6tyrfqes-1920Leverkusen.webp",
-        "date": "19 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Leverkusen vence Frankfurt e seca o Dortmund pela ponta do Campeonato Alemão",
-        "link": "https://www.gazetaesportiva.com/campeonatos/bundesliga/bayer-leverkusen-vence-frankfurt-briga-lideranca-alemao/",
-        "summary": "Leverkusen vence Frankfurt e seca o Dortmund pela ponta do Campeonato Alemão O post Leverkusen vence Frankfurt e seca o Dortmund pela ponta do Campeonato Alemão apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261219__E2ZY9CT__v1__MidRes.webp",
-        "date": "19 de dez. de 2026",
-        "source": "Gazeta Esportiva",
-        "tag": "Esportes",
-        "cls": "startups"
-      },
-      {
-        "title": "Balanço da arbitragem de 2026",
-        "link": "https://www.gazetaesportiva.com/futebol/balanco-da-arbitragem-de-2026/",
-        "summary": "Aos caros amantes do futebol e de sua arbitragem. Finda a temporada do ano 2026, cumpre-nos realizar um balanço do que foi nossa arbitragem nas competições adiante indicadas. Lamentavelmente o saldo, uma vez mais, não fo",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/28OUT2026-ARBITRAGEM-12.webp",
         "date": "19 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
@@ -367,69 +367,69 @@
         "cls": ""
       },
       {
-        "title": "Vance testa discurso para 2028 com jovens conservadores após derrotas republicanas",
-        "link": "https://www.infomoney.com.br/mundo/vance-testa-discurso-para-2028-com-jovens-conservadores-apos-derrotas-republicanas/",
-        "summary": "A mensagem de JD Vance, criticada como socialista por alguns membros do movimento MAGA de Trump, visa, reconquistar os jovens ​eleitores The post Vance testa discurso para 2028 com jovens conservadores após derrotas repu",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/476176290.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "title": "Gabriel Medina é tetracampeão mundial de surfe e fica atrás só de Kelly Slater",
+        "link": "https://www.infomoney.com.br/esportes/gabriel-medina-e-tetracampeao-mundial-de-surfe-e-fica-atras-so-de-kelly-slater/",
+        "summary": "Brasileiro de 32 anos venceu o australiano Ethan Ewing em Pipeline, no Havaí, e garantiu a conquista antes do fim da etapa The post Gabriel Medina é tetracampeão mundial de surfe e fica atrás só de Kelly Slater appeared ",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-07-29T194634Z_832463068_RC2759AH5ML0_RTRMADP_3_OLYMPICS-2024-SURFING-1.jpg?fit=300%2C206&amp;quality=70&amp;strip=all",
         "date": "19 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "Governo Trump se prepara para enviar a Israel quase US$7 bi em armas, diz autoridade",
-        "link": "https://www.infomoney.com.br/mercados/governo-trump-se-prepara-para-enviar-a-israel-quase-us7-bi-em-armas-diz-autoridade/",
-        "summary": "O porta-voz afirmou que as vendas foram realizadas em consulta com o Congresso e ‌proporcionam importantes capacidades de autodefesa ​a parceiros dos Estados Unidos The post Governo Trump se prepara para enviar a Israel ",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/jerusalem-israel-pesquita-01.jpg?fit=300%2C191&amp;quality=70&amp;strip=all",
+        "title": "Ebola se aproxima de megacidade no Congo, e especialistas temem crise global",
+        "link": "https://www.infomoney.com.br/business/global/ebola-se-aproxima-de-megacidade-no-congo-e-especialistas-temem-crise-global/",
+        "summary": "Autoridades correm para impedir que o vírus desça o rio até Kinshasa, mas os esforços têm falhado; epidemia já matou quase 7 mil pessoas The post Ebola se aproxima de megacidade no Congo, e especialistas temem crise glob",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/CONGO-EBOLA-1.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
         "date": "19 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE",
-        "link": "https://www.infomoney.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
-        "summary": "A Procuradoria-Geral da República acusou o perito de violação de sigilo funcional, coação no curso do processo, obstrução de investigação envolvendo organização criminosa e tentativa de abolição do Estado democrático de ",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/08/eduardo-tagliaferro.webp?fit=300%2C163&amp;quality=70&amp;strip=all",
+        "title": "EUA culpam espiões russos por explosões em fábrica na Sérvia, dizem fontes",
+        "link": "https://www.infomoney.com.br/business/global/eua-culpam-espioes-russos-por-explosoes-em-fabrica-na-servia-dizem-fontes/",
+        "summary": "Causa oficial ainda não foi divulgada; desastre em uma das maiores produtoras de TNT da Europa deixou ao menos 14 mortos e mais de 1.700 feridos The post EUA culpam espiões russos por explosões em fábrica na Sérvia, dize",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-12T141614Z_521034113_RC276PA9ROJ4_RTRMADP_3_SERBIA-BLAST.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
         "date": "19 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "De fracasso a objeto de desejo: Cybertruck usado dispara nos EUA após fim anunciado",
-        "link": "https://www.infomoney.com.br/business/de-fracasso-a-objeto-de-desejo-cybertruck-usado-dispara-nos-eua-apos-fim-anunciado/",
-        "summary": "Preço médio da picape chega a US$ 87 mil, com poucas unidades no mercado e especuladores à espera de que o modelo vire item de coleção The post De fracasso a objeto de desejo: Cybertruck usado dispara nos EUA após fim an",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/479313592.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "title": "Rubio prepara terreno para deportar refugiados somalis dos EUA",
+        "link": "https://www.infomoney.com.br/mundo/rubio-prepara-terreno-para-deportar-refugiados-somalis-dos-eua/",
+        "summary": "A decisão permitirá que o Departamento de Segurança Interna dos EUA inicie operações de \"remoção contra milhares de cidadãos somalis\" The post Rubio prepara terreno para deportar refugiados somalis dos EUA appeared first",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/04/453225097.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
         "date": "19 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "STF aprova proposta que barra pautas-bomba do Congresso",
-        "link": "https://www.infomoney.com.br/politica/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso/",
-        "summary": "A proposta de súmula aprovada foi elaborada pelo decano da Corte, o ministro Gilmar Mendes The post STF aprova proposta que barra pautas-bomba do Congresso appeared first on InfoMoney.",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/aae405b4-4063-4aa2-84ed-33de7b5b30de.jpg-1.webp?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "title": "Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta",
+        "link": "https://www.infomoney.com.br/mundo/congresso-da-colombia-aprova-lei-fiscal-desidratada-e-insuficiente/",
+        "summary": "Texto prevê ajuste de 2,3% do PIB em 2027, ante 4% no projeto original; especialistas dizem que é insuficiente para conter a dívida The post Congresso da Colômbia aprova ajuste fiscal, mas corta quase metade da proposta ",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/03/bandeira-da-colombia-alexandre-cerqueira-pixabay.jpg?fit=300%2C199&amp;quality=70&amp;strip=all",
         "date": "19 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "Rei Charles III rompe tradição e questiona plano de extinguir Câmara dos Lordes",
-        "link": "https://www.infomoney.com.br/mundo/rei-charles-iii-rompe-tradicao-e-questiona-plano-de-extinguir-camara-dos-lordes/",
-        "summary": "Segundo o jornal britânico The Times, Charles teria considerado seu dever constitucional levantar publicamente questões sobre a proposta The post Rei Charles III rompe tradição e questiona plano de extinguir Câmara dos L",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2024/12/rei-charles.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "title": "Show de Shakira em BC cancelado: Fever diz que ingressos já foram reembolsados",
+        "link": "https://www.infomoney.com.br/consumo/shows-cancelado-de-shakira-em-bc-fever-diz-que-ingressos-ja-foram-reembolsados/",
+        "summary": "O prazo para o valor aparecer no extrato depende de cada banco ou operadora de cartão, segundo a plataforma que vendeu as entradas The post Show de Shakira em BC cancelado: Fever diz que ingressos já foram reembolsados a",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/age20250214142.175901.jpg?fit=300%2C203&amp;quality=70&amp;strip=all",
         "date": "19 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "Lula critica R$ 68,7 bilhões em emendas e sinaliza embate com o Congresso em 2027",
-        "link": "https://exame.com/brasil/lula-critica-r-687-bilhoes-em-emendas-e-sinaliza-embate-com-o-congresso-em-2027/",
-        "summary": "Presidente afirma que buscará esclarecimentos com a liderança do PT sobre o Orçamento aprovado pelo Legislativo; montante supera os R$ 61 bilhões previstos para 2026",
+        "title": "Governo Trump avança em venda de quase US$ 7 bilhões em armas a Israel",
+        "link": "https://exame.com/mundo/governo-trump-avanca-em-venda-de-quase-us-7-bilhoes-em-armas-a-israel/",
+        "summary": "Departamento de Estado notificou o Congresso americano sobre a negociação, que enfrenta resistência de parlamentares democratas",
         "image": null,
         "date": "19 de dez. de 2026",
         "source": "Exame",
@@ -437,9 +437,9 @@
         "cls": "startups"
       },
       {
-        "title": "Avião de propaganda cai no mar em Copacabana, e piloto consegue nadar até a praia",
-        "link": "https://exame.com/brasil/aviao-de-propaganda-cai-no-mar-em-copacabana-e-piloto-consegue-nadar-ate-a-praia/",
-        "summary": "Acidente ocorreu neste sábado, 19, na Zona Sul do Rio de Janeiro; piloto era o único ocupante da aeronave e foi atendido pelo Corpo de Bombeiros",
+        "title": "Memphis vai render bolada aos cofres do Corinthians por causa da Copa",
+        "link": "https://exame.com/esporte/memphis-vai-render-bolada-aos-cofres-do-corinthians-por-causa-da-copa/",
+        "summary": "Único corintiano convocado para o Mundial, atacante holandês deu ao clube o direito a uma compensação da Fifa",
         "image": null,
         "date": "19 de dez. de 2026",
         "source": "Exame",
@@ -447,9 +447,9 @@
         "cls": "startups"
       },
       {
-        "title": "Serena Williams lidera ranking de atletas mais bem pagas de 2026; confira",
-        "link": "https://exame.com/esporte/serena-williams-lidera-ranking-de-atletas-mais-bem-pagas-de-2026-confira/",
-        "summary": "Segundo a Forbes, as 25 atletas do ranking faturaram juntas US$ 391 milhões neste ano, antes de impostos e taxas de agentes",
+        "title": "Brasil é o 5º maior mercado de Vingadores: Doutor Destino no mundo",
+        "link": "https://exame.com/pop/brasil-5-maior-mercado-de-vingadores-doutor-destino-no-mundo/",
+        "summary": "Filme da Marvel arrecadou US$ 11,6 milhões no país até o segundo dia de exibição, atrás apenas de China, Reino Unido, México e Índia",
         "image": null,
         "date": "19 de dez. de 2026",
         "source": "Exame",
@@ -457,9 +457,9 @@
         "cls": "startups"
       },
       {
-        "title": "'Vingadores: Doutor Destino' supera 'Homem-Aranha' e bate recorde de estreia",
-        "link": "https://exame.com/pop/vingadores-doutor-destino-supera-homem-aranha-e-bate-recorde-de-estreia/",
-        "summary": "Novo filme da Marvel teve a maior abertura do cinema norte-americano e deve arrecadar US$ 377 milhões no país e no Canadá até domingo",
+        "title": "Espanha registra onda de ataques cibernéticos contra empresas e órgãos públicos",
+        "link": "https://exame.com/mundo/espanha-registra-onda-de-ataques-ciberneticos-contra-empresas-e-orgaos-publicos/",
+        "summary": "Estatal ferroviária identificou acesso não autorizado em dezembro; empresa de encomendas também confirmou exposição de informações pessoais",
         "image": null,
         "date": "19 de dez. de 2026",
         "source": "Exame",
@@ -467,9 +467,9 @@
         "cls": "startups"
       },
       {
-        "title": "Transplante de mitocôndrias: técnica que promete reverter o envelhecimento divide cientistas",
-        "link": "https://exame.com/ciencia/transplante-de-mitocondrias-tecnica-que-promete-reverter-o-envelhecimento-divide-cientistas/",
-        "summary": "Procedimento experimental já é testado em humanos e atrai investimentos milionários, mas ainda há dúvidas sobre sua eficácia e segurança",
+        "title": "'Naruto: Shadow Rising', novo mangá de Kishimoto, ganha trailer; veja",
+        "link": "https://exame.com/pop/naruto-shadow-rising-novo-manga-de-kishimoto-ganha-trailer-veja/",
+        "summary": "Obra ganhou trailer inédito neste sábado, 19, e será publicado ao longo de cerca de seis meses em 2027",
         "image": null,
         "date": "19 de dez. de 2026",
         "source": "Exame",
@@ -477,9 +477,9 @@
         "cls": "startups"
       },
       {
-        "title": "Petrobras investe R$ 51 milhões em apoio a catadores e mira óleo de cozinha para biocombustíveis",
-        "link": "https://exame.com/esg/petrobras-investe-r-51-milhoes-em-apoio-a-catadores-e-mira-oleo-de-cozinha-para-biocombustiveis/",
-        "summary": "Ao todo, nove projetos serão beneficiados em São Paulo, Rio de Janeiro e Bahia, com foco na geração de renda e no fortalecimento de cooperativas de catadores",
+        "title": "Shakira no Brasil: governo notifica empresas e cobra garantias aos consumidores",
+        "link": "https://exame.com/brasil/shakira-no-brasil-governo-notifica-empresas-e-cobra-garantias-aos-consumidores/",
+        "summary": "Notificação ocorre após cancelamento do Réveillon em Balneário Camboriú e questionamentos sobre ingressos e reembolsos",
         "image": null,
         "date": "19 de dez. de 2026",
         "source": "Exame",
