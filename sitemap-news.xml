@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-20-ira-proibe-venda-de-gta-6-por-violencia-e-nudez.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20</news:publication_date>
+      <news:title>Irã proíbe venda de  GTA 6  por violência e nudez</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-19-alerta-temporais-campinas-piracicaba-mogi.html</loc>
     <news:news>
       <news:publication>
@@ -21,28 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-19</news:publication_date>
       <news:title>Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-18-acad-grupo-adn-empreendimentos-campinas-regiao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Grupo ADN soma 3.474 unidades em Campinas e região</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-18-dolar-opera-em-leve-alta-com-dados-do-setor-externo-e-q.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai</news:title>
     </news:news>
   </url>
 </urlset>
