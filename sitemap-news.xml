@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-23-natal-piracicaba-limeira-o-que-abre-e-fecha.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Natal em Piracicaba e Limeira: o que abre e fecha no feriado</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-23-previa-da-inflacao-acelera-em-dezembro-e-faz-ano-fechar.html</loc>
     <news:news>
       <news:publication>
