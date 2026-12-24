@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-24-governo-divulga-novo-calendario-de-pagamento-do-bolsa-f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Governo divulga novo calendário de pagamento do Bolsa Família; veja datas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-23-natal-piracicaba-limeira-o-que-abre-e-fecha.html</loc>
     <news:news>
       <news:publication>
@@ -21,28 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-23</news:publication_date>
       <news:title>Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-22-chuva-vento-forte-queda-arvores-piracicaba.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22</news:publication_date>
-      <news:title>Chuva e vento forte derrubam árvores em Piracicaba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-22-italia-intensifica-cobranca-de-impostos-sobre-gigantes-.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22</news:publication_date>
-      <news:title>Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira</news:title>
     </news:news>
   </url>
 </urlset>
