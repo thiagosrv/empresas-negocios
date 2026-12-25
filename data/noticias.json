@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T17:31:23.993Z",
+  "updated": "2026-12-25T20:25:30.708Z",
   "feeds": {
     "campinas": [
       {
         "title": "Televisão, vestido de noiva e dentadura: o que passageiros esquecem em rodoviária e aeroporto",
         "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/25/televisao-vestido-de-noiva-e-dentadura-o-que-passageiros-esquecem-em-rodoviaria-e-aeroporto.ghtml",
-        "summary": "Achados e perdidos: rodoviária e Viracopos acumulam histórias e emoções Uma televisão deixada em um carrinho de bagagens, um vestido de noiva e até uma dentadura. Em meio à correria de embarques e desembarques, passageir",
+        "summary": "De televisão a vestido de noiva: o que passageiros esquecem em rodoviária e aeroporto Uma televisão deixada em um carrinho de bagagens, um vestido de noiva e até uma dentadura. Em meio à correria de embarques e desembarq",
         "image": "https://s2-g1.glbimg.com/xGDbD49moNNhKd_vOY9V1ZheCVc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/F/0vqyFcQsOdtg2FTXg9Cw/eptv1-achados-perdidos-251226.mp4-snapshot-04.30.370.jpg",
         "date": "25 de dez. de 2026",
         "source": "G1 Campinas",
@@ -63,6 +63,16 @@
         "cls": "brasil"
       },
       {
+        "title": "Entulho, vias danificadas e passarelas destruídas: em meio à onda de calor, Piracicaba tenta se recuperar de semanas de chuva",
+        "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/25/em-meio-onda-calor-piracicaba-tenta-se-recuperar-semanas-chuva.ghtml",
+        "summary": "Após estragos da chuva no começo de dezembro, bairros de Piracicaba ainda sentem reflexos Moradores de diversas regiões de Piracicaba (SP) têm vivido uma semana de contrastes: enquanto enfrentam uma onda de calor, respon",
+        "image": "https://s2-g1.glbimg.com/Ksu3CExp3edFOGCkdEzcvm9zyjU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/y/3T13gFSmmR7GT1WAMKew/colagem-1798216850808.jpg",
+        "date": "25 de dez. de 2026",
+        "source": "G1 Piracicaba",
+        "tag": "G1 Piracicaba",
+        "cls": "brasil"
+      },
+      {
         "title": "Natal na Rua do Porto: após 15 dias fechados por cheias, restaurantes abrem no feriado e apostam no fim de ano para recuperar prejuízos",
         "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/25/natal-na-rua-do-porto-apos-15-dias-fechados-por-cheias-restaurantes-abrem-no-feriado-e-apostam-no-fim-de-ano-para-recuperar-prejuizos.ghtml",
         "summary": "Restaurantes de Piracicaba esperam movimento para recuperar prejuízos das cheias Após 15 dias com os restaurantes, bares e bancas de artesanato fechados devido às repetidas cheias do Rio Piracicaba em dezembro deste ano,",
@@ -107,16 +117,6 @@
         "link": "https://g1.globo.com/sp/piracicaba-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-saltinho-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
         "summary": "Previsão do tempo hoje em Saltinho g1 A previsão do tempo para esta sexta-feira (25) para Saltinho (SP) é de sol o dia todo, com muitas nuvens de manhã. À noite, pancadas de chuva. As máximas são de 35°C e as mínimas de ",
         "image": "https://s2-g1.glbimg.com/w0AuhsHWKv6c40tTQYp4aL-mW0E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/8/NGqAxhTsOeFJSKu9QK1g/previsao-tempo-saltinho-2026-12-25-image-today.jpeg",
-        "date": "25 de dez. de 2026",
-        "source": "G1 Piracicaba",
-        "tag": "G1 Piracicaba",
-        "cls": "brasil"
-      },
-      {
-        "title": "Previsão do tempo hoje para Rio das Pedras (SP): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-        "link": "https://g1.globo.com/sp/piracicaba-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-rio-das-pedras-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-        "summary": "Previsão do tempo hoje em Rio das Pedras g1 A previsão do tempo para esta sexta-feira (25) para Rio das Pedras (SP) é de sol o dia todo, com muitas nuvens de manhã. À noite, pancadas de chuva. As máximas são de 35°C e as",
-        "image": "https://s2-g1.glbimg.com/1TD9wtWOgv7vtK0fmu96HUD9bQ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/T/EAuMHSQACoS4YB95D62w/previsao-tempo-rio-das-pedras-2026-12-25-image-today.jpeg",
         "date": "25 de dez. de 2026",
         "source": "G1 Piracicaba",
         "tag": "G1 Piracicaba",
@@ -183,59 +183,59 @@
         "cls": "servicos"
       },
       {
+        "title": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
+        "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc img src= https://cdn.jsdelivr.net/gh/sergiosdli",
+        "image": null,
+        "date": "25 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+        "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-e",
+        "image": null,
+        "date": "25 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Mato Grosso do Sul sofre com chuvas; duas mortes foram confirmadas",
+        "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mato-grosso-do-sul-sofre-com-chuvas-duas-mortes-foram-confirmadas img src= https://cdn.jsdelivr.net/gh/sergiosdl",
+        "image": null,
+        "date": "25 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Síndrome Respiratória Aguda Grave mantém aumento no país",
+        "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.",
+        "image": null,
+        "date": "25 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira",
+        "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira img src= https://cdn.jsdelivr.net/gh/sergiosdl",
+        "image": null,
+        "date": "25 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
         "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
         "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
         "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida img src= https://cdn.jsdelivr.net/gh/sergiosdlim",
-        "image": null,
-        "date": "25 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-        "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil img src= https://cdn.jsdelivr.net/gh/sergiosdlima/ass",
-        "image": null,
-        "date": "25 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "GDF cria estatal para administrar reestruturação do BRB",
-        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@",
-        "image": null,
-        "date": "25 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Brincar com as crianças pode ser o melhor presente, diz pesquisadora",
-        "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora img src= https://cdn.jsdelivr.net/gh/sergios",
-        "image": null,
-        "date": "25 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas img src= https://cdn.jsdelivr.net/gh/sergiosdlima/asset",
-        "image": null,
-        "date": "25 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets img src= https://cdn.jsdelivr.net/gh/sergiosdlima/ass",
         "image": null,
         "date": "25 de dez. de 2026",
         "source": "Agência Brasil",
@@ -307,6 +307,16 @@
     ],
     "negocios": [
       {
+        "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027 img src= https://cdn.jsdelivr.net/gh/sergiosdlim",
+        "image": null,
+        "date": "25 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Economia",
+        "cls": ""
+      },
+      {
         "title": "Saiba regras para trocar e devolver compras de Natal em lojas",
         "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
         "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas img src= https://cdn.jsdelivr.net/gh/sergiosdlima/asset",
@@ -357,79 +367,69 @@
         "cls": ""
       },
       {
-        "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro img src= https://cdn.jsdelivr.net/gh/sergiosdlim",
-        "image": null,
-        "date": "24 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Economia",
-        "cls": ""
-      },
-      {
-        "title": "Calor recorde em SP pressiona abastecimento, e Sabesp mobiliza caminhões-pipa",
-        "link": "https://www.infomoney.com.br/brasil/calor-recorde-sp-sabesp-economia-agua-caminhoes-pipa/",
-        "summary": "Companhia pede economia de água diante do aumento do consumo; desabastecimento atinge pontos da Grande São Paulo e do interior, mesmo com reservatórios em níveis elevados The post Calor recorde em SP pressiona abastecime",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2019/08/sabesp-18-projeto-tiete-operarios.jpg?fit=300%2C195&amp;quality=70&amp;strip=all",
+        "title": "Rússia reabre ponte da Crimeia para carros durante trégua de Natal",
+        "link": "https://www.infomoney.com.br/mundo/russia-reabre-ponte-crimeia-carros-tregua-natal/",
+        "summary": "Retomada parcial do tráfego ocorre após danos provocados por ataques ucranianos; restrições ainda comprometem o transporte e a logística da região The post Rússia reabre ponte da Crimeia para carros durante trégua de Nat",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/06/2025-06-03T122603Z_1130800986_RC2X42A05ITT_RTRMADP_3_UKRAINE-CRISIS-CRIMEA-BRIDGE.jpg?fit=300%2C197&amp;quality=70&amp;strip=all",
         "date": "25 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "DF sanciona lei para reestruturar BRB; entenda como funcionará a nova estatal",
-        "link": "https://www.infomoney.com.br/politica/brb-df-sanciona-lei-criacao-estatal-reestruturacao/",
-        "summary": "Empresa pública assumirá obrigações relativas a depósitos judiciais e ativos ligados ao Banco Master; lei autoriza garantias para linha de liquidez de até R$ 3 bilhões The post DF sanciona lei para reestruturar BRB; ente",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/05/celina-leao-governadora-df-politica-distrito-federal.jpg?fit=300%2C191&amp;quality=70&amp;strip=all",
+        "title": "Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes",
+        "link": "https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/",
+        "summary": "Invasão atingiu sistema de declarações alfandegárias e expôs informações pessoais; autoridades ainda investigam como ocorreu o vazamento The post Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil via",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Passaporte-e-dados-sob-ataque-cibernetico.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
         "date": "25 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "Irã classifica marinha australiana como “organização terrorista” em medida recíproca",
-        "link": "https://www.infomoney.com.br/mundo/ira-classifica-marinha-australiana-como-organizacao-terrorista-em-medida-reciproca/",
-        "summary": "Em ⁠agosto ​daquele ano, ​a Austrália acusou o Irã ⁠de estar ​por trás de dois ataques antissemitas The post Irã classifica marinha australiana como “organização terrorista” em medida recíproca appeared first on InfoMone",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/06/458456061.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "title": "Aos 6 anos, menino vê sua primeira grande árvore de Natal durante trégua na Ucrânia",
+        "link": "https://www.infomoney.com.br/mundo/tregua-ucrania-menino-primeira-grande-arvore-natal/",
+        "summary": "Após quase cinco anos de guerra, cessar-fogo permite que famílias de Zaporizhzhia voltem a celebrar o Natal nas ruas da cidade The post Aos 6 anos, menino vê sua primeira grande árvore de Natal durante trégua na Ucrânia ",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-25T151745Z_1_LYNXMPEMBO0FB_RTROPTP_4_CHRISTMAS-SEASON-ZAPORIZHZHIA-TREE.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
         "date": "25 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?",
-        "link": "https://www.infomoney.com.br/mercados/bbas3-quanto-renderam-r-10-mil-investidos-no-banco-do-brasil-em-janeiro-de-2026/",
-        "summary": "Deterioração do crédito rural, aumento da inadimplência e resultados abaixo das expectativas pressionaram BBAS3 The post BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026? appeared first o",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/Captura-de-tela-2026-11-11-234623.png?fit=300%2C180&amp;quality=70&amp;strip=all",
+        "title": "Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da relatoria",
+        "link": "https://www.infomoney.com.br/politica/caso-master-fachin-pgr-afastamento-mendonca-relatoria/",
+        "summary": "Presidente do STF afirma que questão será analisada com “rigor jurídico”, após Paulo Gonet apontar risco de futuras nulidades nas investigações The post Caso Master: Fachin avalia pedido da PGR para afastar Mendonça da r",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/08/52048620191_4cabeb590c_o.webp?fit=300%2C179&amp;quality=70&amp;strip=all",
         "date": "25 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "Japão aceita pagar recorde de US$ 10 bi para hospedar tropas dos EUA",
-        "link": "https://www.infomoney.com.br/mundo/japao-aceita-pagar-recorde-de-us-10-bi-para-hospedar-tropas-dos-eua/",
-        "summary": "Japão ‌abriga a maior concentração de tropas ​norte-americanas estacionadas no exterior The post Japão aceita pagar recorde de US$ 10 bi para hospedar tropas dos EUA appeared first on InfoMoney.",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2024/07/2024-07-19T112657Z_1_LYNXMPEK6I0FG_RTROPTP_4_JAPAN-ECONOMY-INFLATION.jpg?fit=300%2C215&amp;quality=70&amp;strip=all",
+        "title": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
+        "link": "https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/",
+        "summary": "Pequim planeja ampliar gastos públicos, incentivar o consumo e recuperar investimentos, enquanto ameaça retaliar os EUA por novas restrições à exportação de chips de inteligência artificial The post China prepara mais es",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/China-entre-consumo-interno-e-chips-restritos.jpg?fit=300%2C169&amp;quality=70&amp;strip=all",
         "date": "25 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
-        "link": "https://www.infomoney.com.br/mercados/ataque-russo-mata-dois-em-meio-a-acusacoes-de-violacao-de-cessar-fogo-com-ucrania/",
-        "summary": "O cessar-fogo mediado pelos Estados Unidos estava programado para ocorrer durante o Natal, das 23h01 de quarta-feira, 23, até às 23h01 de sexta-feira The post Ataque russo mata dois em meio a acusações de violação de ces",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/Russia_Eleicoes.jpg?fit=300%2C202&amp;quality=70&amp;strip=all",
+        "title": "Condenada à morte, ex-premiê de Bangladesh planeja voltar ao país na segunda",
+        "link": "https://www.infomoney.com.br/mundo/sheikh-hasina-ex-premie-bangladesh-retorno-pena-de-morte/",
+        "summary": "Sheikh Hasina pretende retornar na segunda-feira (28), segundo seu partido; governo exige extradição, e possibilidade de retorno aumenta a tensão política no país The post Condenada à morte, ex-premiê de Bangladesh plane",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-25T153516Z_1_LYNXMPEMBO0FD_RTROPTP_4_BANGLADESH-POLITICS-HASINA.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
         "date": "25 de dez. de 2026",
         "source": "InfoMoney",
         "tag": "InfoMoney",
         "cls": "brasil"
       },
       {
-        "title": "Após recorde de calor em SP, Sabesp faz apelo por economia de água",
-        "link": "https://exame.com/brasil/apos-recorde-de-calor-em-sp-sabesp-faz-apelo-por-economia-de-agua/",
-        "summary": "Na quinta-feira, 24, a capital paulista registrou 36,9°C, a maior temperatura do ano até agora e o terceiro recorde consecutivo em 2026",
+        "title": "'Dexter: Ressurreição': que horas estreia o 10º episódio e último episódio da 2ª temporada?",
+        "link": "https://exame.com/pop/dexter-ressurreicao-que-horas-estreia-o-10o-episodio-e-ultimo-episodio-da-2a-temporada/",
+        "summary": "No novo episódio, o cerco se fecha tanto para Dexter quanto para o Assassino dos Cinco Distritos",
         "image": null,
         "date": "25 de dez. de 2026",
         "source": "Exame",
@@ -437,9 +437,9 @@
         "cls": "startups"
       },
       {
-        "title": "'Rauls': série brasileira entra na lista das melhores produções internacionais de 2026 da Variety",
-        "link": "https://exame.com/pop/rauls-serie-brasileira-entra-na-lista-das-melhores-producoes-internacionais-de-2026-da-variety/",
-        "summary": "Lançada há menos de um mês, a produção já teve uma segunda temporada confirmada e alcançou o primeiro lugar no ranking mundial de séries em língua não inglesa da Netflix",
+        "title": "Bateria do celular dura pouco? Como saber se está na hora de trocar",
+        "link": "https://exame.com/tecnologia/examelab/bateria-do-celular-dura-pouco-como-saber-se-esta-na-hora-de-trocar/",
+        "summary": "Saiba onde checar a condição da bateria, distinguir descarga rápida de desgaste e avaliar se a troca do componente vale a pena.",
         "image": null,
         "date": "25 de dez. de 2026",
         "source": "Exame",
@@ -447,9 +447,9 @@
         "cls": "startups"
       },
       {
-        "title": "Varejo: o que os dados de dezembro podem ensinar para janeiro",
-        "link": "https://exame.com/bussola/como-transformar-dados-de-dezembro-em-eficiencia-operacional-no-varejo-em-janeiro/",
-        "summary": "Aumento de pedidos em dezembro testa estoque, logística e atendimento; veja como transformar dados operacionais em melhorias antes de janeiro",
+        "title": "Checklist de fim de ano: o que resolver na carreira antes que 2026 termine",
+        "link": "https://exame.com/carreira/checklist-de-fim-de-ano-o-que-resolver-na-carreira-antes-que-2026-termine/",
+        "summary": "Registro de resultados, feedback e revisão de competências ajudam a encerrar 2026 e organizar os próximos passos profissionais",
         "image": null,
         "date": "25 de dez. de 2026",
         "source": "Exame",
@@ -457,9 +457,9 @@
         "cls": "startups"
       },
       {
-        "title": "'Bridgerton': Netflix divulga data de estreia e teaser da 5ª temporada; veja",
-        "link": "https://exame.com/pop/bridgerton-netflix-divulga-data-de-estreia-e-teaser-da-5a-temporada-veja/",
-        "summary": "Quinta temporada terá Francesca Stirling (Hannah Dodd) como protagonista",
+        "title": "São Paulo segue com 20 mil imóveis sem energia após chuvas na véspera de Natal",
+        "link": "https://exame.com/brasil/sao-paulo-segue-com-20-mil-imoveis-sem-energia-apos-chuvas-na-vespera-de-natal/",
+        "summary": "Falta de luz atingiu diferentes pontos da capital e da Grande São Paulo",
         "image": null,
         "date": "25 de dez. de 2026",
         "source": "Exame",
@@ -467,9 +467,9 @@
         "cls": "startups"
       },
       {
-        "title": "Você anda mais rápido que todo mundo na rua? Esse hábito virou tendência no TikTok",
-        "link": "https://exame.com/casual/voce-anda-mais-rapido-que-todo-mundo-na-rua-esse-habito-virou-tendencia-no-tiktok/",
-        "summary": "Criadores filmam o caminho por estações lotadas de Nova York, Londres e Singapura com narração de transmissão esportiva, e a brincadeira se espalhou pelo TikTok em poucos dias",
+        "title": "Nova variante da covid-19 já está presente em todas as regiões do Brasil",
+        "link": "https://exame.com/brasil/nova-variante-da-covid-19-ja-esta-presente-em-todas-as-regioes-do-brasil/",
+        "summary": "Linhagem já foi identificada em 17 estados e representa 66% das amostras analisadas pela Fiocruz; até o momento, não há evidências de aumento da gravidade da doença",
         "image": null,
         "date": "25 de dez. de 2026",
         "source": "Exame",
@@ -477,9 +477,9 @@
         "cls": "startups"
       },
       {
-        "title": "Da proteção solar ao visual retrô: o que levar na mala de verão",
-        "link": "https://exame.com/casual/o-que-levar-na-mala-de-verao/",
-        "summary": "Produtos de proteção para pele e cabelos em tamanho necessário e óculos com design inspirado nos anos 1960 aos 1990 para a temporada",
+        "title": "Rei Charles III alerta para riscos da IA e defende humanidade em discurso de Natal",
+        "link": "https://exame.com/mundo/rei-charles-iii-alerta-para-riscos-da-ia-e-defende-humanidade-em-discurso-de-natal/",
+        "summary": "Rei britânico reconheceu o potencial da tecnologia para transformar a sociedade, mas disse que compaixão e solidariedade são características que máquinas não conseguem reproduzir",
         "image": null,
         "date": "25 de dez. de 2026",
         "source": "Exame",
