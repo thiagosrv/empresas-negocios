@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:24:12.097Z",
+  "updated": "2026-12-26T20:53:12.969Z",
   "totalOk": 3,
   "items": [
     {
@@ -11,11 +11,55 @@
       "isoDate": "2026-12-26",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
     },
     {
       "title": "Barça embalado ameaça Real Madrid com mais um ano sem títulos",
       "link": "https://www.gazetaesportiva.com/campeonatos/laliga/barca-embalado-ameaca-real-madrid-com-mais-um-ano-sem-titulos/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "26 de dez. de 2026",
+      "isoDate": "2026-12-26",
+      "category": "Futebol",
+      "categoryColor": "#c0392b",
+      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
+    },
+    {
+      "title": "Tottenham derrota Bournemouth e volta a vencer no Inglês depois de quatro jogos",
+      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/tottenham-derrota-bournemouth-e-volta-a-vencer-no-ingles-depois-de-quatro-jogos/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "26 de dez. de 2026",
+      "isoDate": "2026-12-26",
+      "category": "Futebol",
+      "categoryColor": "#c0392b",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4cb.png"
+    },
+    {
+      "title": "Veja fotos da partida entre Hull City e Liverpool pelo Campeonato Inglês",
+      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-fotos-da-partida-entre-hull-city-e-liverpool-pelo-campeonato-ingles/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "26 de dez. de 2026",
+      "isoDate": "2026-12-26",
+      "category": "Futebol",
+      "categoryColor": "#c0392b",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&h=340&fit=crop"
+    },
+    {
+      "title": "Liverpool empata com Hull City e pode ver vantagem no G4 diminuir",
+      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/liverpool-empata-hull-city-campeonato-ingles/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "26 de dez. de 2026",
+      "isoDate": "2026-12-26",
+      "category": "Futebol",
+      "categoryColor": "#c0392b",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/svg/1f4cb.svg"
+    },
+    {
+      "title": "Veja fotos da partida entre Newcastle e Manchester City pelo Campeonato Inglês",
+      "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/veja-fotos-da-partida-entre-newcastle-e-manchester-city-pelo-campeonato-ingles/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
       "date": "26 de dez. de 2026",
@@ -33,7 +77,7 @@
       "isoDate": "2026-12-25",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
     },
     {
       "title": "Hull City x Liverpool: veja as prováveis escalações e onde assistir ao jogo pelo Campeonato Inglês",
@@ -45,50 +89,6 @@
       "category": "Futebol",
       "categoryColor": "#c0392b",
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f7e0.png"
-    },
-    {
-      "title": "Por trás das câmeras: Hincapié assina novo contrato com o Arsenal e surpreende torcedores",
-      "link": "https://www.gazetaesportiva.com/times/arsenal/por-tras-das-cameras-hincapie-assina-novo-contrato-com-o-arsenal-e-surpreende-torcedores/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "24 de dez. de 2026",
-      "isoDate": "2026-12-24",
-      "category": "Mercado",
-      "categoryColor": "#e67e22",
-      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
-    },
-    {
-      "title": "Na lanterna do Inglês, Pochettino quer apenas &#8220;guerreiros&#8221; no Manchester United",
-      "link": "https://www.gazetaesportiva.com/times/manchester-united/pochettino-guerreiros-manchester-united-mercado/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "24 de dez. de 2026",
-      "isoDate": "2026-12-24",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
-    },
-    {
-      "title": "Tradição de Natal reúne 28 mil torcedores em estádio do Union Berlin",
-      "link": "https://www.gazetaesportiva.com/campeonatos/bundesliga/union-berlin-tradicao-natal-torcedores-alemanha/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "24 de dez. de 2026",
-      "isoDate": "2026-12-24",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
-    },
-    {
-      "title": "Por trás das câmeras: As reações de Arteta à beira do campo na vitória do Arsenal sobre o United",
-      "link": "https://www.gazetaesportiva.com/times/arsenal/por-tras-das-cameras-as-reacoes-de-arteta-a-beira-do-campo-na-vitoria-do-arsenal-sobre-o-united/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "24 de dez. de 2026",
-      "isoDate": "2026-12-24",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
     },
     {
       "title": "Camilla Orlando deixa comando da Seleção Brasileira Feminina Sub-20 após título Sul-Americano",
