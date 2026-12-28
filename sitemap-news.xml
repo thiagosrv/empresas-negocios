@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-28-mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescim.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Mercado eleva previsão de inflação e reduz a de crescimento econômico</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-27-acad-ciatox-campinas-acidentes-produtos-de-limpeza.html</loc>
     <news:news>
       <news:publication>
@@ -21,28 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Presidente do Banco Central de Israel renuncia após oito anos no cargo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-26-exportacoes-americana-crescem-524-ate-novembro-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Exportações de Americana crescem 52,4% até novembro de 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-26-lula-quero-no-minimo-fazer-o-brasil-voltar-a-investir-2.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Lula: Quero, no mínimo, fazer o Brasil voltar a investir 21% do PIB em crescimento</news:title>
     </news:news>
   </url>
 </urlset>
