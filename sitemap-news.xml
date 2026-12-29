@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-29-contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembr.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-29-americana-asfalto-obras-viarias-2026.html</loc>
     <news:news>
       <news:publication>
@@ -21,28 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-28</news:publication_date>
       <news:title>Mercado eleva previsão de inflação e reduz a de crescimento econômico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-27-acad-ciatox-campinas-acidentes-produtos-de-limpeza.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>CIATox de Campinas registra 4 atendimentos por dia com saneantes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-27-presidente-do-banco-central-de-israel-renuncia-apos-oit.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Presidente do Banco Central de Israel renuncia após oito anos no cargo</news:title>
     </news:news>
   </url>
 </urlset>
