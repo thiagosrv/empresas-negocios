@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-30-acad-furto-diesel-duto-petrobras-cosmopolis.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Furto de diesel em duto da Petrobras expõe risco em Cosmópolis</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-30-a-enter-contra-o-sistema-como-uma-startup-testou-o-limi.html</loc>
     <news:news>
       <news:publication>
