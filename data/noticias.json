@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-29T22:37:28.374Z",
+  "updated": "2026-12-30T03:19:40.239Z",
   "feeds": {
     "campinas": [
+      {
+        "title": "Em meio à onda de calor, passageiros reclamam de ônibus sem ar-condicionado em Campinas",
+        "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/29/em-meio-a-onda-de-calor-passageiros-reclamam-de-onibus-sem-ar-condicionado-em-campinas.ghtml",
+        "summary": "Em meio à onda de calor, passageiros reclamam de ônibus sem ar-condicionado em Campinas Em meio à onda de calor, quem depende do transporte público em Campinas (SP) sofre com as altas temperaturas. Da frota de 1.049 veíc",
+        "image": "https://s2-g1.glbimg.com/3nqlukmOeCxY88d9QF-sXQLguus=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/l/xjOoEaTsSeXHYedPnBZQ/design-sem-nome-2026-12-29t194845.877.jpg",
+        "date": "29 de dez. de 2026",
+        "source": "G1 Campinas",
+        "tag": "G1 Campinas",
+        "cls": "brasil"
+      },
       {
         "title": "União autoriza cessão de 44 mil m² do Pátio Ferroviário para polo de inovação de Campinas",
         "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/29/uniao-autoriza-cessao-de-44-mil-m-do-patio-ferroviario-para-polo-de-inovacao-de-campinas.ghtml",
@@ -43,16 +53,6 @@
         "cls": "brasil"
       },
       {
-        "title": "EPTV 2 Campinas ao vivo",
-        "link": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
-        "summary": "EPTV 2 Campinas ao vivo Assista diariamente ao telejornal da EPTV pela internet.",
-        "image": "https://s2-g1.glbimg.com/4nJ1rXm8Nk5tISd6_Cqg47RgRtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/V/h/hFmDSxS6m7LBBPA0SAlg/still0418-00010.jpg",
-        "date": "29 de dez. de 2026",
-        "source": "G1 Campinas",
-        "tag": "G1 Campinas",
-        "cls": "brasil"
-      },
-      {
         "title": "Um ano internado à espera de um coração: a luta de aposentado para ganhar mais tempo de vida",
         "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/29/um-ano-internado-a-espera-de-um-coracao-a-luta-de-aposentado-para-ganhar-mais-tempo-de-vida.ghtml",
         "summary": "Um ano à espera de um coração: a luta de Zeca por mais tempo de vida Um ano tem 365 dias, ou 8.760 horas. Mas, para o aposentado José Alecio Gasparotto, conhecido como Zeca, a passagem desse tempo ganhou um significado d",
@@ -77,16 +77,6 @@
         "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/29/familias-afetadas-por-enchentes-tem-ate-esta-quarta-para-pedir-auxilio-de-r-3-mil-em-piracicaba-saiba-como-fazer.ghtml",
         "summary": "Piracicaba anuncia auxílio a atingidos por enchentes na Rua do Porto e Zona Rural Termina nesta quarta-feira (30) o prazo para que as famílias afetadas pelas enchentes em Piracicaba (SP) no início de dezembro peçam o aux",
         "image": "https://s2-g1.glbimg.com/viPiSYZVTVzTCg5BHJdLBQjAuG0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/M/gam59bQIuw4D0mPGvB2Q/whatsapp-image-2026-12-17-at-12.32.05.jpeg",
-        "date": "29 de dez. de 2026",
-        "source": "G1 Piracicaba",
-        "tag": "G1 Piracicaba",
-        "cls": "brasil"
-      },
-      {
-        "title": "EPTV 2 Piracicaba ao vivo",
-        "link": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
-        "summary": "EPTV 2 Piracicaba ao vivo Assista diariamente ao telejornal da EPTV pela internet.",
-        "image": "https://s2-g1.glbimg.com/4nJ1rXm8Nk5tISd6_Cqg47RgRtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/V/h/hFmDSxS6m7LBBPA0SAlg/still0418-00010.jpg",
         "date": "29 de dez. de 2026",
         "source": "G1 Piracicaba",
         "tag": "G1 Piracicaba",
@@ -121,6 +111,26 @@
         "source": "G1 Piracicaba",
         "tag": "G1 Piracicaba",
         "cls": "brasil"
+      },
+      {
+        "title": "CME da ACIL destaca força da mulher empreendedora em Limeira",
+        "link": "https://g1.globo.com/sp/piracicaba-regiao/especial-publicitario/acil/associacao-comercial-e-industrial-de-limeira/noticia/2026/12/29/cme-da-acil-destaca-forca-da-mulher-empreendedora-em-limeira.ghtml",
+        "summary": "Elas ocupam espaço: CME destaca força da mulher empreendedora em Limeira Crédito: Divulgação Acil Há conselhos que se reúnem. E há conselhos que se movimentam. Ao longo de 2026, o Conselho da Mulher Empreendedora (CME) d",
+        "image": "https://s2-g1.glbimg.com/tZUrVSKjScaUjirx049Zk8JhCXQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/b/Y4BuGjTRShaKZ7XB8Jgw/imagem-1.png",
+        "date": "29 de dez. de 2026",
+        "source": "G1 Piracicaba",
+        "tag": "G1 Piracicaba",
+        "cls": "brasil"
+      },
+      {
+        "title": "São Silvestre: com antecipação do horário, veja esquema do metrô de SP e recomendações para a saúde",
+        "link": "https://jornalamericanense.com.br/cidades/sao-silvestre-com-antecipacao-do-horario-veja-esquema-do-metro-de-sp-e-recomendacoes-para-a-saude/",
+        "summary": "Largada da prova foi antecipada para as 6h por conta da previsão de altas temperaturas; estações do metrô vão abrir a partir das 4h A 101ª edição da Corrida Internacional de São Silvestre, que será realizada nesta quinta",
+        "image": null,
+        "date": "30 de dez. de 2026",
+        "source": "Americanense",
+        "tag": "Americanense",
+        "cls": "servicos"
       },
       {
         "title": "Com cão-robô, drone e 32 novos guardas, GAMA amplia estrutura de segurança em Americana",
@@ -173,14 +183,54 @@
         "cls": "servicos"
       },
       {
-        "title": "Defesa Civil de SP alerta que onda de calor seguirá por todo estado, com temperaturas de até 42° e previsão de temporais",
-        "link": "https://jornalamericanense.com.br/cidades/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/",
-        "summary": "Frente fria deve favorecer temporais entre domingo (27) e segunda-feira (28), com raios, rajadas de vento de até 75 km/h e possibilidade de granizo A intensa onda de calor deve persistir em todo o estado de São Paulo ent",
+        "title": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
+        "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp img src= https://cdn.jsdelivr.net/gh/sergiosdlima",
         "image": null,
-        "date": "26 de dez. de 2026",
-        "source": "Americanense",
-        "tag": "Americanense",
-        "cls": "servicos"
+        "date": "29 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc",
+        "image": null,
+        "date": "29 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
+        "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro img src= https://cdn.jsdelivr.net/gh/sergiosdlima/a",
+        "image": null,
+        "date": "29 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Cidade do Rio vive mais um dia sem luz; Light admite falha",
+        "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor img src= https://cdn.jsdelivr.net/gh/sergi",
+        "image": null,
+        "date": "29 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
+      },
+      {
+        "title": "Brasília terá dois pontos facultativos por causa da posse presidencial",
+        "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial img src= https://cdn.jsdelivr.net/gh/sergiosdl",
+        "image": null,
+        "date": "29 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Agência Brasil",
+        "cls": "brasil"
       },
       {
         "title": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
@@ -191,121 +241,81 @@
         "source": "Agência Brasil",
         "tag": "Agência Brasil",
         "cls": "brasil"
-      },
-      {
-        "title": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
-        "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/justica-determina-que-sabesp-normalize-fornecimento-de-agua-em-taubate img src= https://cdn.jsdelivr.net/gh/serg",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro img src= https://cdn.jsdelivr.net/gh/sergiosdlima/",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
-        "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina img src= https://cdn.jsdelivr.net/gh/sergios",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Vorcaro passa mal no presídio e é levado a hospital em Brasília",
-        "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/vorcaro-passa-mal-no-presidio-e-e-levado-hospital-em-brasilia img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
-      },
-      {
-        "title": "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP",
-        "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp img src= https://cdn.jsdelivr.net/gh/sergiosdlima/as",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Agência Brasil",
-        "cls": "brasil"
       }
     ],
     "esportes": [
       {
-        "title": "City empata com Everton e pode ver Arsenal aumentar vantagem no Inglês",
-        "link": "https://www.gazetaesportiva.com/campeonatos/premier-league/city-empata-com-everton-e-pode-ver-arsenal-aumentar-vantagem-no-ingles/",
-        "summary": "O Manchester City empatou sem gols com o Everton, fora de casa, pela 18ª rodada do Campeonato Inglês, e desperdiçou a chance de se aproximar do líder Arsenal. Com 35 pontos, o City permanece na segunda colocação, três at",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261229__E3LZ68F__v1__HighRes__FblEngPrEvertonManCity.webp",
-        "date": "29 de dez. de 2026",
+        "title": "Joaquín Freitas revela desejo de conquistar Libertadores com o Flamengo: “Conquista máxima”",
+        "link": "https://www.gazetaesportiva.com/times/flamengo/joaquin-freitas-revela-sonho-de-conquistar-libertadores-pelo-flamengo/",
+        "summary": "O atacante argentino Joaquín Freitas revelou que conquistar a Copa Libertadores é um de seus principais objetivos com a camisa do Flamengo. Contratado junto ao River Plate em 2026, o jovem de 19 anos conquistou o Campeon",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/Screenshot-2026-12-29-114142-1.webp",
+        "date": "30 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Com 46 mil corredores, São Silvestre inaugura um novo século de história",
-        "link": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/sao-silvestre-2026-horarios-de-largada-46-mil-inscritos/",
-        "summary": "A 101ª edição da Corrida Internacional de São Silvestre reunirá 46 mil participantes no dia 31 de dezembro, em São Paulo. A tradicional prova de 15 quilômetros contará com representantes de todos os estados brasileiros e",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/15ab1e3d-2818-45d7-85c6-d7a709cf85af.webp",
-        "date": "29 de dez. de 2026",
+        "title": "Neymar faz apelo por goleiro do Santos desaparecido: Tu é forte",
+        "link": "https://www.gazetaesportiva.com/times/santos/neymar-publica-mensagens-de-apoio-a-diogenes-apos-acidente-de-lancha/",
+        "summary": "Neymar publicou mensagens de apoio ao goleiro Diógenes, do Santos, desaparecido após um acidente de lancha em Búzios, no Rio de Janeiro. Nas redes sociais, o atacante demonstrou esperança de encontrar o companheiro e ped",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/Captura-de-tela-2026-12-29-203531.webp",
+        "date": "30 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Benedetti se reapresenta, e Palmeiras treina com foco na Copinha e no Paulistão 2027",
-        "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-treino-sub-20-paulista-copinha/",
-        "summary": "O Palmeiras fez mais um treino na tarde desta terça-feira de olho nos primeiros compromissos de 2027. Parte do grupo que se reapresentou na última segunda-feira, com foco no Campeonato Paulista, treinou no mesmo campo qu",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/WhatsApp-Image-2026-12-29-at-19.06.19.webp",
-        "date": "29 de dez. de 2026",
+        "title": "Sesi Franca domina Pinheiros e conquista 12ª vitória consecutiva no NBB",
+        "link": "https://www.gazetaesportiva.com/campeonatos/nbb-novo-basquete-brasil/sesi-franca-vence-pinheiros-e-chega-a-12-vitorias-consecutivas-no-nbb/",
+        "summary": "O Sesi Franca venceu o Pinheiros por 78 a 57 nesta terça-feira, em São Paulo, pelo Novo Basquete Brasil (NBB) 2026/27. Na reedição da final da temporada passada, a equipe de Franca dominou defensivamente e conquistou sua",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55719237904_a69d2b3ac0_4k.webp",
+        "date": "30 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Veja as fotos do confronto entre Benfica e Sporting",
-        "link": "https://www.gazetaesportiva.com/campeonatos/liga-nos/veja-as-fotos-do-confronto-entre-benfica-e-sporting/",
-        "summary": "O post Veja as fotos do confronto entre Benfica e Sporting apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261229__E3LZ67N__v1__HighRes__FblPorLigaBenficaSporting.webp",
-        "date": "29 de dez. de 2026",
+        "title": "Palmeiras agenda dois jogos-treino para o sub-20 antes da Copinha; veja adversários",
+        "link": "https://www.gazetaesportiva.com/times/palmeiras/palmeiras-agenda-dois-jogos-treino-para-o-sub-20-antes-da-copinha-veja-adversarios/",
+        "summary": "Cerca de 15 dias após a reapresentação, o Palmeiras segue intensificando a preparação para a Copa São Paulo de Futebol Júnior. Nesta quarta-feira, o sub-20 disputará dois jogos-treino na Academia de Futebol: contra EC Sã",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/FTM_0670-1.webp",
+        "date": "30 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "Veja fotos de Everton x Manchester City pelo Inglês",
-        "link": "https://www.gazetaesportiva.com/fotos/veja-fotos-de-everton-x-manchester-city-pelo-ingles/",
-        "summary": "O post Veja fotos de Everton x Manchester City pelo Inglês apareceu primeiro em Gazeta Esportiva.",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/AFP__20261229__E3LZ68J__v1__HighRes__FblEngPrEvertonManCity.webp",
-        "date": "29 de dez. de 2026",
+        "title": "Saiba quem é Diógenes, goleiro do Santos que está desaparecido após acidente de lancha",
+        "link": "https://www.gazetaesportiva.com/times/santos/saiba-quem-e-diogenes-goleiro-do-santos-desaparecido-acidente-lancha/",
+        "summary": "Saiba quem é Diógenes, goleiro do Santos, está desaparecido após um acidente de lancha em Búzios, no Rio de Janeiro. O post Saiba quem é Diógenes, goleiro do Santos que está desaparecido após acidente de lancha apareceu ",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55610459949_38f8b29ca2_c.webp",
+        "date": "30 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       },
       {
-        "title": "De medalhas a número de peito histórico, colecionador tem mais de 200 itens da São Silvestre",
-        "link": "https://www.gazetaesportiva.com/sao-silvestre-conteudo/de-medalhas-a-numero-de-peito-historico-colecionador-tem-mais-de-200-itens-da-sao-silvestre/",
-        "summary": "O historiador Gabriel Abdala, de 56 anos, possui um dos maiores acervos particulares sobre a história da São Silvestre, com cerca de 200 objetos, incluindo medalhas, troféus e números de peito. Sua ligação com a corrida ",
-        "image": "https://static.gazetaesportiva.com/uploads/2026/12/WhatsApp-Image-2026-12-24-at-13.10.15.webp",
-        "date": "29 de dez. de 2026",
+        "title": "Veja fotos do goleiro Diógenes com a camisa do Santos",
+        "link": "https://www.gazetaesportiva.com/times/santos/veja-fotos-do-goleiro-diogenes-com-a-camisa-do-santos/",
+        "summary": "Veja fotos do goleiro Diógenes com a camisa do Santos. O atleta desapareceu nesta terça-feira em acidente de lanchas, no Rio de Janeiro. O post Veja fotos do goleiro Diógenes com a camisa do Santos apareceu primeiro em G",
+        "image": "https://static.gazetaesportiva.com/uploads/2026/12/55687623865_6a3662fac0_o-1.webp",
+        "date": "30 de dez. de 2026",
         "source": "Gazeta Esportiva",
         "tag": "Esportes",
         "cls": "startups"
       }
     ],
     "negocios": [
+      {
+        "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia img src= https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc",
+        "image": null,
+        "date": "29 de dez. de 2026",
+        "source": "Agência Brasil",
+        "tag": "Economia",
+        "cls": ""
+      },
       {
         "title": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
         "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
@@ -357,129 +367,119 @@
         "cls": ""
       },
       {
-        "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
-        "summary": "p p style= text-align:center; a class= href= https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios img src= https://cdn.jsdelivr.net/gh/sergiosdlima",
+        "title": "Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU",
+        "link": "https://www.infomoney.com.br/politica/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/",
+        "summary": "Em telefonema, presidente expressou solidariedade a Miguel Díaz-Canel; Estados Unidos dizem ter mirado drones e outras armas The post Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU appeare",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/whatsapp_image_2023-06-22_at_13.02.29.webp?fit=300%2C179&amp;quality=70&amp;strip=all",
+        "date": "30 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Ameaça de bomba faz passageiros saírem de avião em aeroporto de Nova York, nos EUA",
+        "link": "https://www.infomoney.com.br/mundo/ameaca-de-bomba-faz-passageiros-sairem-de-aviao-em-aeroporto-de-nova-york-nos-eua/",
+        "summary": "Voo da Frontier Airlines vinha de Detroit; varredura não encontrou nada, e autoridades descartaram o risco The post Ameaça de bomba faz passageiros saírem de avião em aeroporto de Nova York, nos EUA appeared first on Inf",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-15T220856Z_1411099539_RC26LHAXS4DJ_RTRMADP_3_USA-AVIATION.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "date": "30 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "J F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas",
+        "link": "https://www.infomoney.com.br/business/jf-dos-irmaos-batista-compra-mais-30-da-distribuidora-de-energia-do-amazonas/",
+        "summary": "Grupo passará a ter 94,09% da Âmbar Energia Amazonas, antiga Amazonas Energia; operação ainda depende do aval da Aneel The post J F, dos irmãos Batista, compra mais 30% da distribuidora de energia do Amazonas appeared fi",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/03/2026-03-30T193654Z_1_LYNXMPEM2T16K_RTROPTP_4_SPAIN-ENERGY-OUTAGES.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "date": "30 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Goleiro do Santos está desaparecido após acidente que deixou 3 mortos em Búzios (RJ)",
+        "link": "https://www.infomoney.com.br/brasil/goleiro-do-santos-esta-desaparecido-apos-acidente-que-deixou-3-mortos-em-buzios-rj/",
+        "summary": "Bombeiros fazem buscas por Diógenes; Polícia Civil confirmou a morte de dois adultos e de uma criança de um ano The post Goleiro do Santos está desaparecido após acidente que deixou 3 mortos em Búzios (RJ) appeared first",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/AGF20261229036.jpg?fit=300%2C214&amp;quality=70&amp;strip=all",
+        "date": "30 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Bráulio Borges desiste de cargo na equipe de Trabuco na Fazenda 6 dias após anúncio",
+        "link": "https://www.infomoney.com.br/politica/braulio-borges-desiste-de-cargo-na-equipe-de-trabuco-na-fazenda-6-dias-apos-anuncio/",
+        "summary": "Economista assumiria subsecretaria de Política Econômica; ministério cita questões pessoais e acadêmicas The post Bráulio Borges desiste de cargo na equipe de Trabuco na Fazenda 6 dias após anúncio appeared first on Info",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/52631336512-eef0b98938-o.webp?fit=300%2C194&amp;quality=70&amp;strip=all",
+        "date": "30 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Quer entrar na PM ou nos bombeiros? Nova lei fixa idade máxima de 35 anos",
+        "link": "https://www.infomoney.com.br/carreira/quer-entrar-na-pm-ou-nos-bombeiros-nova-lei-fixa-idade-maxima-de-35-anos/",
+        "summary": "Limite sobe para 40 anos para oficiais médicos, de saúde e outras especialidades; idade será contada na data de publicação do edital The post Quer entrar na PM ou nos bombeiros? Nova lei fixa idade máxima de 35 anos appe",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/07/b5b0712aa452596c6cb7858d7ec8bdd8.jpeg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "date": "30 de dez. de 2026",
+        "source": "InfoMoney",
+        "tag": "InfoMoney",
+        "cls": "brasil"
+      },
+      {
+        "title": "Lei da Reciprocidade: entenda como o Brasil pode retaliar a União Europeia",
+        "link": "https://exame.com/brasil/lei-da-reciprocidade-entenda-como-o-brasil-pode-retaliar-a-uniao-europeia/",
+        "summary": "Legislação permite a adoção de tarifas adicionais, restrições às importações e suspensão de concessões comerciais em resposta a barreiras impostas por outros países ou blocos",
         "image": null,
-        "date": "28 de dez. de 2026",
-        "source": "Agência Brasil",
-        "tag": "Economia",
-        "cls": ""
+        "date": "29 de dez. de 2026",
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
-        "title": "Posse de Maranhão no BB depende de rito que prevê análise e decreto de nomeação",
-        "link": "https://www.infomoney.com.br/politica/posse-de-maranhao-no-bb-depende-de-rito-que-preve-analise-e-decreto-de-nomeacao/",
-        "summary": "Não há um prazo definido para a conclusão do processo The post Posse de Maranhão no BB depende de rito que prevê análise e decreto de nomeação appeared first on InfoMoney.",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-16.53.59-2.jpeg?fit=300%2C225&amp;quality=70&amp;strip=all",
+        "title": "Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU",
+        "link": "https://exame.com/brasil/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/",
+        "summary": "Em conversa com Miguel Díaz-Canel, presidente brasileiro condenou o uso da força militar contra a soberania dos países e defendeu uma solução diplomática",
+        "image": null,
         "date": "29 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
-        "title": "Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o caso",
-        "link": "https://www.infomoney.com.br/mercados/magalu-mglu3-cai-apos-negar-tratativas-com-jd/",
-        "summary": "JPMorgan espera que ganho da véspera seja desfeito, mas diz que balanço alavancado e mudanças no estatuto mantêm aumento de capital no radar The post Magalu (MGLU3) cai mais de 19% após negar tratativas com JD; entenda o",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-02-134916.png?fit=300%2C186&amp;quality=70&amp;strip=all",
+        "title": "Acidente com lanchas em Búzios deixa mortos e goleiro do Santos desaparecido",
+        "link": "https://exame.com/brasil/acidente-com-lanchas-em-buzios-deixa-mortos-e-goleiro-do-santos-desaparecido/",
+        "summary": "Duas mulheres e um bebê morreram, segundo a prefeitura; Corpo de Bombeiros contabilizou 25 vítimas e realiza buscas pelo jogador Diógenes",
+        "image": null,
         "date": "29 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
-        "title": "Banco do Brasil (BBAS3): ações fecham com alta de 2,5% após anúncio de novo CEO",
-        "link": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
-        "summary": "O banco confirmou a indicação de Rossano Maranhão para ocupar o cargo de presidente The post Banco do Brasil (BBAS3): ações fecham com alta de 2,5% após anúncio de novo CEO appeared first on InfoMoney.",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-16.53.59.jpeg?fit=300%2C185&amp;quality=70&amp;strip=all",
+        "title": "Fumaça persiste em Santarém e governo reforça combate às queimadas no Pará",
+        "link": "https://exame.com/esg/fumaca-persiste-em-santarem-e-governo-reforca-combate-as-queimadas-no-para/",
+        "summary": "Com festividades de Réveillon canceladas, cidade segue com níveis de poluição do ar prejudiciais à saúde; força-tarefa mobiliza brigadistas e aeronaves na região",
+        "image": null,
         "date": "29 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
-        "title": "Ações nos EUA fecham em baixa, com IA e alta dos rendimentos gerando cautela",
-        "link": "https://www.infomoney.com.br/mercados/acoes-nos-eua-fecham-em-baixa-com-ia-e-alta-dos-rendimentos-gerando-cautela/",
-        "summary": "O mais recente obstáculo para o setor de IA surgiu depois que o presidente Donald Trump afirmou, no domingo, que permitiria que a legislação que impõe restrições ao acesso da China à tecnologia avançada dos EUA entrasse ",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/2026-10-26T100021Z_1199777547_RC2G8OARKJXV_RTRMADP_3_USA-FED-REGULATION.jpg?fit=300%2C200&amp;quality=70&amp;strip=all",
+        "title": "Com calor de até 40°C à vista, Rio enfrenta apagões em 140 bairros e sobrecarga na rede elétrica",
+        "link": "https://exame.com/esg/com-calor-de-ate-40c-a-vista-rio-enfrenta-apagoes-em-140-bairros-e-sobrecarga-na-rede-eletrica/",
+        "summary": "Com mais de 38 mil clientes sem luz às vésperas do Réveillon, capital fluminense enfrenta os impactos das altas temperaturas sobre a infraestrutura urbana",
+        "image": null,
         "date": "29 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
-      },
-      {
-        "title": "Cuba endurece repressão após ataque dos EUA, dizem grupos de direitos humanos",
-        "link": "https://www.infomoney.com.br/mundo/cuba-endurece-repressao-apos-ataque-dos-eua-dizem-grupos-de-direitos-humanos/",
-        "summary": "Pelo menos cinco pessoas foram detidas, dez estão em prisão domiciliar e presos políticos foram transferidos para locais desconhecidos após o ataque dos EUA a Havana The post Cuba endurece repressão após ataque dos EUA, ",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/480439473.jpg?fit=300%2C207&amp;quality=70&amp;strip=all",
-        "date": "29 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
-      },
-      {
-        "title": "Os melhores e os piores pregões do Ibovespa em 2026; veja lista",
-        "link": "https://www.infomoney.com.br/mercados/os-melhores-e-os-piores-pregoes-do-ibovespa-em-2026-veja-lista/",
-        "summary": "Um levantamento elaborado pela Elos Ayta Consultoria, com as cinco maiores altas e as cinco maiores quedas diárias do índice no ano, mostra como fatores domésticos e turbulência internacional afetaram o índice brasileiro",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Ibovespa-acima-da-media-movel.png?fit=300%2C169&amp;quality=70&amp;strip=all",
-        "date": "29 de dez. de 2026",
-        "source": "InfoMoney",
-        "tag": "InfoMoney",
-        "cls": "brasil"
+        "source": "Exame",
+        "tag": "Exame",
+        "cls": "startups"
       },
       {
         "title": "Ataque a Cuba escancarou 'fragmentação ideológica' na América Latina, diz pesquisadora",
         "link": "https://exame.com/mundo/ataque-a-cuba-escancarou-fragmentacao-ideologica-na-america-latina-diz-pesquisadora/",
         "summary": "Para Regiane Bressan, da Unifesp, reunião do Conselho de Segurança expõe limites da ONU e eleva risco de desgaste do Brasil com Trump",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "São Paulo pode bater recorde histórico de calor nesta quarta-feira, com 38°C",
-        "link": "https://exame.com/brasil/sao-paulo-pode-bater-recorde-historico-de-calor-nesta-quarta-feira-com-38c/",
-        "summary": "Termômetros chegaram a 37,2°C nesta terça-feira, 29, igualando a maior temperatura já registrada em um mês de dezembro na capital paulista",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Governo divulga calendário oficial de feriados nacionais e pontos facultativos em 2027",
-        "link": "https://exame.com/brasil/governo-confirma-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027/",
-        "summary": "Portaria prevê dez feriados nacionais e dez dias de ponto facultativo; sete feriados cairão em dias úteis",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Virada de ano sem trégua: onda de calor deve persistir até pelo menos 7 de janeiro",
-        "link": "https://exame.com/esg/virada-de-ano-sem-tregua-onda-de-calor-deve-persistir-ate-7-de-janeiro/",
-        "summary": "Áreas de nove estados e do Distrito Federal seguirão sob temperaturas extremas, após um ano marcado pelos efeitos da crise climática e de um Super El Niño",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "Democratas planejam votar na semana que vem medida para limitar ataques de Trump a Cuba",
-        "link": "https://exame.com/mundo/democratas-planejam-votar-na-semana-que-vem-medida-para-limitar-ataques-de-trump-a-cuba/",
-        "summary": "Votação na Câmara deve ocorrer dois dias após a posse do novo Congresso; texto pode ser vetado pela Casa Branca",
-        "image": null,
-        "date": "29 de dez. de 2026",
-        "source": "Exame",
-        "tag": "Exame",
-        "cls": "startups"
-      },
-      {
-        "title": "SpaceX quer cercar a Lua com 605 satélites; entenda o plano de Elon Musk",
-        "link": "https://exame.com/invest/mercados/spacex-quer-cercar-a-lua-com-605-satelites-entenda-o-plano-de-elon-musk/",
-        "summary": "Pedido enviado ao governo dos EUA prevê uma rede de comunicação para missões lunares, com transmissão de dados e imagens em tempo real da superfície da Lua",
         "image": null,
         "date": "29 de dez. de 2026",
         "source": "Exame",
