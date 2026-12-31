@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-31-prazo-para-exigencia-de-biometria-em-beneficios-sociais.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Prazo para exigência de biometria em benefícios sociais é ampliado</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-30-acad-furto-diesel-duto-petrobras-cosmopolis.html</loc>
     <news:news>
       <news:publication>
@@ -21,39 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-30</news:publication_date>
       <news:title>A Enter contra o sistema: como uma startup testou o limite da advocacia com inteligência artificial</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-29-sp-147-liberacao-parcial-piracicaba-anhembi.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>SP-147 tem trânsito parcialmente liberado em Piracicaba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-29-contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembr.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-29-americana-asfalto-obras-viarias-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Americana recupera 272,2 mil m² de asfalto e prevê R$ 140 mi</news:title>
     </news:news>
   </url>
 </urlset>
