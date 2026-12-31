@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:54:14.289Z",
+  "updated": "2026-12-31T18:44:39.978Z",
   "totalOk": 3,
   "items": [
     {
@@ -11,7 +11,7 @@
       "isoDate": "2026-12-31",
       "category": "Copa do Mundo",
       "categoryColor": "#2980b9",
-      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
     },
     {
       "title": "Arsenal vence Fulham e abre vantagem na liderança do Inglês",
@@ -22,7 +22,7 @@
       "isoDate": "2026-12-31",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
     },
     {
       "title": "Manchester United bate Sunderland e emenda segunda vitória seguida",
@@ -33,51 +33,51 @@
       "isoDate": "2026-12-31",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
     },
     {
-      "title": "Jaissle comenta a possibilidade de o Newcastle não contratar ninguém em janeiro",
-      "link": "https://www.gazetaesportiva.com/times/tottenham/jaissle-comenta-a-possibilidade-de-o-newcastle-nao-contratar-ninguem-em-janeiro/",
+      "title": "Time ideal do Rei da América tem seis do Palmeiras e Abel como técnico",
+      "link": "https://www.gazetaesportiva.com/times/palmeiras/time-ideal-do-rei-da-america-tem-seis-do-palmeiras-e-abel-como-tecnico/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
-      "date": "30 de dez. de 2026",
-      "isoDate": "2026-12-30",
+      "date": "31 de dez. de 2026",
+      "isoDate": "2026-12-31",
+      "category": "Futebol",
+      "categoryColor": "#c0392b",
+      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=340&fit=crop"
+    },
+    {
+      "title": "Arsenal anuncia primeiro contrato profissional de Max Dowman, de 17 anos",
+      "link": "https://www.gazetaesportiva.com/times/arsenal/arsenal-primeiro-contrato-profissional-max-dowman/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "31 de dez. de 2026",
+      "isoDate": "2026-12-31",
+      "category": "Mercado",
+      "categoryColor": "#e67e22",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600&h=340&fit=crop"
+    },
+    {
+      "title": "Courtois sofre entorse no tornozelo durante treino do Real Madrid",
+      "link": "https://www.gazetaesportiva.com/times/real-madrid/courtois-sofre-lesao-tornozelo-real-madrid/",
+      "source": "Gazeta Esportiva",
+      "sourceLogo": "gazeta",
+      "date": "31 de dez. de 2026",
+      "isoDate": "2026-12-31",
       "category": "Futebol",
       "categoryColor": "#c0392b",
       "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
     },
     {
-      "title": "Ídolos do Liverpool, Alisson e Van Dijk relembram momentos de glória em Anfield",
-      "link": "https://www.gazetaesportiva.com/times/liverpool/idolos-do-liverpool-alisson-e-van-dijk-relembram-momentos-de-gloria-em-anfield/",
+      "title": "Métodos de Pochettino finalmente começam a funcionar no United, diz Mainoo",
+      "link": "https://www.gazetaesportiva.com/times/manchester-united/mainoo-destaca-evolucao-manchester-united-pochettino/",
       "source": "Gazeta Esportiva",
       "sourceLogo": "gazeta",
-      "date": "30 de dez. de 2026",
-      "isoDate": "2026-12-30",
+      "date": "31 de dez. de 2026",
+      "isoDate": "2026-12-31",
       "category": "Futebol",
       "categoryColor": "#c0392b",
       "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=600&h=340&fit=crop"
-    },
-    {
-      "title": "Maresca elogia Rulli após estreia impressionante pelo Manchester City na Premier League",
-      "link": "https://www.gazetaesportiva.com/times/manchester-city/maresca-elogia-rulli-apos-estreia-impressionante-pelo-manchester-city-na-premier-league/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "30 de dez. de 2026",
-      "isoDate": "2026-12-30",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?w=600&h=340&fit=crop"
-    },
-    {
-      "title": "De Zerbi critica duramente a arbitragem após empate do Tottenham com o Brighton",
-      "link": "https://www.gazetaesportiva.com/times/tottenham/de-zerbi-critica-duramente-a-arbitragem-apos-empate-do-tottenham-com-o-brighton/",
-      "source": "Gazeta Esportiva",
-      "sourceLogo": "gazeta",
-      "date": "30 de dez. de 2026",
-      "isoDate": "2026-12-30",
-      "category": "Futebol",
-      "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&h=340&fit=crop"
     },
     {
       "title": "Veja como foi o último treino do Arsenal para o último jogo do ano contra o Fulham",
@@ -88,7 +88,7 @@
       "isoDate": "2026-12-30",
       "category": "Futebol",
       "categoryColor": "#c0392b",
-      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=600&h=340&fit=crop"
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?w=600&h=340&fit=crop"
     },
     {
       "title": "Relembre como foi o último amistoso entre Brasil e Suécia em 2012 em jogo comemorativo",
