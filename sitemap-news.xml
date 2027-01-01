@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.empresasenegocios.com.br/noticias/2027-01-01-rio-inicia-2027-com-mais-de-46-mil-clientes-sem-luz-cop.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Empresas &amp; Negócios</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Rio inicia 2027 com mais de 46 mil clientes sem luz; Copacabana lidera</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.empresasenegocios.com.br/noticias/2026-12-31-prazo-para-exigencia-de-biometria-em-beneficios-sociais.html</loc>
     <news:news>
       <news:publication>
@@ -10,28 +21,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>Prazo para exigência de biometria em benefícios sociais é ampliado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-30-acad-furto-diesel-duto-petrobras-cosmopolis.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Furto de diesel em duto da Petrobras expõe risco em Cosmópolis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.empresasenegocios.com.br/noticias/2026-12-30-a-enter-contra-o-sistema-como-uma-startup-testou-o-limi.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Empresas &amp; Negócios</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>A Enter contra o sistema: como uma startup testou o limite da advocacia com inteligência artificial</news:title>
     </news:news>
   </url>
 </urlset>
